@@ -543,7 +543,21 @@ Sahibi: "Paylaşımlar çok izlenmiyor, daha gerçekçi paylaşımlar yapmamız 
 - İlk Reels 202 izlendi, ama o da çizilmiş sahnelerden yapılmıştı.
 - Yerel bir hizmet işletmesinde insanlar reklam afişine değil, **gerçek araca, gerçek ofise ve işletmenin sahibine** güvenir.
 - Instagram ve Facebook, telefonla çekilmiş, ilk 2 saniyesi merak uyandıran dikey videoları takipçi olmayanlara daha çok gösteriyor.
-- **Kanıt (29 Kasım, herkese açık izlenme sayıları):** Tek gerçek çekim olan Octavia yıkama videosu ("Her kiralamadan önce araçlarımız yıkanıp hazırlanır") Instagram'da **1.471** kez izlendi. Tasarım Reels'ler 299 ("Ekibinizin araçları") ve 589 ("Aracınız hazır") kez izlendi. Facebook'ta 8 Reels var: gerçek çekim 241 izlenmeyle en üstte, tasarımlar 28–214. Facebook her yeni Reels'i yaklaşık 200 kişilik bir deneme kitlesine gösteriyor, asıl fark Instagram'da. Instagram: 13 gönderi, 652 takipçi, 1.600 takip.
+- **Kanıt (Business Suite, 30 Ekim – 28 Kasım, 36 paylaşım):**
+
+| Ne | Facebook | Instagram |
+|---|---|---|
+| Tasarım fotoğraf gönderisi | 3–30 görüntüleme (çoğu 4–8) | 72–612; 12–14 Kasım'da 412–612 iken 24–28 Kasım'da 143 → 111 → 72'ye düştü |
+| Tasarım Reels (çizilmiş sahne) | 28–214 görüntüleme, ortalama izlenme **1–2 sn**, 3 sn izleyen 3–39 kişi | 299 ve 589; ortalama 3–5 sn |
+| **Gerçek çekim Reels** (Octavia yıkama, 22 Kasım) | **241** görüntüleme, ortalama **5 sn**, 3 sn izleyen **83 kişi** | **1.471** görüntüleme, 1.316 kişi |
+| Hikâye | — | 83 ve 223 |
+| Paylaşım, kaydetme, yorum, takip | Hepsi 0 | Paylaşım 0–2, takip 0–1 |
+
+  Çıkarımlar:
+  - Facebook'ta fotoğraf gönderisi neredeyse hiç kimseye gösterilmiyor; tasarım fotoğraf planlamak boşa emek.
+  - Facebook her Reels'i yaklaşık 200 kişilik bir deneme kitlesine gösteriyor. Tasarım Reels'te izleyiciler 1–2 saniyede geçiyor, bu yüzden video yayılmıyor. Gerçek çekimi 3 saniyeden uzun izleyen kişi sayısı, en iyi tasarım videonun iki katı, en kötüsünün yirmi katından fazla.
+  - Instagram'da gerçek çekim, en iyi tasarım Reels'in 2,5 katı kişiye ulaştı. Fotoğraf gönderilerinin erişimi her hafta düşüyor: aynı tarz afişler artık gösterilmiyor.
+  - Hiçbir gönderi paylaşılmamış, kaydedilmemiş ya da yorum almamış. İnsanlara yorum yapmak ya da paylaşmak için bir neden verilmiyor: gerçek bir yüz, gerçek bir soru, işe yarar bir bilgi gerekiyor.
 
 **Bundan sonra kurallar:**
 - Hazır görsel, stok fotoğraf, yapay zekâ görseli ve afiş tarzı fiyat kartı yok. Fiyat gerekiyorsa videonun sonunda tek satır yazı.
@@ -565,6 +579,8 @@ Sahibi: "Paylaşımlar çok izlenmiyor, daha gerçekçi paylaşımlar yapmamız 
 | Yerel | Aliağa'dan yol ve manzara, havalimanına giden yol, sanayi bölgesine teslim | "Aliağa'dan havalimanına 50 dakika" |
 
 ### İlk hafta çekim listesi
+
+Facebook'ta tasarım fotoğraf gönderisi artık planlanmıyor. Gerçek çekim gelene kadar Facebook ve Instagram'a yeni tasarım gönderisi eklenmez; mevcut planlı tasarım gönderileri sahibi isterse iptal edilir.
 
 Telefonla, dikey, gün ışığında. Her sahneyi en az 5 saniye sabit tut; düzenlemeyi Claude yapar.
 
