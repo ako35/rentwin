@@ -613,3 +613,63 @@ Telefonla, dikey, gün ışığında. Her sahneyi en az 5 saniye sabit tut; düz
 - Her Reels için ilk 48 saatteki izlenme, ortalama izlenme süresi, paylaşım ve kaydetme sayısı.
 - Profil ziyareti ve Instagram/Facebook'tan gelen WhatsApp mesajı.
 - Dört hafta sonra gerçek çekimler, tasarım görsellerle (0–58 gösterim) ve çizilmiş Reels'le (202) karşılaştırılır. En iyi giden türden daha çok çekilir.
+
+## 12. Takipçi artırma: hızlı ama kurallara uygun yollar (29 Kasım 2026)
+
+Sahibi: "Takipçi kasabileceğim yollar bul ve gerçekçi Reels'ler hazırla."
+
+**Durum (29 Kasım):** Instagram 652 takipçi, 1.600 takip. Gönderiler takip getirmiyor: 36 paylaşımda toplam takip 0–1. Takipçilerin çoğu, 22 Kasım'daki toplu takiple gelen Aliağa dışı hesaplar (§10).
+
+**Kullanılmayanlar:**
+- Takipçi satın almak.
+- Bot ve otomatik takip uygulamaları.
+- Toplu takip edip bırakmak.
+
+Nedeni:
+- Instagram sahte takipçiyi tespit edip hesabın erişimini düşürüyor; engel ve kapatma riski var.
+- Aliağa dışından gelen takipçi araç kiralamıyor.
+- Instagram Reels'i önce takipçilere gösterdiği için yanlış kitle, videoların yayılmasını da yavaşlatıyor. Fotoğraf gönderilerinin erişiminin her hafta düşmesi (612 → 72) bunun işareti.
+
+### A. Bir kerelik hesap ayarları (telefondan, 10 dakika, sahibi)
+
+| # | Ne | Neden |
+|---|---|---|
+| 1 | Instagram'da **ad** alanı: "Rentwin Araç Kiralama \| Aliağa". Kullanıcı adı aynı kalır. | Instagram araması ad alanını tarar. "aliağa araç kiralama" arayanlara hesap çıkar. Ad 14 günde en fazla 2 kez değişir. |
+| 2 | Biyografiye `rentwin.com.tr` bağlantısı | Yalnızca uygulamadan eklenebiliyor. |
+| 3 | Hesaplar Merkezi › Kişisel bilgiler › İletişim bilgileri'ne işletme telefonu | Numaranızı rehberine kaydetmiş müşterilere Rentwin "önerilen hesap" olarak çıkar. |
+| 4 | Octavia yıkama Reels'ini (1.471 izlenme) profilin en üstüne **sabitle** | Profile gelen ilk gerçek videoyu görür. |
+| 5 | Öne çıkan hikâyeler: Araçlarımız, Teslimler, Yorumlar, Havalimanı | Gerçek hikâyelerden oluşur, profil dolu ve güvenilir görünür. |
+| 6 | Takip temizliği: günde 30–50 Aliağa dışı hesabı bırak | 1.600 takip / 652 takipçi oranı spam hesabı gibi görünüyor. |
+
+### B. Her Reels'te
+
+- İlk saniyede hareket ve ekranda bir cümle. Süre 7–15 saniye.
+- Instagram uygulamasından o haftanın popüler sesi eklenir.
+- Konum etiketi "Aliağa". Açıklamada insanların aradığı kelimeler geçer: "aliağa araç kiralama", "kiralık araç", model adı.
+- **Deneme Reels:** Instagram uygulamasında paylaşırken "Deneme" seçeneği açılır. Video yalnızca takipçi olmayanlara gösterilir; iyi giderse profile eklenir.
+- Aynı video Facebook Reels, Instagram ve YouTube Shorts'a gider.
+- Yorumlara bir saat içinde cevap verilir. Soru soran yoruma kısa bir videoyla cevap vermek yeni bir Reels demektir.
+
+### C. Yerel insanları takipçiye çevirmek (en hızlı organik yollar)
+
+| # | Yöntem | Kim |
+|---|---|---|
+| 1 | Her Reels **WhatsApp Business durumunda** da paylaşılır, altına Instagram bağlantısı. Rehberdeki müşterilerin hepsi yerel. | Sahibi (30 sn) |
+| 2 | Araçların güneşliğine ve ofis masasına **"Instagram'da takip edin" QR kartı** | Kartı Claude hazırlar, sahibi bastırır |
+| 3 | Teslimde ricası: "Aracınızla bir hikâye paylaşıp @rentwin_tr'yi etiketlerseniz biz de paylaşırız." Karşılığında indirim yok. | Sahibi |
+| 4 | **Ortak gönderi (Collab):** MyVista, oteller, kafelerle tek Reels iki hesabın akışında birden çıkar. | Anlaşma: sahibi · gönderi: Claude |
+| 5 | **Yerel etkileşim:** Aliağa sayfalarının paylaşımlarına günde 10–15 gerçek, gönderiye özel yorum | Taslak: Claude · onay: sahibi |
+| 6 | Günde 20–30 yerel hesabı takip etmek (Aliağa, Foça, Menemen, Bergama, Dikili; kişi ve işletme) | Sahibi ya da Claude (onayla) |
+
+### D. Gerçek Reels üretimi
+
+- Betik: `reels/make-real-reel.cjs <spec.json>`. Gerçek videoyu 9:16'ya kırpar ya da bulanık zeminle sığdırır, ekrana yazı koyar ve sona Rentwin kartını ekler. Sessiz çıkar; müzik uygulamadan eklenir.
+- Bilgisayarda bellek az (29 Kasım'da 0,8 GB boş), bu yüzden kodlayıcı 2 iş parçacığıyla çalışır.
+- İlk iş: `reels/reel-gece-7-24.mp4` (8 sn). 19 Kasım'daki gerçek gece çekimi: Octavia benzinlikte, stop lambaları yanıyor. Ekranda "Gece yarısı araç mı lazım?" → "Rentwin 7/24 açık". Spec: `reels/reel-gece-7-24.json`.
+- Yeni Reels için gereken tek şey yeni çekim (§11 çekim listesi). `C:\temp\rentwin-cekimler\` klasörüne bırakılan her çekim aynı gün düzenlenir.
+
+### Hedef ve ölçüm (4 hafta)
+
+- Haftada 3 gerçek Reels. Ortalama izlenme 1.000'in üstünde.
+- Ayda +300 takipçi, çoğu Aliağa ve çevresinden. Instagram › Profesyonel panel › Takipçiler › Konumlar'dan kontrol edilir.
+- Business Suite rakamları her pazartesi okunur. Uygulamanın tarayıcısında oturum 29 Kasım'dan beri açık.

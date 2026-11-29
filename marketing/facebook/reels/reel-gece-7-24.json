@@ -1,0 +1,27 @@
+{
+  "output": "reel-gece-7-24.mp4",
+  "cover": { "at": 3.2, "output": "reel-gece-7-24-kapak.jpg" },
+  "segments": [
+    {
+      "src": "../../google/gorseller/video-skoda-gece-benzinlik.mp4",
+      "from": 1.2,
+      "to": 7.1,
+      "layout": "crop",
+      "cropX": 0.47,
+      "texts": [
+        { "text": "Gece yarısı\naraç mı lazım?", "from": 0, "to": 2.6, "pos": "top" },
+        { "text": "Rentwin 7/24 açık", "from": 2.6, "to": 6, "pos": "top" },
+        { "text": "Skoda Octavia · otomatik", "from": 2.6, "to": 6, "pos": "bottom", "size": "small" }
+      ]
+    }
+  ],
+  "endCard": {
+    "seconds": 2.2,
+    "lines": [
+      { "text": "Rentwin Araç Kiralama", "size": 66 },
+      { "text": "Aliağa · 7/24 açık", "size": 54, "color": "#3eb846" },
+      { "text": "0507 350 31 35", "size": 54 },
+      { "text": "rentwin.com.tr", "size": 44, "color": "#cfd8d2" }
+    ]
+  }
+}
