@@ -543,6 +543,7 @@ Sahibi: "Paylaşımlar çok izlenmiyor, daha gerçekçi paylaşımlar yapmamız 
 - İlk Reels 202 izlendi, ama o da çizilmiş sahnelerden yapılmıştı.
 - Yerel bir hizmet işletmesinde insanlar reklam afişine değil, **gerçek araca, gerçek ofise ve işletmenin sahibine** güvenir.
 - Instagram ve Facebook, telefonla çekilmiş, ilk 2 saniyesi merak uyandıran dikey videoları takipçi olmayanlara daha çok gösteriyor.
+- **Kanıt (29 Kasım, herkese açık izlenme sayıları):** Tek gerçek çekim olan Octavia yıkama videosu ("Her kiralamadan önce araçlarımız yıkanıp hazırlanır") Instagram'da **1.471** kez izlendi. Tasarım Reels'ler 299 ("Ekibinizin araçları") ve 589 ("Aracınız hazır") kez izlendi. Facebook'ta 8 Reels var: gerçek çekim 241 izlenmeyle en üstte, tasarımlar 28–214. Facebook her yeni Reels'i yaklaşık 200 kişilik bir deneme kitlesine gösteriyor, asıl fark Instagram'da. Instagram: 13 gönderi, 652 takipçi, 1.600 takip.
 
 **Bundan sonra kurallar:**
 - Hazır görsel, stok fotoğraf, yapay zekâ görseli ve afiş tarzı fiyat kartı yok. Fiyat gerekiyorsa videonun sonunda tek satır yazı.
