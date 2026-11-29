@@ -655,7 +655,7 @@ Nedeni:
 | # | Yöntem | Kim |
 |---|---|---|
 | 1 | Her Reels **WhatsApp Business durumunda** da paylaşılır, altına Instagram bağlantısı. Rehberdeki müşterilerin hepsi yerel. | Sahibi (30 sn) |
-| 2 | Araçların güneşliğine ve ofis masasına **"Instagram'da takip edin" QR kartı** | Kartı Claude hazırlar, sahibi bastırır |
+| 2 | Araçların güneşliğine ve ofis masasına **"Instagram'da takip edin" QR kartı**: `gorseller/instagram-qr-kart-a6.png` (A6, 29 Kasım; QR `instagram.com/rentwin_tr` adresine açılıyor, çözümlenerek test edildi) | Hazır, sahibi bastırır |
 | 3 | Teslimde ricası: "Aracınızla bir hikâye paylaşıp @rentwin_tr'yi etiketlerseniz biz de paylaşırız." Karşılığında indirim yok. | Sahibi |
 | 4 | **Ortak gönderi (Collab):** MyVista, oteller, kafelerle tek Reels iki hesabın akışında birden çıkar. | Anlaşma: sahibi · gönderi: Claude |
 | 5 | **Yerel etkileşim:** Aliağa sayfalarının paylaşımlarına günde 10–15 gerçek, gönderiye özel yorum | Taslak: Claude · onay: sahibi |
