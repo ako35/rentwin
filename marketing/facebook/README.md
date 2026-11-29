@@ -533,3 +533,66 @@ Sahibi 22 Kasım'da bu sayfaların takipçilerini her gün otomatik olarak belli
 - `rentwin-instagram-yerel-etkilesim` — Pazartesi–Cumartesi 11:00: yerel sayfaların son paylaşımlarına yorum taslakları; sahibi onaylamadan yorum yazılmaz. Kurallar ve kayıt: `C:\workspace\rentwin-sosyal-medya\etkilesim\README.md`, `log.md`.
 - `rentwin-instagram-haftalik-takip` (adı eski kaldı, artık günlük) — Pazartesi–Cumartesi 15:00: tek tek kontrol edilen en fazla 6 yerel işletme hesabı takip edilir; öncelik müşteri ya da iş ortağı olabilecek firmalar ve oteller. Kayıt: `C:\workspace\rentwin-sosyal-medya\etkilesim\takip-log.md`.
 - `rentwin-google-haftalik-gonderi` — Perşembe 10:00: Google İşletme Profili için bir gönderi taslağı (metin ve 1200×900 görsel) hazırlanır; sahibi onaylamadan yayınlanmaz. Kurallar ve kayıt: `marketing/google/README.md`.
+
+## 11. Gerçek çekim planı (29 Kasım 2026)
+
+Sahibi: "Paylaşımlar çok izlenmiyor, daha gerçekçi paylaşımlar yapmamız gerekiyor."
+
+**Neden:**
+- Tasarım görseller (fiyat kartı, kampanya afişi) Facebook'ta 0–24, Instagram'da 28–58 kez gösterildi.
+- İlk Reels 202 izlendi, ama o da çizilmiş sahnelerden yapılmıştı.
+- Yerel bir hizmet işletmesinde insanlar reklam afişine değil, **gerçek araca, gerçek ofise ve işletmenin sahibine** güvenir.
+- Instagram ve Facebook, telefonla çekilmiş, ilk 2 saniyesi merak uyandıran dikey videoları takipçi olmayanlara daha çok gösteriyor.
+
+**Bundan sonra kurallar:**
+- Hazır görsel, stok fotoğraf, yapay zekâ görseli ve afiş tarzı fiyat kartı yok. Fiyat gerekiyorsa videonun sonunda tek satır yazı.
+- Her paylaşım gerçek bir çekim: Rentwin'in kendi aracı, ofisi, çalışanı ya da gerçek bir teslim.
+- Kısa ve dikey: 7–20 saniye, 9:16. İlk 2 saniyede ekranda bir cümle olur ("Aracınız size gelmeden önce 👇" gibi).
+- Konuşan video, sessiz videodan daha çok izlenir. Sahibinin kameraya bakıp 15–20 saniye bir soruyu cevaplaması en güven veren içeriktir.
+- Müzik telefondaki Instagram ya da Facebook uygulamasından, o haftanın popüler seslerinden eklenir. Bu, erişimi artırır.
+
+### İçerik türleri
+
+| Tür | Ne çekilir | Örnek ilk cümle |
+|---|---|---|
+| Hazırlık | Yıkama, iç temizlik, lastik ve yağ kontrolü, yakıt | "Aracınız size gelmeden önce 👇" |
+| Teslim anı | Anahtar teslimi, aracın yola çıkışı (müşterinin izniyle; istemezse yalnızca eller) | "Bugünkü teslimat: Transit Çift Kabin, Aliağa" |
+| Araç turu | Aracın etrafında yürüyüş, kapılar, kabin, bagaj veya kasa; sahibinin sesiyle 2–3 bilgi | "6 kişilik kabin + kasa, B ehliyetle" |
+| Sorulara cevap | Sahibi kameraya: müşterilerin gerçekten sorduğu sorular | "En çok sorulan soru: depozito alıyor musunuz?" |
+| 7/24 | Gece teslim, sabah erken açılış (yalnızca gerçekten olduysa) | "Saat 23:40, havalimanından dönen müşterimizin aracı hazır" |
+| Yorumlar | Gerçek bir Google yorumunun ekran görüntüsü + o aracın kısa videosu | "Müşterimiz ne dedi?" |
+| Yerel | Aliağa'dan yol ve manzara, havalimanına giden yol, sanayi bölgesine teslim | "Aliağa'dan havalimanına 50 dakika" |
+
+### İlk hafta çekim listesi
+
+Telefonla, dikey, gün ışığında. Her sahneyi en az 5 saniye sabit tut; düzenlemeyi Claude yapar.
+
+1. **Sabah hazırlık:** bir aracın yıkanması, süpürülmesi, torpidonun silinmesi, lastiğe bakılması. 4 kısa sahne, toplam 20–30 saniye ham çekim.
+2. **Transit Çift Kabin turu:** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sahibinin sesiyle: "Altı kişilik kabin, arkada kasa, B ehliyetle kullanılıyor, aylık kiralanabiliyor."
+3. **Sorulara cevap 1, depozito:** ofiste, kameraya bakarak: "Bize en çok sorulan soru: depozito alıyor musunuz? Hayır, almıyoruz..." 15–20 saniye.
+4. **Sorulara cevap 2, HGS:** "Bazı firmalar HGS'yi ikinci kez KDV ekleyerek faturalıyor. Biz geçiş ücretini ödediğimiz tutarla, tarihleriyle yansıtıyoruz." Bu soru 19 Kasım'da gerçek bir firmadan geldi.
+5. **Bir teslim:** o hafta gerçekleşen bir teslimde anahtarın verilmesi ve aracın çıkışı. Müşteriye sor; istemezse yüzü değil, yalnızca eller ve araç.
+6. **Ofis ve tabela:** ofisin dışı, "Rentwin Araç Kiralama" tabelası, içerisi. 10 saniye. Hem Reels kapanışı hem Google profili için kullanılır.
+
+**Dikkat:**
+- Müşterinin yüzü ve sesi yalnızca izniyle (KVKK). Müşterinin plakası ve belgeleri görünmesin.
+- Rafineri, liman gibi tesislerin içinde ya da kapısında çekim yapılmaz; güvenlik kuralları buna izin vermez.
+- Gerçekte olmayan bir şey canlandırılmaz. "Gece teslim" videosu ancak gerçekten gece teslim olduysa çekilir.
+
+### Akış
+
+1. Sahibi çekimleri telefondan bilgisayara aktarır: `C:\temp\rentwin-cekimler\` klasörü. WhatsApp Web'den kendine gönderip indirmek de olur. Klasör adı tarih olsun, ör. `2026-11-30`.
+2. Claude videoları düzenler:
+   - ffmpeg ile kırpma ve renk düzeltme,
+   - ilk 2 saniyede ekran yazısı,
+   - konuşan videolara Türkçe altyazı,
+   - sonda 1,5 saniyelik Rentwin kartı (adres ve telefon).
+3. Claude açıklama metnini ve etiketleri yazar, ardından sahibine gösterir.
+4. Sahibinin onayıyla Business Suite'te planlanır. Facebook'ta müzik Business Suite'ten eklenir. Instagram'da müzik isteniyorsa gönderiyi sahibi Instagram uygulamasından paylaşır; video ve metin hazır gelir.
+5. **Ritim:** haftada 3 Reels (Pazartesi, Çarşamba, Cuma 19:30). Her gün 1–2 hikâye: o günün kısa ve düzenlenmemiş anları, ör. yola çıkan araç ya da ofiste sabah.
+
+### Nasıl ölçülecek
+
+- Her Reels için ilk 48 saatteki izlenme, ortalama izlenme süresi, paylaşım ve kaydetme sayısı.
+- Profil ziyareti ve Instagram/Facebook'tan gelen WhatsApp mesajı.
+- Dört hafta sonra gerçek çekimler, tasarım görsellerle (0–58 gösterim) ve çizilmiş Reels'le (202) karşılaştırılır. En iyi giden türden daha çok çekilir.
