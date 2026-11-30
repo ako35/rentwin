@@ -208,7 +208,7 @@ Gerçek kiralama firmalarının kendi siteleri arasında çoğu aramada Rentwin 
 4. Sık değişiklik: 22 Kasım'da sayfa ayrımı yapıldı, 25 Kasım'da başlıklar değişti. Her değişiklikten sonra Google sayfayı yeniden değerlendirir.
 5. Herkes aynı sonucu görmüyor: konum, oturum ve geçmiş sonucu değiştiriyor. Haritalar kutusu organik sonuçların üstünde.
 
-**Yapılan (950dee9):** Fiyat, ticari ve uzun dönem sayfalarının sonuna ana sayfaya "Aliağa Araç Kiralama" bağlantısı eklendi. React sayfasında da botlara giden sayfada da aynı. Google'a bu aramanın asıl sayfasının ana sayfa olduğunu söyler. Başlıklara bu kez dokunulmadı: dört hafta yeni başlık değişikliği yok.
+**Yapılan (950dee9):** Fiyat, ticari ve uzun dönem sayfalarının sonuna ana sayfaya "Aliağa Araç Kiralama" bağlantısı eklendi. React sayfasında da botlara giden sayfada da aynı. Google'a bu aramanın asıl sayfasının ana sayfa olduğunu söyler. Başlıklara bu kez dokunulmadı: dört hafta yeni başlık değişikliği yok. Aynı gün canlıda doğrulandı ve fiyat sayfası için Search Console'dan "Dizine eklenmesini iste" gönderildi ("Dizine eklenmesi istendi").
 
 **Sıradakiler (sitenin dışında, asıl kalıcılığı sağlayacak olanlar):**
 - **Yer siteleri:** Google aramada "Yer siteleri" kutusunda şu dizinleri gösteriyor: Bulurum.com, İzmir İş Rehberi, Yolcu360, Yandex, Armut. Rentwin'in bu dizinlerde aynı ad, adres ve telefonla kaydı olmalı. Yolcu360'ta tedarikçi olmak hem bağlantı hem rezervasyon getirir. Hesapları sahibi açar.
