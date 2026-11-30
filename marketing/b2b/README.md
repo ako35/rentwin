@@ -162,4 +162,6 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 - **Kesintiler:**
   - Webmail oturumu bir kez gönderim ortasında düştü. Polser'e giden o sıradaki e-posta gitmemişti; yeniden gönderildi.
   - Sunucu, günün 75. e-postasından sonra göndermeyi kabul etmedi. Goldenstone ve Liberty Marine Taslaklar'a düştü. Büyük ihtimalle sağlayıcının saatlik ya da günlük gönderim sınırı.
-- **Kalan:** 20 firma bekliyor (Goldenstone ve Liberty Marine dahil). Webmail'in tek seferde güvenle gönderdiği sayı yaklaşık 75.
+- **Kalan 20 (aynı akşam):** Sahibi "şimdi gönder" dedi. Saat 23:03'te önce tek e-posta denendi; gittiği için sınırın saatlik olduğu anlaşıldı. 23:04–23:07 arasında 20 firmanın 20'sine de gitti, hepsi Gönderilenler'de. Taslaklar'a yeni bir şey düşmedi. Yani sınır günlük değil: ~75 e-postadan sonra yaklaşık bir saat beklemek yetiyor.
+- **Akşamın geri dönmeleri:** Ray Port, Şimşekoğlu Otomotiv, Teknopet (destek@) adresleri yok → "geçersiz". Uzmar'ın (izmir@) sunucusu "relaying blocked" ile reddetti → "hata" (alıcı tarafında yapılandırma sorunu).
+- **Liste bitti:** 161 gönderildi, 7 hata, 6 geçersiz, 1 olumlu (Güneş Paslanmaz), 1 çıkarıldı, **0 bekliyor**.
