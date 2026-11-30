@@ -150,3 +150,16 @@ Araç filomuz: https://rentwin.com.tr/vehicles?utm_source=email&utm_medium=b2b&u
 ## Takip tablosu önerisi
 
 Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tarihi**, **Yanıt** (Olumlu / Olumsuz / Çıkmak istedi), **Not**. Olumlu dönenleri admin panelinde müşteri olarak açın; ilk kontrattan sonra onlara da "Google Yorumu İste" mesajı gönderilebilir.
+
+**30 Kasım 2026, kalan firmalar (Parti 3–5):**
+- **Onay ve metin:** Sahibi "listedeki tüm şirketlere gönder, geciktirme" dedi ve metinlerin Ford Transit Çift Kabin ile binek araçları öne çıkarmasını istedi, yalnızca model adlarıyla. Konu satırları:
+  - Büyük tesis: "Ford Transit Çift Kabin ve binek araç kiralama — Rentwin Araç Kiralama, Aliağa"
+  - KOBİ: "[Firma] için Ford Transit Çift Kabin ve binek araç kiralama — Aliağa"
+- **Model listesi:** Ford Transit Çift Kabin; binek: Egea, Clio, Taliant, Octavia; diğer: Fiorino, Doblo (büyük tesislerde Jumpy SpaceTourer de var).
+- **Bağlantılar:** Büyük tesis e-postası uzun dönem kiralama sayfasına, KOBİ e-postası araç listesine gidiyor.
+- **Atlanan:** Sh Lojistik'in KEP adresi (KEP normal e-posta kabul etmez); "çıkarıldı" olarak işaretlendi.
+- **Gönderilen:** Uygulamanın tarayıcısından 75 e-posta. Hepsi Gönderilenler'de ve plan dosyasında.
+- **Kesintiler:**
+  - Webmail oturumu bir kez gönderim ortasında düştü. Polser'e giden o sıradaki e-posta gitmemişti; yeniden gönderildi.
+  - Sunucu, günün 75. e-postasından sonra göndermeyi kabul etmedi. Goldenstone ve Liberty Marine Taslaklar'a düştü. Büyük ihtimalle sağlayıcının saatlik ya da günlük gönderim sınırı.
+- **Kalan:** 20 firma bekliyor (Goldenstone ve Liberty Marine dahil). Webmail'in tek seferde güvenle gönderdiği sayı yaklaşık 75.
