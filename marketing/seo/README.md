@@ -167,3 +167,50 @@ Search Console bildirimi: 22 Kasım itibarıyla son 28 günde Google Arama'dan *
 - Her 2 haftada bir Search Console: "aliağa araç kiralama", "aliaga rent a car", "aliağa araç kiralama fiyatları" sorgularının 28 günlük ortalama konumu ve gösterimi.
 - Haritalar'da "aliağa araç kiralama" sırası (bugün 8).
 - Google profilindeki yorum sayısı (bugün 7) ve dış bağlantı sayısı (bugün 6 bağlantı, 2 site).
+
+## 30 Kasım 2026: "Neden kalıcı olamıyoruz?"
+
+Sahibi: "Aşağılara düşmüşüz, neden kalıcı olamıyoruz anlamadım."
+
+**Search Console, 12 Eylül – 28 Kasım:** 84 tıklama, 812 gösterim, tıklama oranı %10,3, ortalama sıra 14,5. "aliağa araç kiralama" sorgusu: 10 tıklama, 143 gösterim, ortalama sıra 5,1.
+
+**Günlük seyir ("aliağa araç kiralama"):**
+- Eylül sonu – 7 Kasım: neredeyse hiç gösterim yok (25 Ekim'de 32. sıra).
+- 8 Kasım'dan sonra hızlı yükseliş: 16,5 → 11,5 → 5,8.
+- 17–25 Kasım: 2.–3. sıra.
+- 26–28 Kasım: 5,7 / 5,8 / 4,8.
+
+Günlük gösterim 1–20 arasında. Bu kadar az veride ortalama sıra bir iki aramayla büyük oynuyor.
+
+**Asıl neden: Google iki sayfa arasında gidip geliyor.** Aynı sorguda:
+- Ana sayfa: 3 ayda 86 gösterim, ortalama 2,6. 25–28 Kasım'da 8 gösterim, sıra **1,0**.
+- Fiyat sayfası: 3 ayda 11 gösterim, ortalama 8,4. 25–28 Kasım'da 9 gösterim, sıra **8,2**.
+- /vehicles: 46 gösterim, ortalama 8,3.
+
+Google ana sayfayı seçtiğinde 1. sıradasınız, fiyat sayfasını seçtiğinde 8. sıradasınız; ortalama bu yüzden düştü.
+
+**Canlı kontrol (30 Kasım, oturumsuz Google, ofisteki bilgisayar):**
+
+| Arama | Rentwin | Öndekiler |
+|---|---|---|
+| aliağa araç kiralama | 4 (fiyat sayfası) | sahibinden, enuygun, Dinç'in Instagram'ı |
+| aliağa araç kiralama fiyatları | 3 | sahibinden, enuygun |
+| aliağa kiralık araç | 4 | sahibinden, enuygun, Dinç Instagram |
+| aliağa oto kiralama | 5 | + sairturizm.com (4.) |
+| aliağa rent a car | 7 (ana sayfa) | + aliagarentacar.com, sairturizm.com |
+
+Gerçek kiralama firmalarının kendi siteleri arasında çoğu aramada Rentwin en üstte. sairturizm.com (Şair Turizm Oto Kiralama) hep hemen yanında. Haritalar kutusunun ilk üçü: Dinç (36 yorum), Ensar (34, 24 saat), Acar (8). Rentwin bu üçün içinde değil.
+
+**Neden kalıcı değil (özet):**
+1. Aynı aramada iki Rentwin sayfası yarışıyor.
+2. Arama hacmi küçük; günlük sıra birkaç aramayla oynuyor.
+3. Site yeni (Eylül 2026) ve dış bağlantı az (15 Kasım'da 6 bağlantı, 2 site). Google yeni siteleri aylarca dener; sıra bağlantı ve zamanla oturur.
+4. Sık değişiklik: 22 Kasım'da sayfa ayrımı yapıldı, 25 Kasım'da başlıklar değişti. Her değişiklikten sonra Google sayfayı yeniden değerlendirir.
+5. Herkes aynı sonucu görmüyor: konum, oturum ve geçmiş sonucu değiştiriyor. Haritalar kutusu organik sonuçların üstünde.
+
+**Yapılan (950dee9):** Fiyat, ticari ve uzun dönem sayfalarının sonuna ana sayfaya "Aliağa Araç Kiralama" bağlantısı eklendi. React sayfasında da botlara giden sayfada da aynı. Google'a bu aramanın asıl sayfasının ana sayfa olduğunu söyler. Başlıklara bu kez dokunulmadı: dört hafta yeni başlık değişikliği yok.
+
+**Sıradakiler (sitenin dışında, asıl kalıcılığı sağlayacak olanlar):**
+- **Yer siteleri:** Google aramada "Yer siteleri" kutusunda şu dizinleri gösteriyor: Bulurum.com, İzmir İş Rehberi, Yolcu360, Yandex, Armut. Rentwin'in bu dizinlerde aynı ad, adres ve telefonla kaydı olmalı. Yolcu360'ta tedarikçi olmak hem bağlantı hem rezervasyon getirir. Hesapları sahibi açar.
+- **sairturizm.com:** Bu aramalarda 4.–5. sırada çıkan kendi siteniz. Oradan rentwin.com.tr'ye görünür bir "online rezervasyon" bağlantısı, aynı sektörden ve yerelden en değerli bağlantı olur.
+- **Google yorumları:** Haritalar kutusuna girmenin yolu. "Google Yorumu İste" listesindeki müşterilere mesaj.
