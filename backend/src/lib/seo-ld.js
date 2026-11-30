@@ -1081,6 +1081,9 @@ const renderLandingBody = ({ page, canonicalPath, vehicles, priceRows = [] }, lo
     `<p><a href="tel:${htmlEsc(business.phoneE164)}">${htmlEsc(shared.call.replace("{{phone}}", displayPhone(business.phoneE164)))}</a>` +
     ` · ${link("/contact", shared.contactForm)}</p></section>` +
     `<p>${htmlEsc(copy.relatedLead)} ${link(page.relatedPath, copy.relatedLabel)}</p>` +
+    // Names the homepage as the "Aliağa araç kiralama" page (KEEP IN SYNC with
+    // src/pages/common/landing/page.jsx).
+    `<p>${htmlEsc(shared.homeLead)} ${link("/", shared.homeLink)}</p>` +
     "</main>"
   );
 };

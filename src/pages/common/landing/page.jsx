@@ -311,6 +311,15 @@ const LandingPage = ({ variant }) => {
             {copy.relatedLabel} <BsArrowRight />
           </AppLink>
         </p>
+        {/* Anchor text names the homepage as the "Aliağa araç kiralama" page, so
+            Google stops swapping these landing pages in for it (KEEP IN SYNC
+            with the bot body in backend/src/lib/seo-ld.js). */}
+        <p className="landing__related">
+          {t("shared.homeLead")}{" "}
+          <AppLink to={routes.home}>
+            {t("shared.homeLink")} <BsArrowRight />
+          </AppLink>
+        </p>
       </Container>
       <Spacer />
     </>
