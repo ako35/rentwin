@@ -212,5 +212,5 @@ Gerçek kiralama firmalarının kendi siteleri arasında çoğu aramada Rentwin 
 
 **Sıradakiler (sitenin dışında, asıl kalıcılığı sağlayacak olanlar):**
 - **Yer siteleri:** Google aramada "Yer siteleri" kutusunda şu dizinleri gösteriyor: Bulurum.com, İzmir İş Rehberi, Yolcu360, Yandex, Armut. Rentwin'in bu dizinlerde aynı ad, adres ve telefonla kaydı olmalı. Yolcu360'ta tedarikçi olmak hem bağlantı hem rezervasyon getirir. Hesapları sahibi açar.
-- **sairturizm.com:** Bu aramalarda 4.–5. sırada çıkan kendi siteniz. Oradan rentwin.com.tr'ye görünür bir "online rezervasyon" bağlantısı, aynı sektörden ve yerelden en değerli bağlantı olur.
+- **sairturizm.com:** Şair Turizm de sahibinin şirketi ama ayrı bir işletme olarak kalacak. 30 Kasım'da sahibi yine söyledi (22 Kasım'daki kararla aynı): iki site ve profil karıştırılmaz, birbirine bağlantı verilmez, öneri olarak da getirilmez.
 - **Google yorumları:** Haritalar kutusuna girmenin yolu. "Google Yorumu İste" listesindeki müşterilere mesaj.
