@@ -165,3 +165,17 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 - **Kalan 20 (aynı akşam):** Sahibi "şimdi gönder" dedi. Saat 23:03'te önce tek e-posta denendi; gittiği için sınırın saatlik olduğu anlaşıldı. 23:04–23:07 arasında 20 firmanın 20'sine de gitti, hepsi Gönderilenler'de. Taslaklar'a yeni bir şey düşmedi. Yani sınır günlük değil: ~75 e-postadan sonra yaklaşık bir saat beklemek yetiyor.
 - **Akşamın geri dönmeleri:** Ray Port, Şimşekoğlu Otomotiv, Teknopet (destek@) adresleri yok → "geçersiz". Uzmar'ın (izmir@) sunucusu "relaying blocked" ile reddetti → "hata" (alıcı tarafında yapılandırma sorunu).
 - **Liste bitti:** 161 gönderildi, 7 hata, 6 geçersiz, 1 olumlu (Güneş Paslanmaz), 1 çıkarıldı, **0 bekliyor**.
+
+**1 Aralık 2026, "Kontrol edilecekler" listesinden 6. parti (henüz gönderilmedi):**
+- **Neden:** İlk liste bitince sahibi, Excel'deki doğrulanmamış 303 adresin kontrol edilip yeni liste hazırlanmasını istedi.
+- **Yöntem:** Her satırın web sitesi indirildi (242 site). Sitede firma adı, Aliağa/İzmir adresi ve e-posta arandı; sonra adaylar tek tek okundu.
+- **Sonuç (303 satır):**
+  - 41 firma doğrulandı ve plana 6. parti olarak eklendi (14 büyük tesis, 27 KOBİ; metin 30 Kasım'daki Transit + binek metni, fiyatsız).
+  - 93 satırda site başka bir firmaya ait (aynı adlı başka şehir firması, hukuk bürosu, kişisel site vb.).
+  - 27 satırda e-posta alan adı satıcısına/web ajansına ait ya da site park sayfası.
+  - 20 satır ŞOK Market şubesi (zincir; elendi). 38 satırda e-posta yok.
+  - Ad tutan ama konumu doğrulanamayan 63 satırdan yalnızca ünvanı sitede birebir geçen 3 firma alındı; İzmir'e bağlanan 27 satırdan 8'i alındı.
+- **Adres seçimi:** Satırdaki kişisel adres sitede yoksa sitedeki genel adres kullanıldı (Abuturab, Viensco, Makpet). KEP adresleri kullanılmadı.
+- **Dikkat:** Efeser Turizm'in ünvanında "otomotiv kiralama" geçiyor (sitesi personel taşımacılığı); rakip sayılırsa çıkarılabilir.
+- **Firmalar:** Olwen Gıda, Albayım Grup, Prebeton, Ecopolymer, Kutlutaş, Medfer Metal, Sabırlılar, Egelioğlu Petrol, Omkas, DemirStorm İnşaat, Metalance, Bartek Elektrik, Evakim, Maritica, Ramçelik, Bagosan Kimya, Ceon Kimya, Aliağatank, Efeser Turizm, Egebot Denizcilik, Egeliport Lojistik, Leyport, Makpet Enerji, Petlojistik, Ultrans, Abuturab, Ferromas Demir Çelik, Bahçedent, Wemosis Yazılım, Yılmazer, Frigoduman, Zenweld, Reysaş Lojistik, Biyodem Kimya, Usteel, Viensco Yazılım, DNZ Taşımacılık, İçkale, Altın Güç Çelik Yapı, Shaya Kahve, Toreks Enerji.
+- **Gönderim:** Sahibinin o günkü onayıyla. Saatte en fazla ~70; önce tek e-postayla dene.
