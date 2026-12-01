@@ -288,7 +288,7 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 - **Sonrasında kontrol:** Kaydı Cloudflare'in yetkili sunucusundan (ajay.ns.cloudflare.com) sorgula. Yeni `p=` 392 karakter olmalı, 2048 bit RSA olarak okunmalı ve yukarıdaki değerle aynı olmalı.
 
 **Hatırlatma (7–10 Aralık 2026) — planlandı 1 Aralık:**
-- **İstek:** Sahibi 1 Aralık'ta "maillere dönüş alamadım, önümüzdeki hafta tüm şirketlere tekrar bir hatırlatma maili göndereceğiz" dedi.
+- **İstek:** Sahibi 1 Aralık'ta "maillere dönüş alamadım, önümüzdeki hafta tüm şirketlere tekrar bir hatırlatma maili göndereceğiz" dedi. Aynı gün metinleri ve takvimi onayladı ("Uygun"). Gönderim için her gün ayrıca onay gerekir.
 - **Alıcılar:** İlk e-postası ulaşan 261 firma (ilk planda durumu "gönderildi" olanlar). Geri dönenler (hata, geçersiz), yanıt verenler (Güneş Paslanmaz) ve çıkarılan KEP adresi dahil değil. Gönderim günü liste yeniden süzülür; o güne kadar geri dönen, yanıt veren ya da "çıkarın" diyen firmaya hatırlatma gitmez. Her firmaya en fazla bir hatırlatma.
 - **Takvim** (her firma ilk e-postadan ~1–3 hafta sonra alır; saatte en fazla 45, sonra bir saat ara):
   - Pzt 7 Ara: 70 (1. ve 2. parti, 18 ve 26 Kasım'da gidenler)
