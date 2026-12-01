@@ -227,12 +227,22 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   - Otomatik yanıtlar: Anatolia Porselen ("en kısa sürede dönülecek"), Shaya Kahve ("mesajınız ulaştı").
 - **Toplam plan (286 kayıt):** 261 gönderildi, 12 hata, 11 geçersiz, 1 olumlu, 1 çıkarıldı, **0 bekliyor**.
 
-**⚠️ DKIM sorunu (1 Aralık'ta bulundu):**
+**⚠️ DKIM sorunu (1 Aralık'ta bulundu ve kesinleşti; düzeltme bekliyor):**
 - **Ne görüldü:** Ravago'nun Microsoft 365 sunucusundan dönen bildirimde `dkim=fail (invalid public key)` ve `dkim=fail (no key for signature)` yazıyor. SPF ve DMARC geçiyor.
-- **Neden 1 – DNS'teki anahtar bozuk:** Cloudflare'deki `mail._domainkey.rentwin.com.tr` TXT kaydında `p=` değeri 391 karakter. 2048 bitlik anahtar 392 karakter olmalı. Kayıt 255 + 147 olarak iki parçaya bölünmüş, bir karakter düşmüş. Anahtar okunamıyor.
-- **Neden 2 – Webmail ikinci imzayı yanlış seçiciyle atıyor:** Webmail (IceWarp) ikinci bir imzayı `s=mail._domainkey` seçicisiyle atıyor. Doğru değer `mail` olmalı; DNS'te `mail._domainkey._domainkey` diye bir kayıt yok.
-- **Etkisi:** Alıcı sunucular imzayı doğrulayamıyor. cPanel spam reddetmelerinin (skor 153–164) bir kısmı buna bağlı olabilir.
-- **Düzeltme:**
-  1. Doğru DKIM açık anahtarını MailLB / Atak Domain panelinden ya da destekten al.
-  2. Cloudflare'de `mail._domainkey` TXT kaydını eksiksiz yeniden gir.
-  3. Webmail alan adı ayarlarında DKIM seçicisini `mail` yap (ya da ikinci imzayı kapat).
+- **Asıl sebep, Cloudflare'de yanlış anahtar:** `mail._domainkey.rentwin.com.tr` TXT kaydındaki `p=` değeri (391 karakter, `…AQEAraltGCo…`) MailLB'nin anahtarı değil. İlk 45 karakterden sonrası tamamen farklı ve okunamıyor. Sorun bir karakterin düşmesi değil, kayıtta başka bir anahtar olması.
+- **Doğru anahtar ve kanıtı:**
+  - Doğru anahtar, Atak Domain'in "Mail DNS Kayıtlarımız" rehberindeki ortak MailLB anahtarı (atakdomain.com/bilgi-bankasi/mail-dns-kayitlarimiz).
+  - Aynı anahtar maillb.com'da ve DNS'i Atak'ta olan kayavidanjor.com.tr'de de yayında.
+  - Ravago bildirimindeki orijinal başlıklarda, Atak'ın gönderim sunucusunun (smx2.atakmail.com) attığı `s=mail`, `c=relaxed/relaxed` imzası bu anahtarla doğrulandı (WebCrypto, 1 Ara).
+- **İkinci imza:** Webmail yazılımı (MailEnable) ayrıca `s=mail._domainkey`, `c=simple` imzası atıyor. Bu seçicide kayıt yok, "no key" hatası oradan geliyor. DMARC için tek geçerli hizalı imza yeterli, buna dokunmaya gerek yok.
+- **Etkisi:** Şu an hiçbir alıcı imzayı doğrulayamıyor. cPanel spam reddetmelerinin (skor 153–164) bir kısmı buna bağlı olabilir.
+- **Düzeltme (tek adım):** Cloudflare → rentwin.com.tr → DNS → Records → TXT `mail._domainkey` → Edit. Content'i tamamen silip aşağıdaki değeri yapıştır, Save'e bas. Yeni kayıt ekleme, mevcut kaydı düzenle.
+
+  ```
+  v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArlJRGghtIM/oXhSsMsdEKO4hrc95bKVqynVj3YfcFoaPNVMgKuibzOKC5u0ddndiaWNvm++jIZvbtZs67MLTDeedoumOHR06JJeG4jAbXzKSe3jTv3z6UhK6A3M/C62FMB99lX4hLK5Q/+r4xPEJmnV4maNidTRqzpEfpersUcP+q/1QfHlsSwlPleHYdYiswEXJU8dd7rLiUkrQOKbt/E0v9l7Sq6uPAu/wDjXguvPmhrMKgdFpVLW+QJrGaTRDD/EfI+9QaUU9flXohD7F5X6/Oml1sbjZAaOqaPhjikBQe4khlSFhwKWnlxpCErpx6C1+hgHxY5p5WF/8QehGxwIDAQAB
+  ```
+- **Neden henüz yapılmadı:**
+  - Cloudflare girişi, uygulamanın gömülü tarayıcısında bot kontrolüne takılıyor ("There was a problem with verification").
+  - Sahibinin kendi Chrome'unda oturum açık. Claude in Chrome uzantısı bağlanınca ya da sahibi değeri kendisi yapıştırınca iş biter.
+  - Sahibi 1 Aralık akşamı "şimdilik kalsın" dedi.
+- **Sonrasında kontrol:** Kaydı Cloudflare'in yetkili sunucusundan (ajay.ns.cloudflare.com) sorgula. Yeni `p=` 392 karakter olmalı, 2048 bit RSA olarak okunmalı ve yukarıdaki değerle aynı olmalı.
