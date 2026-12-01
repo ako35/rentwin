@@ -216,3 +216,23 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   - Adresi bulunamayan 18 firma ve sitesi olmayan 22 kayıt.
 - **Metin:** Hepsi fabrika olduğu için büyük tesis metni (Transit + binek, fiyatsız). Evergreen ve JTFP aynı siteyi paylaşıyor; tek e-posta.
 - **Gönderim:** Sahibi aynı mesajda göndermeyi istedi. Saatte en fazla ~45 e-posta, her parti Gönderilenler'de doğrulanarak.
+- **Gönderim tamamlandı (1 Aralık 11:53–13:01):** 7. partinin kalan 5'i ve ALOSBİ'nin 55 firmasının hepsi gitti. Hepsi Gönderilenler'de doğrulandı, Taslaklar'a yeni bir şey düşmedi. Saatte en fazla ~46 e-posta gönderildi, aralarına bir saatlik bekleme konuldu.
+- **Gün içi geri dönmeler ve yanıtlar:**
+  - Adresi yok → "geçersiz": ND Tesbih, Ecopolymer, Altın Güç, Ravago Petrokimya.
+  - Spam / yapılandırma → "hata":
+    - Biyodem: cPanel spam skoru 162.
+    - Cemdağ (cemlight): relay access denied.
+    - Ravago EPS: adres, dışarıdan e-posta kabul etmeyen bir gruba yönleniyor.
+    - Sayfiye: kesin bounce.
+  - Otomatik yanıtlar: Anatolia Porselen ("en kısa sürede dönülecek"), Shaya Kahve ("mesajınız ulaştı").
+- **Toplam plan (286 kayıt):** 261 gönderildi, 12 hata, 11 geçersiz, 1 olumlu, 1 çıkarıldı, **0 bekliyor**.
+
+**⚠️ DKIM sorunu (1 Aralık'ta bulundu):**
+- **Ne görüldü:** Ravago'nun Microsoft 365 sunucusundan dönen bildirimde `dkim=fail (invalid public key)` ve `dkim=fail (no key for signature)` yazıyor. SPF ve DMARC geçiyor.
+- **Neden 1 – DNS'teki anahtar bozuk:** Cloudflare'deki `mail._domainkey.rentwin.com.tr` TXT kaydında `p=` değeri 391 karakter. 2048 bitlik anahtar 392 karakter olmalı. Kayıt 255 + 147 olarak iki parçaya bölünmüş, bir karakter düşmüş. Anahtar okunamıyor.
+- **Neden 2 – Webmail ikinci imzayı yanlış seçiciyle atıyor:** Webmail (IceWarp) ikinci bir imzayı `s=mail._domainkey` seçicisiyle atıyor. Doğru değer `mail` olmalı; DNS'te `mail._domainkey._domainkey` diye bir kayıt yok.
+- **Etkisi:** Alıcı sunucular imzayı doğrulayamıyor. cPanel spam reddetmelerinin (skor 153–164) bir kısmı buna bağlı olabilir.
+- **Düzeltme:**
+  1. Doğru DKIM açık anahtarını MailLB / Atak Domain panelinden ya da destekten al.
+  2. Cloudflare'de `mail._domainkey` TXT kaydını eksiksiz yeniden gir.
+  3. Webmail alan adı ayarlarında DKIM seçicisini `mail` yap (ya da ikinci imzayı kapat).
