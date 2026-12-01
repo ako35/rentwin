@@ -185,3 +185,21 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   - Dün geceden Mavi Belge: alıcının cPanel filtresi spam dedi (skor 153) → "hata".
   - Kimtar: alıcının Microsoft 365 alanında posta kutusu yok (451, gecikme) → "hata".
 - **Toplam plan (217 kayıt):** 199 gönderildi, 9 hata, 7 geçersiz, 1 olumlu, 1 çıkarıldı, 0 bekliyor.
+
+**1 Aralık 2026, 7. parti (14 firma, henüz gönderilmedi):**
+- **Kaynak:** "İletişim Bulunanlar" sayfasında ilk planın dışında kalanlar.
+  - Düşük öncelik diye alınmayan 11 firma.
+  - E-postası olmayan 40 satır (Şair Turizm ve yanlış adresli İş Bankası hariç).
+- **Telefonlu firmalar nasıl tarandı:**
+  - Kayıtlı sitesi olanların iletişim sayfaları tarandı; gizlenmiş adresler de çözüldü (Cloudflare, mailto).
+  - Sitesi olmayanlar için firma adından alan adı tahmin edildi. ALTO'daki telefon sitede geçiyorsa site o firmanın sayıldı.
+- **Eklenenler:**
+  - Düşük öncelikli listeden 9: Ege Ata Sigorta, Anılan Ekmek, Bağ Yağları, Dream Farm, Freezeva, Sütse, ND Tesbih, DTM Denizcilik, Paksoy Kuyumculuk.
+  - Telefonlu listeden 5: SOM Kömür, EMA Elektrik, TP Petrol Dağıtım (genel müdürlük adresi), Ege Dizayn, Efes Dekor.
+- **Elenenler:**
+  - Öz Erdem Sigorta ve Cemdağ: adres başka firmaya ait.
+  - LAM Kara: sitedeki adres web ajansının.
+  - Yaşar Akbulut/Saral/Tarhan: kayıtlı site Yaşar Holding'in, yanlış eşleşme.
+- **Hâlâ e-postası bulunamayanlar (telefonla aranabilir):**
+  - Siteleri var ama e-posta yok: Habaş (5 şube), Kubilay Boya, Mayplus Kimya, Beş Kardeşler, LAM Kara, Şahin Kömür, BTA Harita, Ege Aliağa, Ege Tekno, Faco Petrol.
+  - Sitesi bulunamadı: Ege NKM, Batu Yapıhan, Önal Gemi, HLM, Denizciler Dökümcülük, Ege Raspa, Fer Hasır, Kenan Döküm, Türkbakır, Orient Gemi, Aliağa Mete Yapı, S.K.Y. Petrol, Karhan.
