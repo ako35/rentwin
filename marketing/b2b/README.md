@@ -203,3 +203,16 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 - **Hâlâ e-postası bulunamayanlar (telefonla aranabilir):**
   - Siteleri var ama e-posta yok: Habaş (5 şube), Kubilay Boya, Mayplus Kimya, Beş Kardeşler, LAM Kara, Şahin Kömür, BTA Harita, Ege Aliağa, Ege Tekno, Faco Petrol.
   - Sitesi bulunamadı: Ege NKM, Batu Yapıhan, Önal Gemi, HLM, Denizciler Dökümcülük, Ege Raspa, Fer Hasır, Kenan Döküm, Türkbakır, Orient Gemi, Aliağa Mete Yapı, S.K.Y. Petrol, Karhan.
+- **7. parti gönderimi (1 Aralık 11:00–11:02):** 9'u gitti (Ege Ata, Anılan, Bağ Yağları, Dream Farm, Freezeva, Sütse, ND Tesbih, DTM, Paksoy). 10. e-postada (SOM Kömür) sunucu durdu: e-posta Taslaklar'a düştü, yeniden açılan pencere gönderilmeden kapatıldı. **Gerçek sınır saatte ~50 e-posta** (10:44–11:02 arasında tam 50 gitti). Kalan 5 bir saat sonra.
+
+**1 Aralık 2026, 8. parti: ALOSBİ firmaları (55 firma):**
+- **Kaynak:** Sahibinin isteğiyle https://www.alosbi.org.tr/firmalar.php. Listede 131 firma var: 109'unun sitesi kayıtlı, 22'sinin yok (3'ü şahıs).
+- **Yöntem:** Siteyi ALOSBİ kendisi verdiği için firma eşleşmesi kesin. E-posta, firmanın kendi sitesinin ana sayfası ve iletişim sayfalarından alındı (gizlenmiş adresler de çözüldü). Öncelik sırası: satın alma, info, bilgi, iletişim. KVKK, İK, destek ve muhasebe adresleri kullanılmadı.
+- **Elenenler:**
+  - Daha önce yazılmış 31 firma (Akon, Avşar, Dalan, Eltaş, İzmir Demir Çelik, Polser, Zey Demir…).
+  - Yalnızca yabancı merkez ya da alakasız adresi olanlar: Sun Chemical, Turboden, Hailo.
+  - Hosting, hukuk ya da kişisel Gmail adresi çıkanlar: Ece Polimer, CS Wind, Honda, Sarıkılıç.
+  - Bostek: adresi zaten yazılan Endo'nun.
+  - Adresi bulunamayan 18 firma ve sitesi olmayan 22 kayıt.
+- **Metin:** Hepsi fabrika olduğu için büyük tesis metni (Transit + binek, fiyatsız). Evergreen ve JTFP aynı siteyi paylaşıyor; tek e-posta.
+- **Gönderim:** Sahibi aynı mesajda göndermeyi istedi. Saatte en fazla ~45 e-posta, her parti Gönderilenler'de doğrulanarak.
