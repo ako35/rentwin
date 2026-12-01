@@ -214,3 +214,26 @@ Gerçek kiralama firmalarının kendi siteleri arasında çoğu aramada Rentwin 
 - **Yer siteleri:** Google aramada "Yer siteleri" kutusunda şu dizinleri gösteriyor: Bulurum.com, İzmir İş Rehberi, Yolcu360, Yandex, Armut. Rentwin'in bu dizinlerde aynı ad, adres ve telefonla kaydı olmalı. Yolcu360'ta tedarikçi olmak hem bağlantı hem rezervasyon getirir. Hesapları sahibi açar.
 - **sairturizm.com:** Şair Turizm de sahibinin şirketi ama ayrı bir işletme olarak kalacak. 30 Kasım'da sahibi yine söyledi (22 Kasım'daki kararla aynı): iki site ve profil karıştırılmaz, birbirine bağlantı verilmez, öneri olarak da getirilmez.
 - **Google yorumları:** Haritalar kutusuna girmenin yolu. "Google Yorumu İste" listesindeki müşterilere mesaj.
+
+## 1 Aralık 2026: Haritalar'da ilk 3, organikte 8.
+
+Sahibi: "Haritalar'da ilk 3'e girmişiz, bu güzel haber. Sitemiz biraz aşağılara mı düşmüş?"
+
+**Canlı arama ("aliağa araç kiralama", ofisteki bilgisayar, sahibinin Google oturumu açıkken):**
+- **Haritalar kutusu (Yerel Sonuçlar): 3.** Önde Aliağa Ensar Rent A Car (34 yorum, 4,6) ve Aliağa Gümüş (9 yorum, 5,0) var. Rentwin 10 yorum, 5,0; 30 Kasım'da 7 yorumla kutuda yoktu. Kutu organik sonuçların üstünde, reklamların hemen altında. Oturum sahibinin hesabı olduğu için Google kişiselleştirmiş olabilir; başkaları farklı görebilir.
+- **Organik: 8.** Çıkan sayfa `/uzun-donem-arac-kiralama`. Önde sahibinden, enuygun, Dinç'in Instagram'ı, sairturizm.com, aliagarentacar.com, turna, aliagaarackiralama.com var. 30 Kasım'da organikte 4. sıradaydık (fiyat sayfası).
+
+**Search Console (son 7 gün, 23–29 Kasım; veri 2 gün geriden geliyor), "aliağa araç kiralama":** 30 gösterim, 2 tıklama, ortalama konum 4,3.
+- Ana sayfa: 17 gösterim, konum **1,1**.
+- Fiyat sayfası: 13 gösterim, konum 8,0.
+- `/lokasyonlar/aliaga` ve `/uzun-donem-arac-kiralama`: 1'er gösterim.
+- Son 28 gün: 127 gösterim, 10 tıklama, ortalama konum 5,4. Günlük konum 20–29 Kasım: 2,5 / 2,0 / 3,4 / 2,8 / 1,0 / 1,0 / 5,7 / 5,8 / 4,8 / 4,0.
+
+**Yorum:**
+- Search Console, Haritalar kutusundaki işletmenin "Web sitesi" bağlantısını kutunun sırasıyla sayar. Ana sayfanın 1,1'lik konumu büyük ihtimalle bu kutu. Yani site aşağı düşmedi; Rentwin artık organik sonuçların üstündeki kutuda görünüyor.
+- Organikte Google hâlâ hangi Rentwin sayfasını göstereceğini deniyor: 30 Kasım'da fiyat sayfasını (4.), bugün uzun dönem sayfasını (8.) seçti. Ana sayfa organik listede yok. 30 Kasım'da eklenen "ana sayfaya bağlantı" düzeltmesi (950dee9) Google sayfaları yeniden taradıkça etkisini gösterir.
+
+**Karar:**
+- Başlıklara ve sayfa yapısına dokunulmadı; 30 Kasım'daki "dört hafta yeni başlık değişikliği yok" kuralı sürüyor.
+- Ölçüm haftalık ortalamayla yapılır, günlük sıraya bakılmaz.
+- Asıl kaldıraç Haritalar kutusu: yorum sayısı (Ensar 34'te) ve profil güncelliği.
