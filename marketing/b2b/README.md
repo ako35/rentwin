@@ -179,3 +179,9 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 - **Dikkat:** Efeser Turizm'in ünvanında "otomotiv kiralama" geçiyor (sitesi personel taşımacılığı); rakip sayılırsa çıkarılabilir.
 - **Firmalar:** Olwen Gıda, Albayım Grup, Prebeton, Ecopolymer, Kutlutaş, Medfer Metal, Sabırlılar, Egelioğlu Petrol, Omkas, DemirStorm İnşaat, Metalance, Bartek Elektrik, Evakim, Maritica, Ramçelik, Bagosan Kimya, Ceon Kimya, Aliağatank, Efeser Turizm, Egebot Denizcilik, Egeliport Lojistik, Leyport, Makpet Enerji, Petlojistik, Ultrans, Abuturab, Ferromas Demir Çelik, Bahçedent, Wemosis Yazılım, Yılmazer, Frigoduman, Zenweld, Reysaş Lojistik, Biyodem Kimya, Usteel, Viensco Yazılım, DNZ Taşımacılık, İçkale, Altın Güç Çelik Yapı, Shaya Kahve, Toreks Enerji.
 - **Gönderim:** Sahibinin o günkü onayıyla. Saatte en fazla ~70; önce tek e-postayla dene.
+- **Gönderim (1 Aralık, 10:44–10:52):** Sahibinin onayıyla 41 firmanın 41'ine de gönderildi. Önce tek e-postayla denendi, sonra 5–6'lık partilerle; her parti Gönderilenler'de doğrulandı. Taslaklar'a düşen olmadı.
+- **Geri dönmeler:**
+  - Usteel: adres yok → "geçersiz".
+  - Dün geceden Mavi Belge: alıcının cPanel filtresi spam dedi (skor 153) → "hata".
+  - Kimtar: alıcının Microsoft 365 alanında posta kutusu yok (451, gecikme) → "hata".
+- **Toplam plan (217 kayıt):** 199 gönderildi, 9 hata, 7 geçersiz, 1 olumlu, 1 çıkarıldı, 0 bekliyor.
