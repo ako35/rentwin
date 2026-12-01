@@ -130,19 +130,59 @@ Bu tür e-postaları almak istemiyorsanız yanıt olarak bildirmeniz yeterli.
 
 ---
 
-## Şablon 3: Hatırlatma (7–10 gün sonra, yanıt gelmeyenlere bir kez)
+## Şablon 3: Hatırlatma (yanıt gelmeyenlere bir kez)
 
-**Konu:** Ynt: Aliağa'dan kurumsal araç kiralama
+1 Aralık 2026'da yenilendi. Eski taslak konuya "Ynt:" yazıyordu; bu, e-postayı bir yanıtmış gibi gösterdiği için kaldırıldı. Yeni metin sahibinin sonraki kurallarına uyuyor: fiyat yok, önce Ford Transit Çift Kabin ve binek, yalnızca model adları, çıkma cümlesi ve tam imza var. Asıl metin `C:\temp\rentwin-b2b\hatirlatma-sablon.cjs` dosyasında. `{F}` firmanın kısa adı, `{D}` ilk e-postanın tarihi ("18 Kasım'da"). Konu: **"Hatırlatma: " + ilk e-postanın konusu**, alıcı ilk e-postayı kolayca bulsun diye.
+
+**Büyük tesis:**
 
 ```
-Merhaba,
+Sayın Yetkili,
 
-Geçen hafta size Rentwin Araç Kiralama'yı tanıtmak için yazmıştım. Önümüzdeki dönemde [Firma Adı] için binek ya da ticari araç ihtiyacı olursa, araç tipini, adedini ve süreyi yazmanız yeterli; teklifimizi aynı gün gönderiyorum.
+{D} {F} için araç kiralama hizmetimizi tanıtan bir e-posta göndermiştim. Gözden kaçmış olabileceğini düşünerek kısaca hatırlatmak istedim.
 
-Araç filomuz: https://rentwin.com.tr/vehicles?utm_source=email&utm_medium=b2b&utm_campaign=aliaga-hatirlatma
+Rentwin Araç Kiralama olarak Aliağa'da tesisinizin araç ihtiyaçları için günlük ve aylık kiralama yapıyoruz:
+- Ford Transit Çift Kabin
+- Binek: Fiat Egea, Renault Clio, Renault Taliant, Skoda Octavia
+- Depozito yok, fatura şirket ünvanınıza; bakım ve muayene takibi bizde; ofisimiz 7/24 açık.
+
+Araç ihtiyacınız olduğunda araç tipini, adedini ve süreyi yazmanız yeterli; size özel teklifimizi aynı gün iletelim. E-posta doğru birime ulaşmadıysa Satın Alma / İdari İşler birimine iletmenizi rica ederim.
+
+Kurumsal ve uzun dönem kiralama:
+https://rentwin.com.tr/uzun-donem-arac-kiralama?utm_source=email&utm_medium=b2b&utm_campaign=aliaga-hatirlatma
+
+Saygılarımla,
+
+Ali Koçan
+Rentwin Araç Kiralama
+0507 350 31 35 · info@rentwin.com.tr
+Atatürk Mah. 356 Sk. No: 16/31, Aliağa / İzmir
+rentwin.com.tr
+
+Bu e-postayı almak istemiyorsanız yanıt olarak bildirmeniz yeterlidir; size tekrar yazmayız.
+```
+
+**KOBİ:**
+
+```
+Merhaba {F} ekibi,
+
+{D} size araç kiralama hizmetimizle ilgili yazmıştım; gözden kaçmış olabilir diye kısaca hatırlatıyorum.
+
+Aliağa'da şantiye, saha ve servis işleri için günlük ya da aylık araç kiralıyoruz. Öne çıkan araçlarımız Ford Transit Çift Kabin ve binek araçlar (Fiat Egea, Renault Clio, Renault Taliant, Skoda Octavia). Depozito almıyoruz, faturayı şirketinize kesiyoruz; ofisimiz 7/24 açık.
+
+Kaç araca, ne kadar süreyle ihtiyacınız olduğunu yazarsanız size özel teklif hazırlayayım. Telefonla da ulaşabilirsiniz: 0507 350 31 35.
+
+Tüm araçlarımız:
+https://rentwin.com.tr/vehicles?utm_source=email&utm_medium=b2b&utm_campaign=aliaga-hatirlatma
 
 İyi çalışmalar,
-[Ad Soyad] · Rentwin Araç Kiralama · 0507 350 31 35
+
+Ali Koçan
+Rentwin Araç Kiralama
+0507 350 31 35 · info@rentwin.com.tr · rentwin.com.tr
+
+Bu tür e-postaları almak istemiyorsanız yanıt olarak bildirmeniz yeterli.
 ```
 
 ---
@@ -246,3 +286,16 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   - Sahibinin kendi Chrome'unda oturum açık. Claude in Chrome uzantısı bağlanınca ya da sahibi değeri kendisi yapıştırınca iş biter.
   - Sahibi 1 Aralık akşamı "şimdilik kalsın" dedi.
 - **Sonrasında kontrol:** Kaydı Cloudflare'in yetkili sunucusundan (ajay.ns.cloudflare.com) sorgula. Yeni `p=` 392 karakter olmalı, 2048 bit RSA olarak okunmalı ve yukarıdaki değerle aynı olmalı.
+
+**Hatırlatma (7–10 Aralık 2026) — planlandı 1 Aralık:**
+- **İstek:** Sahibi 1 Aralık'ta "maillere dönüş alamadım, önümüzdeki hafta tüm şirketlere tekrar bir hatırlatma maili göndereceğiz" dedi.
+- **Alıcılar:** İlk e-postası ulaşan 261 firma (ilk planda durumu "gönderildi" olanlar). Geri dönenler (hata, geçersiz), yanıt verenler (Güneş Paslanmaz) ve çıkarılan KEP adresi dahil değil. Gönderim günü liste yeniden süzülür; o güne kadar geri dönen, yanıt veren ya da "çıkarın" diyen firmaya hatırlatma gitmez. Her firmaya en fazla bir hatırlatma.
+- **Takvim** (her firma ilk e-postadan ~1–3 hafta sonra alır; saatte en fazla 45, sonra bir saat ara):
+  - Pzt 7 Ara: 70 (1. ve 2. parti, 18 ve 26 Kasım'da gidenler)
+  - Sal 8 Ara: 73 (3. ve 4. parti, 30 Kasım)
+  - Çar 9 Ara: 66 (5., 6. ve 7. parti, 30 Kasım–1 Aralık)
+  - Per 10 Ara: 52 (8. parti, ALOSBİ, 1 Aralık)
+  - Cum 11 Ara: yedek gün, kalanlar için.
+- **Akış:** Zamanlanmış görev `rentwin-b2b-hatirlatma` 7–11 Aralık'ta 09:30'da çalışır. Önce DKIM kaydının durumuna ve gelen kutusundaki yeni geri dönüşlere bakar, o günün sayısını ve iki örnek metni gösterir. **Sahibinin o günkü açık onayını bekler**, sonra gönderir, Gönderilenler'den doğrular ve kaydeder. Liste bitince görev kendini siler.
+- **Dosyalar (`C:\temp\rentwin-b2b`, depoda değil):** `hatirlatma-plan.json` ve Excel'de "Hatırlatma" sayfası (durum takibi), `hatirlatma-sablon.cjs` (metinler), `hatirlatma-list.cjs` (günün listesi ve sayfa betiği), `webmail-helpers.js` (webmail gönderim yardımcıları), `mark-hatirlatma.cjs` (kayıt), `dkim-durum.cjs` (DKIM düzeldi mi).
+- **⚠️ Önce DKIM:** Kayıt düzeltilmeden 261 e-posta daha gitmesi spam reddi riskini artırır. Düzeltme yukarıdaki "DKIM sorunu" bölümünde, tek adım. Görev her sabah bunu kontrol edip sahibine söyler.
