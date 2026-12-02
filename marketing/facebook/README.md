@@ -673,3 +673,37 @@ Nedeni:
 - Haftada 3 gerçek Reels. Ortalama izlenme 1.000'in üstünde.
 - Ayda +300 takipçi, çoğu Aliağa ve çevresinden. Instagram › Profesyonel panel › Takipçiler › Konumlar'dan kontrol edilir.
 - Business Suite rakamları her pazartesi okunur. Uygulamanın tarayıcısında oturum 29 Kasım'dan beri açık.
+
+## 13. Haftalık çekim kartı ve iş bölümü (2 Aralık 2026)
+
+Sahibi: "Sosyal medya hesaplarını kasmaya devam edelim, bu konuda ne gerekiyorsa yapalım."
+
+**Durum (2 Aralık, herkese açık profiller):**
+- Instagram: **715 takipçi, 1.704 takip** (22 Kasım: 463 / 1.137; 29 Kasım: 652 / 1.600).
+- Facebook: **55 takipçi** (15 Kasım: 44).
+- Instagram'da ad hâlâ "Rentwin Araç Kiralama", biyografide site bağlantısı yok (§12-A 1 ve 2 yapılmamış).
+- Kullanılmamış gerçek çekim kalmadı. Yıkama videosu 22 Kasım'da paylaşıldı (1.471 izlenme). Gece videosu `reels/reel-gece-7-24.mp4` hazır, yüklenmeyi bekliyor.
+- Hesaplara Business Suite ve Instagram oturumu uygulamanın tarayıcısında düşmüş. Claude in Chrome başka hesapla açık, bu yüzden video yükleyemiyorum (§12'deki not).
+
+**Takip sayısı uyarısı:** Takip edilen hesap sayısı 24 Kasım'dan beri ~375 arttı. Takip, takipçinin 2,4 katı. Instagram bunu spam davranışı sayabilir; erişim düşer, işlem engeli gelebilir. Toplu takip durdurulur; günde en fazla 20–30, yalnızca Aliağa ve çevresinden kişi ve işletme takip edilir (§12-C 6).
+
+### Bu haftanın 3 çekimi
+
+Telefonla, dikey, gün ışığında. Her sahne en az 5 saniye sabit. Düzenleme, yazı ve kapanış kartı benden.
+
+1. **Transit Çift Kabin turu (20–30 sn ham):** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sizin sesinizle: "Altı kişilik kabin, arkada kasa, B ehliyetle kullanılıyor. Günlük ve aylık kiralıyoruz."
+2. **"Depozito alıyor musunuz?" (15–20 sn):** ofiste, kameraya bakarak: "Bize en çok sorulan soru: depozito alıyor musunuz? Hayır, almıyoruz. Aliağa'dayız, 7/24 açığız, havalimanına da teslim ediyoruz."
+3. **Sabah hazırlık (4 kısa sahne, toplam 20–30 sn):** yıkama, iç süpürme, torpido silme, lastiğe bakış.
+
+**Her gün 1–2 hikâye:** düzenlemeden, o günün gerçek anı (yola çıkan araç, sabah ofis). Bunları telefondan siz paylaşırsınız.
+
+**Teslim:** `C:\temp\rentwin-cekimler\<tarih>\` klasörüne bırakın (ör. `2026-12-03`). Telefondan WhatsApp masaüstü ile kendinize gönderip oraya kaydetmek de olur.
+
+### İş bölümü
+
+| Kim | Ne |
+|---|---|
+| Sahibi | Haftada 3 çekim; günlük hikâye; Instagram'da ad "Rentwin Araç Kiralama \| Aliağa", biyografiye `rentwin.com.tr`, Octavia Reels'ini sabitlemek; toplu takibi durdurmak; Claude in Chrome uzantısında bu uygulamadaki hesapla oturum açmak. |
+| Claude | Çekimi aynı gün Reels'e çevirmek (kırpma, ilk 2 saniyede yazı, konuşanlara altyazı, kapanış kartı); açıklama ve etiketler; onaydan sonra Facebook + Instagram Reels (Pzt/Çar/Cum 19:30) ve YouTube Shorts'a planlamak. Chrome bağlı değilse dosya ve metin telefondan paylaşıma hazır verilir. |
+
+Çekim klasöre bırakılınca sahibi Claude'a haber verir ("çekimler klasörde"); Reels taslağı ve metin aynı gün hazırlanır. (Pzt/Çar/Cum 17:00'de klasöre bakacak bir zamanlanmış görev denendi; 2 Aralık'ta uygulamanın otomatik izin denetimi görevi oluşturmaya izin vermedi. Sahibi isterse görev uygulamadan onaylanarak kurulabilir.)
