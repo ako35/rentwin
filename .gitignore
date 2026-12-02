@@ -31,3 +31,6 @@ dist-ssr
 .claude
 .agents
 skills-lock.json
+
+# Local Claude instructions (machine-specific, may hold private notes)
+CLAUDE.local.md
