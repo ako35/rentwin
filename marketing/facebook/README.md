@@ -707,3 +707,24 @@ Telefonla, dikey, gün ışığında. Her sahne en az 5 saniye sabit. Düzenleme
 | Claude | Çekimi aynı gün Reels'e çevirmek (kırpma, ilk 2 saniyede yazı, konuşanlara altyazı, kapanış kartı); açıklama ve etiketler; onaydan sonra Facebook + Instagram Reels (Pzt/Çar/Cum 19:30) ve YouTube Shorts'a planlamak. Chrome bağlı değilse dosya ve metin telefondan paylaşıma hazır verilir. |
 
 Çekim klasöre bırakılınca sahibi Claude'a haber verir ("çekimler klasörde"); Reels taslağı ve metin aynı gün hazırlanır. (Pzt/Çar/Cum 17:00'de klasöre bakacak bir zamanlanmış görev denendi; 2 Aralık'ta uygulamanın otomatik izin denetimi görevi oluşturmaya izin vermedi. Sahibi isterse görev uygulamadan onaylanarak kurulabilir.)
+
+### Instagram'ı Claude yönetiyor (2 Aralık 2026)
+
+Sahibi: "Her şeyi senin kontrol edip senin yapmanı istiyorum."
+
+- **Günlük tur:** sayılar, yeni çekimden Reels, yorum ve DM yanıt taslakları, yerel hesaplara 5–10 yorum, en fazla 10 yerel takip. Sahibi günün listesini tek mesajla onaylar ("Evet"); onaydan sonra Claude uygular. Reels Facebook, Instagram ve YouTube Shorts'a aynı saatte planlanır.
+- **Yapılmayanlar:** reklam, takipçi satın alma, toplu ya da otomatik takip/takipten çıkma, tasarım görsel.
+- **Sahibinde kalanlar:**
+  1. Chrome'daki Claude uzantısında bu Claude hesabıyla bir kez oturum açmak. Videolar yalnızca Chrome'dan yüklenebiliyor.
+  2. Haftada 3 çekim (§13 çekim kartı).
+  3. Günün listesine onay.
+  4. Uygulamadan yapılabilenler: biyografi bağlantısı ve öne çıkan hikâyeler.
+- **Zamanlanmış görev:** `rentwin-instagram-yonetim` (Pzt–Cmt 11:00) kurulmak istendi; uygulamanın otomatik izin denetimi iki kez izin vermedi. Görev metni `C:\workspace\rentwin-sosyal-medya\gorevler\instagram-gunluk.md` dosyasında hazır. Görev kurulana kadar tur, sahibi "Instagram turu" dediğinde aynı adımlarla yapılır.
+
+**Günlük sayılar**
+
+| Tarih | Takipçi | Takip | Not |
+|---|---|---|---|
+| 2026-11-22 | 463 | 1.137 | etkileşim turu öncesi |
+| 2026-11-29 | 652 | 1.600 | |
+| 2026-12-02 | 715 | 1.704 | Claude yönetimi devraldı |
