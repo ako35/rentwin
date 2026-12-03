@@ -267,7 +267,8 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   - Otomatik yanıtlar: Anatolia Porselen ("en kısa sürede dönülecek"), Shaya Kahve ("mesajınız ulaştı").
 - **Toplam plan (286 kayıt):** 261 gönderildi, 12 hata, 11 geçersiz, 1 olumlu, 1 çıkarıldı, **0 bekliyor**.
 
-**⚠️ DKIM sorunu (1 Aralık'ta bulundu ve kesinleşti; düzeltme bekliyor):**
+**DKIM sorunu (1 Aralık'ta bulundu, 3 Aralık'ta düzeltildi):**
+- **3 Aralık 2026, düzeltildi:** Sahibinin yetkisiyle Cloudflare'de `mail._domainkey` TXT kaydının içeriği aşağıdaki MailLB anahtarıyla değiştirildi (Claude in Chrome, sahibinin oturumu). Eski değer önce Cloudflare'in sunucusundan yedeklendi (depoda değil). Kontrol: ajay.ns.cloudflare.com, 1.1.1.1 ve 8.8.8.8 yeni kaydı döndürüyor; `p=` 392 karakter, 2048 bit RSA, maillb.com'daki anahtarla aynı. `dkim-durum.cjs` "DKIM DÜZELTİLDİ" diyor. Alıcı tarafında `dkim=pass` görmek için düzeltmeden sonra gönderilen ilk e-postanın başlıklarına bakılmalı.
 - **Ne görüldü:** Ravago'nun Microsoft 365 sunucusundan dönen bildirimde `dkim=fail (invalid public key)` ve `dkim=fail (no key for signature)` yazıyor. SPF ve DMARC geçiyor.
 - **Asıl sebep, Cloudflare'de yanlış anahtar:** `mail._domainkey.rentwin.com.tr` TXT kaydındaki `p=` değeri (391 karakter, `…AQEAraltGCo…`) MailLB'nin anahtarı değil. İlk 45 karakterden sonrası tamamen farklı ve okunamıyor. Sorun bir karakterin düşmesi değil, kayıtta başka bir anahtar olması.
 - **Doğru anahtar ve kanıtı:**
@@ -281,7 +282,7 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   ```
   v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArlJRGghtIM/oXhSsMsdEKO4hrc95bKVqynVj3YfcFoaPNVMgKuibzOKC5u0ddndiaWNvm++jIZvbtZs67MLTDeedoumOHR06JJeG4jAbXzKSe3jTv3z6UhK6A3M/C62FMB99lX4hLK5Q/+r4xPEJmnV4maNidTRqzpEfpersUcP+q/1QfHlsSwlPleHYdYiswEXJU8dd7rLiUkrQOKbt/E0v9l7Sq6uPAu/wDjXguvPmhrMKgdFpVLW+QJrGaTRDD/EfI+9QaUU9flXohD7F5X6/Oml1sbjZAaOqaPhjikBQe4khlSFhwKWnlxpCErpx6C1+hgHxY5p5WF/8QehGxwIDAQAB
   ```
-- **Neden henüz yapılmadı:**
+- **Neden 1–3 Aralık arasında yapılmadı:**
   - Cloudflare girişi, uygulamanın gömülü tarayıcısında bot kontrolüne takılıyor ("There was a problem with verification").
   - Sahibinin kendi Chrome'unda oturum açık. Claude in Chrome uzantısı bağlanınca ya da sahibi değeri kendisi yapıştırınca iş biter.
   - Sahibi 1 Aralık akşamı "şimdilik kalsın" dedi.
@@ -298,4 +299,4 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
   - Cum 11 Ara: yedek gün, kalanlar için.
 - **Akış:** Zamanlanmış görev `rentwin-b2b-hatirlatma` 7–11 Aralık'ta 09:30'da çalışır. Önce DKIM kaydının durumuna ve gelen kutusundaki yeni geri dönüşlere bakar, o günün sayısını ve iki örnek metni gösterir. **Sahibinin o günkü açık onayını bekler**, sonra gönderir, Gönderilenler'den doğrular ve kaydeder. Liste bitince görev kendini siler.
 - **Dosyalar (`C:\temp\rentwin-b2b`, depoda değil):** `hatirlatma-plan.json` ve Excel'de "Hatırlatma" sayfası (durum takibi), `hatirlatma-sablon.cjs` (metinler), `hatirlatma-list.cjs` (günün listesi ve sayfa betiği), `webmail-helpers.js` (webmail gönderim yardımcıları), `mark-hatirlatma.cjs` (kayıt), `dkim-durum.cjs` (DKIM düzeldi mi).
-- **⚠️ Önce DKIM:** Kayıt düzeltilmeden 261 e-posta daha gitmesi spam reddi riskini artırır. Düzeltme yukarıdaki "DKIM sorunu" bölümünde, tek adım. Görev her sabah bunu kontrol edip sahibine söyler.
+- **DKIM:** 3 Aralık'ta düzeltildi (yukarıda). Görev her sabah yine de kontrol eder; bozulursa gönderimden önce sahibine söyler.
