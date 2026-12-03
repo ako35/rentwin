@@ -262,10 +262,12 @@ Sahibi: "Haritalar'da ilk 3'e girmişiz, bu güzel haber. Sitemiz biraz aşağı
 - `yer-siteleri.md`: dizinlere birebir kopyalanacak ad, adres, telefon ve açıklamalar. Kaydolunacak yerler sırasıyla listelendi.
 - `marketing/blog/taslaklar-aralik-2026.md`: ticari araç yazısına "Hafif ticari araç nedir?", "Panelvan ne demek?" bölümleri ve sık sorulanlar eklemesi. Yeni yazı açılmadı; açılsaydı aynı aramalarda iki yazı yarışırdı. Sahibinin onayını bekliyor.
 
-**Filo verisinde bulunanlar (admin paneli, sahibinin onayıyla düzeltilecek):**
+**Filo verisinde bulunanlar** (aynı gün sahibinin isteğiyle admin panelinden düzeltildi: "Courier ve Combo'yu panelvan yap, Transitleri de düzelt"):
 - Ford Courier ve Opel Combo "binek" kayıtlı. Bu yüzden `/ticari-arac-kiralama` sayfasında görünmüyorlar. Panelvan iseler gövde tipi "Panelvan / Minibüs" olmalı.
 - 10 Transit Çift Kabin'in 4'ü "binek" kayıtlı. Sayfalar model bazında olduğu için SEO'ya etkisi yok. Ancak sözleşme çıktısındaki hasar krokisi bu 4 araçta binek araç çizimi gösteriyor.
 - Bir Transit'in model adının sonunda boşluk var ("TRANSİT ÇİFT KABİN "). Site bunu aynı model sayıyor, sorun değil; düzeltmek temizlik olur.
+
+**Yapılan (3 Aralık):** Courier ve Combo "Panelvan / Minibüs", 4 Transit "Kamyonet" yapıldı. Model adındaki boşluk silindi. `/ticari-arac-kiralama` sayfasında Courier ve Combo artık listeleniyor; sayfadaki bütün araç bağlantıları açılıyor. **Kalan:** Courier'in günlük fiyatı, model yılı ve rengi panelde boş; sayfada fiyatsız görünüyor. Fiyatı sahibi girecek.
 
 **Sıradakiler:**
 
@@ -276,7 +278,7 @@ Sahibi: "Haritalar'da ilk 3'e girmişiz, bu güzel haber. Sitemiz biraz aşağı
 | 3 | rentacarss.com (yanlış telefon) ve hizmetx.com.tr (eski adres) düzeltmesi | Sahibi | Sitelerin iletişim formundan ya da kayıt sahiplenerek |
 | 4 | Ticari araç yazısı eklemesi | Onaydan sonra admin paneli | Taslak hazır |
 | 5 | Foça, Çandarlı, Dikili'ye teslim var mı? | Sahibi karar verir | Varsa her yer için gerçek bilgili ayrı sayfa; yoksa sayfa açılmaz (boş şablon sayfa zarar verir) |
-| 6 | Courier ve Combo gövde tipi | Sahibi onaylarsa admin panelinden | Yukarıda |
+| 6 | ~~Courier ve Combo gövde tipi~~ | Yapıldı (3 Aralık) | Courier'in fiyatı boş, sahibi girecek |
 | 7 | Başlıklar: "aliağa rent a car" tıklama oranı | Claude | 28 Aralık'tan sonra (başlık değişikliği yasağı bitince) |
 | 8 | JavaScript'i bölmek ve Google Fonts'u engellemez yapmak | Claude | Gerçek kullanıcı verisi oluşunca ya da TBT ziyaretçiyi etkilerse |
 
