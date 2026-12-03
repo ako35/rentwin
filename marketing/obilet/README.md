@@ -51,14 +51,16 @@
 
 ## Sıradaki adımlar
 
-1. Sahibi obilet'e yazar (taslak aşağıda): `destek@obilet.com`, ya da yardım merkezindeki "Online Asistan" üzerinden tedarikçi ekibine yönlendirme istenir.
+1. ~~obilet'e yazmak~~: 3 Aralık'ta `destek@obilet.com`'a gönderildi. Bir hafta içinde yanıt gelmezse yardım merkezindeki "Online Asistan" üzerinden tedarikçi ekibine yönlendirme istenir.
 2. obilet'in isteyeceği belgeler hazırlanır. Kesin liste obilet'ten gelecek; platformların genelde istedikleri: vergi levhası, ticaret sicil gazetesi veya faaliyet belgesi, imza sirküleri, IBAN, filo listesi, sigorta ve kasko bilgisi, ofis adresi, kiralama koşulları.
 3. obilet'in teknik dokümanı gelince Rentwin'e bağlantı yazılır ve önce test ortamında denenir.
 4. Siteye "Foça" teslim noktası ve sayfası eklenir; Google'da Foça aramalarında da görünür.
 
-## obilet'e e-posta taslağı
+## obilet'e e-posta
 
-Sahibi gönderir; şirket unvanı ve imza yerleri sahibinde.
+**3 Aralık 2026, 15:08:** sahibinin onayıyla ("Evet, gönder") info@rentwin.com.tr'den `destek@obilet.com` adresine gönderildi; Gönderilenler'de doğrulandı. İmza Ali Koçan, şirket unvanı eklenmedi. Yanıt gelince bu bölüme yazılacak; yanıtlara sahibinin onayı olmadan cevap verilmez.
+
+Gönderilen metin (imzanın son hâli: Ali Koçan, Rentwin Araç Kiralama, telefon ve e-posta, Atatürk Mah. 356 Sk. No: 16/31, Aliağa / İzmir, rentwin.com.tr):
 
 > **Konu:** Araç kiralama tedarikçisi olarak obilet'e katılım – Rentwin Araç Kiralama (Aliağa / Foça)
 >
