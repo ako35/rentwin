@@ -237,3 +237,47 @@ Sahibi: "Haritalar'da ilk 3'e girmişiz, bu güzel haber. Sitemiz biraz aşağı
 - Başlıklara ve sayfa yapısına dokunulmadı; 30 Kasım'daki "dört hafta yeni başlık değişikliği yok" kuralı sürüyor.
 - Ölçüm haftalık ortalamayla yapılır, günlük sıraya bakılmaz.
 - Asıl kaldıraç Haritalar kutusu: yorum sayısı (Ensar 34'te) ve profil güncelliği.
+
+## 3 Aralık 2026: "Sitemizi yukarı çıkaralım, ne gerekiyorsa"
+
+**Search Console (son 28 gün, veri 30 Kasım'a kadar):**
+- 47 tıklama; önceki 28 güne göre +%262.
+- "aliağa araç kiralama": 130 gösterim, ortalama konum 5,3.
+- "aliağa rent a car": 36 gösterim, konum 9, tıklama oranı %2,8.
+- Havalimanı sayfası: konum 54. Rekabet çok yüksek; öncelik değil.
+- Ticari araç bilgi aramaları tıklama getiriyor: "hafif ticari araç nedir", "en iyi panelvan araç". Son 90 günde hepsi `/blog/hangi-ticari-arac-isinize-uygun` yazısına geliyor.
+- URL denetimi: 8 ana sayfanın hepsi dizinde.
+
+**Hız (PageSpeed, mobil):**
+- Ana sayfa bugün 76 puan: LCP 3,3 sn, TBT 670 ms, CLS 0,001. Önceki ölçüm 57 idi; puan ölçümden ölçüme oynuyor.
+- **Gerçek kullanıcı verisi: "Veri Yok".** Google sıralamada hız için yalnızca gerçek Chrome kullanıcılarının verisini kullanır. Sitenin trafiği bu veri için henüz az. Googlebot da hazır HTML'i alıyor (prerender). Hız bugün sıralamayı değil ziyaretçi deneyimini etkiliyor; büyük işler bu yüzden sonraya.
+- En büyük öğe (LCP) ana sayfadaki araç çizimi (`/img/hero-car.svg`).
+- Render'ı engelleyen iki dosya var: site CSS'i (54 KB) ve Google Fonts CSS'i.
+- Ana JavaScript dosyası 315 KB (sıkıştırılmış).
+
+**Bugün yapılanlar:**
+- Ana sayfa çizimine `fetchpriority="high"` ve genişlik/yükseklik eklendi. Tarayıcı çizimi JavaScript'ten önce indiriyor; sayfa yüklenirken kayma olmuyor.
+- `vertical_car.png` (95 KB) WebP'ye çevrildi (13 KB). Ana sayfada ve Hakkımızda'da kullanılıyor; görünüm aynı.
+- `/llms.txt` eklendi. Bu dosya ChatGPT, Perplexity gibi yapay zeka aramalarına siteyi, adresi, telefonu, şartları ve ana sayfaları tanıtıyor. Önceden bu adres ana sayfanın HTML'ini döndürüyordu; PageSpeed'in "Ajan Tabanlı Tarama" denetimi bunu hata sayıyordu.
+- `yer-siteleri.md`: dizinlere birebir kopyalanacak ad, adres, telefon ve açıklamalar. Kaydolunacak yerler sırasıyla listelendi.
+- `marketing/blog/taslaklar-aralik-2026.md`: ticari araç yazısına "Hafif ticari araç nedir?", "Panelvan ne demek?" bölümleri ve sık sorulanlar eklemesi. Yeni yazı açılmadı; açılsaydı aynı aramalarda iki yazı yarışırdı. Sahibinin onayını bekliyor.
+
+**Filo verisinde bulunanlar (admin paneli, sahibinin onayıyla düzeltilecek):**
+- Ford Courier ve Opel Combo "binek" kayıtlı. Bu yüzden `/ticari-arac-kiralama` sayfasında görünmüyorlar. Panelvan iseler gövde tipi "Panelvan / Minibüs" olmalı.
+- 10 Transit Çift Kabin'in 4'ü "binek" kayıtlı. Sayfalar model bazında olduğu için SEO'ya etkisi yok. Ancak sözleşme çıktısındaki hasar krokisi bu 4 araçta binek araç çizimi gösteriyor.
+- Bir Transit'in model adının sonunda boşluk var ("TRANSİT ÇİFT KABİN "). Site bunu aynı model sayıyor, sorun değil; düzeltmek temizlik olur.
+
+**Sıradakiler:**
+
+| # | İş | Kim | Not |
+|---|---|---|---|
+| 1 | Google yorumları: her teslimde yorum isteği | Sahibi | Haritalar kutusundaki asıl kaldıraç. 1 Aralık'ta Rentwin 10 yorum, Ensar 34. |
+| 2 | Bing Places (Google profilinden içe aktarma), Apple Business Connect, Yandex | Sahibi giriş yapar, formları Claude doldurur | `yer-siteleri.md` |
+| 3 | rentacarss.com (yanlış telefon) ve hizmetx.com.tr (eski adres) düzeltmesi | Sahibi | Sitelerin iletişim formundan ya da kayıt sahiplenerek |
+| 4 | Ticari araç yazısı eklemesi | Onaydan sonra admin paneli | Taslak hazır |
+| 5 | Foça, Çandarlı, Dikili'ye teslim var mı? | Sahibi karar verir | Varsa her yer için gerçek bilgili ayrı sayfa; yoksa sayfa açılmaz (boş şablon sayfa zarar verir) |
+| 6 | Courier ve Combo gövde tipi | Sahibi onaylarsa admin panelinden | Yukarıda |
+| 7 | Başlıklar: "aliağa rent a car" tıklama oranı | Claude | 28 Aralık'tan sonra (başlık değişikliği yasağı bitince) |
+| 8 | JavaScript'i bölmek ve Google Fonts'u engellemez yapmak | Claude | Gerçek kullanıcı verisi oluşunca ya da TBT ziyaretçiyi etkilerse |
+
+**Ölçüm:** 17 Aralık'ta Search Console (14 gün) ve PageSpeed tekrar.

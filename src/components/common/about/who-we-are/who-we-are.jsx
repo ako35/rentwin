@@ -13,7 +13,9 @@ const WhoWeAre = () => {
       <div className="who-we-are__intro">
         <div className="who-we-are__media">
           <img
-            src="/img/vertical_car.png"
+            src="/img/vertical_car.webp"
+            width={210}
+            height={508}
             alt={t("pageTitle")}
             loading="lazy"
             decoding="async"

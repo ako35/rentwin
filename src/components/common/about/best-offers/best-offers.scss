@@ -14,7 +14,7 @@ $breakpointsm: 576px;
             content: '';
             position: absolute;
             inset: 0;
-            @include m.bg-image('/img/vertical_car.png');
+            @include m.bg-image('/img/vertical_car.webp');
             z-index: -1;
             opacity: 0.1;
         }

@@ -1,0 +1,39 @@
+# Rentwin Araç Kiralama
+
+> Rentwin, İzmir'in Aliağa ilçesinde günlük ve aylık araç kiralama yapan yerel bir firmadır. Filoda binek araçlar, panelvanlar (Fiat Fiorino, Fiat Doblo, Fiat Ducato), çift kabin kamyonet (Ford Transit Çift Kabin) ve yolcu vanı (Citroen Jumpy SpaceTourer) bulunur. Ofis 7/24 açıktır, depozito alınmaz, İzmir Adnan Menderes Havalimanı'nda teslim yapılır.
+
+- Adres: Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa / İzmir
+- Telefon: +90 507 350 31 35
+- E-posta: info@rentwin.com.tr
+- Çalışma saatleri: Her gün 24 saat
+- Kiralama şartları: en az 25 yaş ve en az 3 yıllık sürücü belgesi; depozito yok. Fiyatlar KDV hariçtir.
+- Şirketlere fatura ve aynı modelden birden fazla araçla toplu kiralama yapılır.
+
+## Ana sayfalar
+
+- [Ana sayfa](https://rentwin.com.tr/): Aliağa araç kiralama, online rezervasyon
+- [Araçlar](https://rentwin.com.tr/vehicles): filodaki modeller, model başına bir sayfa
+- [Araç kiralama fiyatları](https://rentwin.com.tr/arac-kiralama-fiyatlari): tüm modellerin güncel günlük ve aylık fiyatları
+- [Ticari araç kiralama](https://rentwin.com.tr/ticari-arac-kiralama): panelvan, minibüs ve çift kabin kamyonet
+- [Uzun dönem araç kiralama](https://rentwin.com.tr/uzun-donem-arac-kiralama): aylık kiralama, şirketler için
+- [Kampanyalar](https://rentwin.com.tr/kampanyalar): güncel kampanyalar
+
+## Teslim noktaları
+
+- [Aliağa](https://rentwin.com.tr/lokasyonlar/aliaga): ofisten teslim
+- [İzmir Adnan Menderes Havalimanı](https://rentwin.com.tr/lokasyonlar/izmir-havalimani): havalimanında teslim ve karşılama
+- [Tüm lokasyonlar](https://rentwin.com.tr/lokasyonlar)
+
+## Bilgi
+
+- [Sık sorulan sorular](https://rentwin.com.tr/sss): yaş, belgeler, depozito, kilometre, yakıt, HGS
+- [Müşteri yorumları](https://rentwin.com.tr/yorumlar)
+- [Blog](https://rentwin.com.tr/blog): araç kiralama rehberleri
+- [Hakkımızda](https://rentwin.com.tr/about)
+- [İletişim](https://rentwin.com.tr/contact)
+
+## Optional
+
+- [English site](https://rentwin.com.tr/en): Rentwin car rental in Aliağa, İzmir (English)
+- [Site haritası](https://rentwin.com.tr/sitemap.xml)
+- [Google Haritalar](https://maps.google.com/?cid=3109543909970773042)

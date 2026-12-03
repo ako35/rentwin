@@ -35,7 +35,7 @@ const BestOffers = () => {
               }
             </Col>
             <Col lg={4}>
-              <img src="/img/vertical_car.png" alt="" className="img-fluid" />
+              <img src="/img/vertical_car.webp" alt="" className="img-fluid" width={210} height={508} loading="lazy" decoding="async" />
             </Col>
             <Col lg={4}>
               {

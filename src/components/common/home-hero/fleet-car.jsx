@@ -51,6 +51,8 @@ const FleetCar = () => {
     <div className="fleet-car">
       <img
         src="/img/hero-car.svg"
+        width={750}
+        height={500}
         alt=""
         aria-hidden="true"
         className="fleet-car__illustration"
