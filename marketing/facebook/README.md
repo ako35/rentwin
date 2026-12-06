@@ -728,3 +728,61 @@ Sahibi: "Her şeyi senin kontrol edip senin yapmanı istiyorum."
 | 2026-11-22 | 463 | 1.137 | etkileşim turu öncesi |
 | 2026-11-29 | 652 | 1.600 | |
 | 2026-12-02 | 715 | 1.704 | Claude yönetimi devraldı |
+
+## 14. Instagram banner ve Reels kalitesi (6 Aralık 2026)
+
+Sahibi: "Instagram hesabımda banner ekle diyor, onu ekleyelim, kaliteli bir görsel oluşturalım. Reels'leri de daha kaliteli hale getirmeliyiz."
+
+### Banner
+
+- Instagram'ın yeni "banner" özelliği, kaynaklara göre bir fotoğraf değil. Biyografinin altında duran küçük, hap şeklinde bir satır. Seçenekler hesaba göre değişiyor: Facebook/Threads bağlantısı, öne çıkan şarkı, "Okuyorum" gibi doldurmalı satırlar. Henüz deneme aşamasında, her hesapta aynı değil.
+- Yalnızca telefondaki uygulamadan ekleniyor: profilde biyografinin altındaki "+ Ekle" ya da Profili düzenle › Bannerlar. Web sürümünde (6 Aralık'ta bakıldı) böyle bir alan yok; bu yüzden bilgisayardan eklenemiyor.
+- **Öneri:** seçeneklerde Facebook sayfası varsa onu seçin (rentwin sayfası). Hem güven verir hem Facebook takipçisi getirir.
+- **Görsel:** ekran bir fotoğraf isterse diye gerçek araç fotoğraflarından bir görsel hazırlandı. Ortada logo, telefon ve site var; plakalar bulanık.
+  - Geniş hali: `gorseller/instagram-banner-3240x1440.jpg`.
+  - Üç parça (her biri 1080×1440, Instagram ızgarasının 3:4 oranı): `gorseller/instagram-banner-parca-1/2/3.jpg`.
+- **Izgara banner (isteğe bağlı):** üç parça arka arkaya paylaşılırsa profilin üstünde tek parça görünür. Sıra önemli: önce 3, sonra 2, en son 1 paylaşılır. Bunlar tasarım gönderisi sayılır (§11). Bu yüzden ancak sahibi isterse ve en fazla bir kez yapılır; sabitlenirse Octavia Reels'inin yerini alır.
+
+### Reels: ölçüm (6 Aralık)
+
+| Ne | Bulgu | Sonuç |
+|---|---|---|
+| Kaynak video | WhatsApp'tan normal video olarak geldi: 720×1280, ~3 Mbps. Telefondaki aslı 1080p/4K ve 15–50 Mbps. | 1080×1920'ye 1,5 kat büyütülüyor, sıkıştırma izleri kalıyor. **En büyük kalite kaybı bu.** |
+| Kare hızı | Gece videosu 24 fps çekilmiş, 30 fps'e çevriliyordu. | Kareler tekrarlanıyor, hareket takılıyor. |
+| Ses | Betik sesi tamamen siliyordu. | Konuşan bir video sessiz çıkardı. |
+| Alttaki yazı | 1.536 px'e kadar iniyordu. | Instagram'ın açıklama ve buton alanının altında kalıyordu. |
+| Yükleme | Octavia Reels'i Chrome'un 10 MB sınırı yüzünden 7 MB'a yeniden sıkıştırılıp yüklendi. | İkinci kalite kaybı. |
+| Tasarım Reels'leri | 1,5 Mbps. | Düşük bit hızı. |
+
+### Yapılanlar (betik `reels/make-real-reel.cjs`)
+
+- Yazılar artık sitedeki yazı tipiyle (Plus Jakarta Sans) çiziliyor. Yuvarlak köşeli yarı saydam kutu, yumuşak geçiş, istenen kelime yeşil (`"accent"`). Hepsi Instagram'ın güvenli alanında: alttan 480 px ve sağdaki buton sütunu boş.
+- Görüntüye hafif temizlik: sıkıştırma karıncalanmasını alan hafif gürültü azaltma, biraz kontrast ve renk, keskinleştirme. Video yine gerçek görünüyor.
+- `"layout": "auto"`: dikey video doğrudan kullanılıyor. Yatay video kırpılmıyor (kırpılsa 405 px'lik bir dilim 2,7 kat büyürdü); bulanık zemin üzerine bütün olarak oturtuluyor.
+- `"audio": "keep"`: konuşan videolarda ses korunuyor ve Instagram seviyesine (-14 LUFS) getiriliyor. Diğerlerinde sessiz bir ses izi var, müzik uygulamadan ekleniyor.
+- `"stabilize": true`: elde yürüyerek çekilen araç turlarında titremeyi alır.
+- Altyazı satırı: `"pos": "sub"`.
+- Kare hızı videoya uyuyor (`"fps": 24`). Kodlama daha yüksek kalitede (CRF 18, BT.709, 48 kHz ses).
+- Kaynak 1080 px'ten küçükse betik uyarıyor: "Sahibinden videonun aslını Belge olarak göndermesini iste."
+- Gece videosu `reels/reel-gece-7-24.mp4` bu ayarlarla yeniden üretildi (8 sn, 24 fps, 4,9 MB). Hâlâ yüklenmeyi bekliyor.
+
+### Sahibinin tarafı: kaliteyi en çok bunlar artırır
+
+1. **Videoyu WhatsApp'tan "Belge" olarak gönderin.** Ataç › Belge › videoyu seçin. Normal gönderimde WhatsApp videoyu 720p'ye düşürüyor; Belge olarak gönderilince dosyanın aslı gelir. Kablo, Google Drive ya da Quick Share de olur.
+2. **Telefonun çekim ayarı:**
+   - iPhone: Ayarlar › Kamera › Video Kaydet › 4K 30 fps (yer azsa 1080p 30 fps). HDR Video kapalı; açıkken Instagram'da renkler soluk ya da patlamış çıkıyor.
+   - Android: Kamera › Ayarlar › Arka video boyutu: UHD 30 fps ya da FHD 30 fps. HDR10+ video kapalı.
+3. **Çekerken:**
+   - Dikey ve normal (1x) lensle çekin; 0.5x köşeleri büker.
+   - Lensi silin. Telefonu iki elle göğüs hizasında tutup yavaş yürüyün.
+   - Parlak yerde ekrana basılı tutup pozlamayı kilitleyin.
+   - Konuşurken telefon 50 cm uzakta olsun, rüzgâr ve gürültü olmasın.
+4. **Instagram uygulamasında bir kez:** Ayarlar › Veri kullanımı ve medya kalitesi › "En yüksek kalitede yükle" açık, "Veri tasarrufu" kapalı.
+5. **Paylaşım:** hazır video telefona yine Belge olarak gelir. Instagram uygulamasından paylaşılınca popüler ses ve "Deneme Reels" seçilebilir. Business Suite'ten yüklenecekse dosyayı sahibi bilgisayardan sürükleyip bırakır; Chrome uzantısının 10 MB sınırı orada yok.
+
+### Her Reels'ten önce kontrol
+
+- İlk 2 saniyede hareket ve ekranda bir cümle. Süre 7–15 sn.
+- Yazılar güvenli alanda. Kapak, ızgarada görünen orta 3:4 bölümde okunuyor.
+- Ses var: konuşma ya da uygulamadan eklenecek popüler ses.
+- Dosya 1080×1920, kaynağın kare hızında. Yükleme sırasında yeniden sıkıştırma yok.
