@@ -15,6 +15,7 @@ import "./return-extra-tab.scss";
 // total, so every change reloads the contract.
 const CATEGORIES = [
   "HGS_OGS",
+  "TRAFFIC_FINE",
   "KM_EXCESS",
   "ONE_WAY",
   "DAMAGE",

@@ -15,6 +15,7 @@ const LESSORS = {
 
 const CHARGE_LABELS = {
   HGS_OGS: "HGS/OGS geçiş bedeli",
+  TRAFFIC_FINE: "Trafik cezası",
   KM_EXCESS: "Kilometre aşım bedeli",
   DAMAGE: "Hasar bedeli",
   ROADSIDE: "Yol yardım bedeli",

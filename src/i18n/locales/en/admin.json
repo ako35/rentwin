@@ -630,6 +630,7 @@
         "totalHint": "Automatically added to the grand total and balance",
         "cat": {
           "HGS_OGS": "Toll (HGS / OGS)",
+          "TRAFFIC_FINE": "Traffic Fine",
           "KM_EXCESS": "Mileage Excess",
           "ONE_WAY": "One-Way Fee",
           "DAMAGE": "Damage / Missing Part",
@@ -641,6 +642,7 @@
         },
         "hint": {
           "HGS_OGS": "Plate / toll point",
+          "TRAFFIC_FINE": "Ticket number, date and place",
           "KM_EXCESS": "Enter the excess mileage…",
           "ONE_WAY": "Pick-up / drop-off location",
           "DAMAGE": "Damage / missing part note",

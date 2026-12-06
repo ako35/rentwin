@@ -630,6 +630,7 @@
         "totalHint": "Genel Toplam'a ve bakiyeye otomatik yansır",
         "cat": {
           "HGS_OGS": "HGS / OGS",
+          "TRAFFIC_FINE": "Trafik Cezası",
           "KM_EXCESS": "KM Aşımı",
           "ONE_WAY": "Tek Yön Ücreti",
           "DAMAGE": "Hasar / Eksik Parça",
@@ -641,6 +642,7 @@
         },
         "hint": {
           "HGS_OGS": "Plaka / geçiş noktası",
+          "TRAFFIC_FINE": "Ceza tutanak no, tarih ve yer",
           "KM_EXCESS": "Aşılan KM miktarını yazınız…",
           "ONE_WAY": "Alış / dönüş lokasyonu",
           "DAMAGE": "Hasar / eksik parça açıklaması",

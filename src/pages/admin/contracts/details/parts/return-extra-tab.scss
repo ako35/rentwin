@@ -170,7 +170,8 @@
         color: #9a6a00;
       }
 
-      &.cat-DAMAGE {
+      &.cat-DAMAGE,
+      &.cat-TRAFFIC_FINE {
         background-color: rgba(v.$accent-rose, 0.12);
         color: v.$accent-rose;
       }
