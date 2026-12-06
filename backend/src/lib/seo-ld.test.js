@@ -110,6 +110,34 @@ test("crawler Manisa page carries the office address, its copy and an office nod
   }
 });
 
+test("crawler Manisa page lists cars and commercial vehicles with their lowest daily price", () => {
+  const at = (day) => new Date(`2026-01-0${day}T00:00:00Z`);
+  const fleet = [
+    { id: "egea-1", brand: "FIAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 3000, createdAt: at(1) },
+    { id: "egea-2", brand: "FIAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 2500, createdAt: at(2) },
+    { id: "doblo-1", brand: "FİAT", model: "DOBLO", bodyType: "BINEK", dailyPrice: 3000, createdAt: at(3) },
+    { id: "doblo-2", brand: "FİAT", model: "DOBLO", bodyType: "PANELVAN_MINIBUS", dailyPrice: 3200, createdAt: at(4) },
+    { id: "courier-1", brand: "FORD", model: "COURİER", bodyType: "PANELVAN_MINIBUS", dailyPrice: null, createdAt: at(5) },
+  ];
+  const tr = buildHead({ path: "/lokasyonlar/manisa", locationName: "Manisa", slug: "manisa", fleet }).bodyHtml;
+  assert.ok(tr.includes("Manisa&#39;ya getirebileceğimiz araçlar ve fiyatlar") || tr.includes("Manisa'ya getirebileceğimiz araçlar ve fiyatlar"));
+  assert.ok(tr.includes("Manisa rent a car"));
+  // Egea is a car at its cheapest unit's price, linked to its canonical unit.
+  assert.match(tr, /<h3>Binek araçlar<\/h3><ul><li><a href="[^"]*\/vehicles\/egea-1">Fiat Egea<\/a> günlük 2\.500 TL \+ KDV/);
+  // One commercial unit makes the whole model commercial (the /ticari rule).
+  assert.match(tr, /<h3>Ticari araçlar<\/h3><ul><li><a href="[^"]*\/vehicles\/doblo-1">Fiat Doblo<\/a> günlük 3\.000 TL/);
+  // An unpriced model is left out.
+  assert.ok(!tr.includes("Courier"));
+
+  const en = buildHead({ path: "/en/lokasyonlar/manisa", locationName: "Manisa", slug: "manisa", fleet }).bodyHtml;
+  assert.ok(en.includes("Cars we can bring to Manisa, with prices"));
+  assert.match(en, /\/en\/vehicles\/egea-1">Fiat Egea<\/a> from 2\.500 TL \+ VAT a day/);
+
+  // Locations without the fleet copy stay as they were.
+  const bursa = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa", fleet }).bodyHtml;
+  assert.ok(!bursa.includes("Binek araçlar"));
+});
+
 test("only office locations get an office node", () => {
   assert.equal(officeLd("bursa"), null);
   const head = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa" });

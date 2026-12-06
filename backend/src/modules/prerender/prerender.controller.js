@@ -222,7 +222,23 @@ const resolvePath = async (reqPath) => {
     const locations = await prisma.location.findMany({ select: { name: true } });
     const match = locations.find((l) => slugify(l.name) === slug);
     if (!match) return { path: reqPath, locationMissing: true };
-    return { path: reqPath, locationName: match.name, slug };
+    // An office page (Manisa) lists the cars that can be brought there with
+    // their prices (seo-ld.js renderLocationDetailBody); other pages ignore it.
+    const fleet = await prisma.vehicle.findMany({
+      where: { outOfService: false, soldAt: null, passiveAt: null },
+      select: {
+        id: true,
+        brand: true,
+        model: true,
+        bodyType: true,
+        transmission: true,
+        fuelType: true,
+        dailyPrice: true,
+        monthlyPrice: true,
+        createdAt: true,
+      },
+    });
+    return { path: reqPath, locationName: match.name, slug, fleet };
   }
 
   const postMatch = canonicalPath.match(/^\/blog\/([^/]+)$/);

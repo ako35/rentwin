@@ -10,6 +10,7 @@ import { services } from "../../../../services";
 import { utils } from "../../../../utils";
 import { constants } from "../../../../constants";
 import { responsiveImage } from "../../../../utils/image-url";
+import { prettyModelName, splitFleetByUse } from "../../../../utils/vehicle-model";
 import "../style.scss";
 
 const { routes } = constants;
@@ -44,6 +45,27 @@ const LocationDetailPage = () => {
     [locations, slug]
   );
   const name = location?.name || "";
+
+  // An office page (Manisa) lists the cars that can be brought there, with
+  // their lowest daily price; detail.local.<slug>.fleetTitle switches it on.
+  // Mirrored in backend/src/lib/seo-ld.js renderLocationDetailBody.
+  const fleetTitle = t(`detail.local.${slug}.fleetTitle`, { defaultValue: "" });
+  const [fleet, setFleet] = useState([]);
+  useEffect(() => {
+    if (!fleetTitle) return undefined;
+    let cancelled = false;
+    services.vehicle
+      .getVehiclesByPage(0, 500, "model", "ASC")
+      .then((data) => !cancelled && setFleet(data?.content || []))
+      .catch(() => !cancelled && setFleet([]));
+    return () => {
+      cancelled = true;
+    };
+  }, [fleetTitle]);
+  const fleetGroups = useMemo(
+    () => Object.entries(splitFleetByUse(fleet)).filter(([, rows]) => rows.length > 0),
+    [fleet]
+  );
   // Only a successfully loaded list that just doesn't contain this slug means
   // the location is actually gone — a failed fetch (which also leaves
   // `location` unset) must not noindex an otherwise-live page. The "not
@@ -185,6 +207,29 @@ const LocationDetailPage = () => {
           {t("detail.faqLead")}{" "}
           <AppLink to={routes.faq}>{t("detail.faqLink")}</AppLink>
         </p>
+
+        {fleetTitle && fleetGroups.length > 0 && (
+          <>
+            <Spacer />
+            <h2 className="location-detail__subtitle">{fleetTitle}</h2>
+            {local?.fleetIntro && <p className="location-detail__local-paragraph">{local.fleetIntro}</p>}
+            <div className="location-detail__fleet">
+              {fleetGroups.map(([group, rows]) => (
+                <section key={group} className="location-detail__fleet-group">
+                  <h3>{t(`detail.fleet.${group}`)}</h3>
+                  <ul>
+                    {rows.map((row) => (
+                      <li key={row.id}>
+                        <AppLink to={`${routes.vehicles}/${row.id}`}>{prettyModelName(row.name, "")}</AppLink>
+                        <span>{t("detail.fleet.from", { price: row.daily.min.toLocaleString("tr-TR") })}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ))}
+            </div>
+          </>
+        )}
 
         {local && (
           <>

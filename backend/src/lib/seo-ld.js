@@ -18,7 +18,14 @@
 // only the surrounding page chrome (titles, labels, breadcrumbs) is bilingual.
 
 const { SITE_URL, business, offices, slugify, localeFromPath, localizePath, stripLocalePrefix } = require("./site");
-const { getModelCopy, groupFleetByModel, summarizeFleetPrices, vehicleSeoText } = require("./vehicle-models");
+const {
+  getModelCopy,
+  groupFleetByModel,
+  prettyModelName,
+  splitFleetByUse,
+  summarizeFleetPrices,
+  vehicleSeoText,
+} = require("./vehicle-models");
 const HOME_COPY = {
   tr: require("../../../src/i18n/locales/tr/home.json"),
   en: require("../../../src/i18n/locales/en/home.json"),
@@ -680,7 +687,35 @@ const LOCATION_META_OVERRIDES = Object.fromEntries(
   ])
 );
 
-const renderLocationDetailBody = ({ locationName, slug }, locale = "tr") => {
+// An office page (Manisa): cars and commercial vehicles that can be brought
+// there, each linked to its model page with its lowest daily price. Switched
+// on by detail.local.<slug>.fleetTitle. Mirrors the client page.
+const renderLocationFleet = (local, fleet, locale) => {
+  if (!local?.fleetTitle || !fleet?.length) return "";
+  const groups = Object.entries(splitFleetByUse(fleet)).filter(([, rows]) => rows.length > 0);
+  if (!groups.length) return "";
+  const labels = LOCATIONS_JSON[locale].fleet;
+  return (
+    `<h2>${htmlEsc(local.fleetTitle)}</h2>` +
+    (local.fleetIntro ? `<p>${htmlEsc(local.fleetIntro)}</p>` : "") +
+    groups
+      .map(
+        ([group, rows]) =>
+          `<h3>${htmlEsc(labels[group])}</h3><ul>` +
+          rows
+            .map(
+              (row) =>
+                `<li><a href="${htmlEsc(`${SITE_URL}${localizePath(`/vehicles/${row.id}`, locale)}`)}">${htmlEsc(prettyModelName(row.name, ""))}</a> ` +
+                `${htmlEsc(labels.from.replace("{{price}}", Number(row.daily.min).toLocaleString("tr-TR")))}</li>`
+            )
+            .join("") +
+          "</ul>"
+      )
+      .join("")
+  );
+};
+
+const renderLocationDetailBody = ({ locationName, slug, fleet }, locale = "tr") => {
   const copy = LOCATIONS_COPY[locale];
   const local = LOCATION_LOCAL_COPY[locale][slug];
   const override = LOCATION_META_OVERRIDES[locale][slug];
@@ -694,6 +729,7 @@ const renderLocationDetailBody = ({ locationName, slug }, locale = "tr") => {
     `<a href="${htmlEsc(`${SITE_URL}${localizePath("/arac-kiralama-fiyatlari", locale)}`)}">${htmlEsc(LOCATIONS_JSON[locale].pricesLink)}</a></p>` +
     `<h2>${htmlEsc(copy.whyTitle(locationName))}</h2>${list(local?.why || copy.why(locationName))}` +
     `<h2>${htmlEsc(copy.howTitle(locationName))}</h2>${steps(local?.how || copy.how(locationName))}` +
+    renderLocationFleet(local, fleet, locale) +
     (local
       ? `<h2>${htmlEsc(local.title)}</h2>${local.paragraphs.map((p) => `<p>${htmlEsc(p)}</p>`).join("")}`
       : "") +
@@ -1347,7 +1383,7 @@ const noindex = (head) => ({ ...head, canonical: null, robots: "noindex, nofollo
  * @param {object[]} [args.posts]           [{ slug, title }] for the /blog list
  * @param {object} [args.reviewSummary]     { count, average } | null — for "/" and "/yorumlar"
  * @param {object[]} [args.reviews]         latest approved reviews (name-masked) — for "/" and "/yorumlar"
- * @param {object[]} [args.fleet]           every active unit [{ id, brand, model, bodyType, dailyPrice, monthlyPrice, createdAt }] — for the LANDING_PAGES
+ * @param {object[]} [args.fleet]           every active unit [{ id, brand, model, bodyType, dailyPrice, monthlyPrice, createdAt }] — for the LANDING_PAGES and office location pages
  * @returns {{title,description,canonical,ogImage,ogType,ogLocale,ogLocaleAlt,htmlLang,robots,jsonLd:object[],bodyHtml?:string}}
  */
 const buildHead = ({
@@ -1452,7 +1488,7 @@ const buildHead = ({
         ...(LOCATION_LOCAL_COPY[locale][slug]?.faq ? [faqLd(LOCATION_LOCAL_COPY[locale][slug].faq)] : []),
         ...(offices[slug] ? [officeLd(slug, locale)] : []),
       ],
-      bodyHtml: renderLocationDetailBody({ locationName, slug }, locale),
+      bodyHtml: renderLocationDetailBody({ locationName, slug, fleet }, locale),
     };
   }
 

@@ -224,6 +224,53 @@
     }
   }
 
+  // Office pages (Manisa): cars and commercial vehicles that can be brought
+  // there, each with its lowest daily price. Two columns from tablets up.
+  &__fleet {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin-top: 0.75rem;
+  }
+
+  &__fleet-group {
+    border: 1px solid v.$color3;
+    border-radius: 12px;
+    padding: 0.9rem 1.1rem;
+    background-color: #fff;
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: v.$color5;
+      margin: 0 0 0.5rem;
+    }
+
+    ul {
+      @include m.reset-list;
+    }
+
+    li {
+      @include m.flexbox(row, space-between, baseline, 0.75rem);
+      padding: 0.45rem 0;
+      font-size: 0.95rem;
+
+      & + li {
+        border-top: 1px solid v.$color3;
+      }
+
+      a {
+        font-weight: 600;
+      }
+
+      span {
+        flex-shrink: 0;
+        color: v.$color5_2;
+        font-size: 0.88rem;
+      }
+    }
+  }
+
   &__map {
     border-radius: 16px;
     overflow: hidden;

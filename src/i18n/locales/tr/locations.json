@@ -51,6 +51,11 @@
     "notFound": "Aradığınız lokasyon bulunamadı.",
     "loadError": "Lokasyon bilgileri şu anda yüklenemedi. Lütfen tekrar deneyin.",
     "retry": "Tekrar Dene",
+    "fleet": {
+      "cars": "Binek araçlar",
+      "commercial": "Ticari araçlar",
+      "from": "günlük {{price}} TL + KDV'den"
+    },
     "local": {
       "aliaga": {
         "title": "Aliağa'da araç kiralama hakkında",
@@ -165,6 +170,8 @@
         ]
       },
       "manisa": {
+        "fleetTitle": "Manisa'ya getirebileceğimiz araçlar ve fiyatlar",
+        "fleetIntro": "Manisa rent a car fiyatlarımız araca göre değişir. Listedeki her aracı rezervasyonunuza göre Manisa ofisine getiriyoruz. Fiyatlar KDV hariç günlük liste fiyatıdır; aylık kiralama fiyatları fiyat listesinde.",
         "title": "Manisa'da araç kiralama hakkında",
         "lead": "Rentwin'in Manisa ofisi Yunusemre'de, Muradiye Mahallesi'nde. Araçlarımızı çoğunlukla rezervasyonunuza göre ofise getiriyoruz; aracınızı seçtiğiniz gün ve saatte Manisa ofisimizden teslim alırsınız.",
         "why": [

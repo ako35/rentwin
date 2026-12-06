@@ -382,10 +382,29 @@ const summarizeFleetPrices = (units) => {
     );
 };
 
+// An office's location page (Manisa) lists what can be brought there: the
+// fleet split into cars and commercial vehicles, one summarizeFleetPrices row
+// per model, priced models only (cheapest first). A model counts as
+// commercial when any of its units is a panel van / minibus or a pickup, the
+// same rule as the /ticari-arac-kiralama page.
+// Mirrored in src/utils/vehicle-model.js splitFleetByUse.
+const COMMERCIAL_BODY_TYPES = ["PANELVAN_MINIBUS", "KAMYONET"];
+const splitFleetByUse = (units) => {
+  const commercial = new Set(
+    units.filter((u) => COMMERCIAL_BODY_TYPES.includes(u.bodyType)).map((u) => modelKey(u.brand, u.model))
+  );
+  const rows = summarizeFleetPrices(units).filter((row) => row.daily);
+  return {
+    cars: rows.filter((row) => !commercial.has(modelKey(row.name))),
+    commercial: rows.filter((row) => commercial.has(modelKey(row.name))),
+  };
+};
+
 module.exports = {
   modelKey,
   groupFleetByModel,
   summarizeFleetPrices,
+  splitFleetByUse,
   MODEL_COPY,
   getModelCopy,
   summarizeVariants,

@@ -158,3 +158,20 @@ export const vehicleSeoText = ({ brand, model, variants = {}, dailyPrice, monthl
     description: `${name} kiralama Aliağa'da${spec ? `: ${spec}` : ""}.${prices ? ` ${prices.charAt(0).toLocaleUpperCase("tr")}${prices.slice(1)} (KDV hariç).` : ""} Depozito yok, havalimanı teslimi, online rezervasyon.`,
   };
 };
+
+// An office's location page (Manisa): the fleet split into cars and
+// commercial vehicles, one summarizeFleetPrices row per priced model, cheapest
+// first. Commercial = any unit is a panel van / minibus or a pickup (the
+// /ticari-arac-kiralama rule). Mirrors backend/src/lib/vehicle-models.js
+// splitFleetByUse.
+const COMMERCIAL_BODY_TYPES = ["PANELVAN_MINIBUS", "KAMYONET"];
+export const splitFleetByUse = (units) => {
+  const commercial = new Set(
+    units.filter((u) => COMMERCIAL_BODY_TYPES.includes(u.bodyType)).map((u) => modelKey(u.brand, u.model))
+  );
+  const rows = summarizeFleetPrices(units).filter((row) => row.daily);
+  return {
+    cars: rows.filter((row) => !commercial.has(modelKey(row.name))),
+    commercial: rows.filter((row) => commercial.has(modelKey(row.name))),
+  };
+};

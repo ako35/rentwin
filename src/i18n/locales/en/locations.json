@@ -51,6 +51,11 @@
     "notFound": "The location you are looking for was not found.",
     "loadError": "Location details could not be loaded right now. Please try again.",
     "retry": "Try Again",
+    "fleet": {
+      "cars": "Cars",
+      "commercial": "Commercial vehicles",
+      "from": "from {{price}} TL + VAT a day"
+    },
     "local": {
       "aliaga": {
         "title": "Renting a car in Aliağa",
@@ -165,6 +170,8 @@
         ]
       },
       "manisa": {
+        "fleetTitle": "Cars we can bring to Manisa, with prices",
+        "fleetIntro": "Our Manisa car rental prices depend on the vehicle. We bring any car on this list to the Manisa office to match your booking. Prices are daily list prices excluding VAT; monthly prices are on the price list.",
         "title": "Renting a car in Manisa",
         "lead": "Rentwin's Manisa office is in Yunusemre, in the Muradiye neighbourhood. We usually bring cars to the office to match your booking, so you pick up your car at our Manisa office on the day and at the time you choose.",
         "why": [
