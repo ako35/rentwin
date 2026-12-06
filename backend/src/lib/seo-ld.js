@@ -17,7 +17,7 @@
 // anywhere in the system, so it stays Turkish even inside an /en/* page —
 // only the surrounding page chrome (titles, labels, breadcrumbs) is bilingual.
 
-const { SITE_URL, business, slugify, localeFromPath, localizePath, stripLocalePrefix } = require("./site");
+const { SITE_URL, business, offices, slugify, localeFromPath, localizePath, stripLocalePrefix } = require("./site");
 const { getModelCopy, groupFleetByModel, summarizeFleetPrices, vehicleSeoText } = require("./vehicle-models");
 const HOME_COPY = {
   tr: require("../../../src/i18n/locales/tr/home.json"),
@@ -107,6 +107,44 @@ const autoRentalLd = ({ reviewSummary, reviews } = {}) => ({
     : {}),
   ...(reviews && reviews.length ? { review: reviews.map(reviewLd) } : {}),
 });
+
+// A further office of the same business (lib/site.js `offices`, keyed by
+// Location slug): its own AutoRental node on that office's location page,
+// tied to the head-office entity above via parentOrganization. Same phone,
+// e-mail and 24/7 hours as Aliağa. No geo until Google places the address
+// exactly. Mirrors src/utils/seo.js officeLd. null for a slug with no office.
+const officeLd = (slug, locale = "tr") => {
+  const office = offices[slug];
+  if (!office) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "@id": `${SITE_URL}/lokasyonlar/${slug}#office`,
+    name: `${business.businessName} ${office.name}`,
+    url: `${SITE_URL}${localizePath(`/lokasyonlar/${slug}`, locale)}`,
+    image: `${SITE_URL}/logo_full.png`,
+    email: business.email,
+    telephone: business.phoneE164,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: office.streetAddress,
+      addressLocality: office.addressLocality,
+      addressRegion: office.addressRegion,
+      postalCode: office.postalCode,
+      addressCountry: office.addressCountry,
+    },
+    areaServed: { "@type": "City", name: office.name },
+    priceRange: "₺₺",
+    currenciesAccepted: "TRY",
+    openingHoursSpecification: business.openingHours.map((slot) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: slot.days,
+      opens: slot.opens,
+      closes: slot.closes,
+    })),
+    parentOrganization: { "@id": ORG_ID },
+  };
+};
 
 const webSiteLd = (locale = "tr") => ({
   "@context": "https://schema.org",
@@ -1412,6 +1450,7 @@ const buildHead = ({
           locale
         ),
         ...(LOCATION_LOCAL_COPY[locale][slug]?.faq ? [faqLd(LOCATION_LOCAL_COPY[locale][slug].faq)] : []),
+        ...(offices[slug] ? [officeLd(slug, locale)] : []),
       ],
       bodyHtml: renderLocationDetailBody({ locationName, slug }, locale),
     };
@@ -1563,6 +1602,7 @@ const buildHead = ({
 module.exports = {
   buildHead,
   autoRentalLd,
+  officeLd,
   webSiteLd,
   breadcrumbLd,
   faqLd,

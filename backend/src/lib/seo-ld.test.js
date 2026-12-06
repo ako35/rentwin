@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { autoRentalLd, buildHead } = require("./seo-ld");
+const { autoRentalLd, buildHead, officeLd } = require("./seo-ld");
 const { SITE_URL } = require("./site");
 const trHomeCopy = require("../../../src/i18n/locales/tr/home.json");
 const enHomeCopy = require("../../../src/i18n/locales/en/home.json");
@@ -87,6 +87,33 @@ test("crawler location body for Bursa explains address delivery in both language
   assert.match(tr, /müşteriyle belirlenen adrese teslim edilir/);
   assert.match(en, /delivered to an address agreed with the customer/);
   assert.doesNotMatch(en, /Fast pick-up and drop-off at Bursa/);
+});
+
+test("crawler Manisa page carries the office address, its copy and an office node", () => {
+  for (const [path, title] of [
+    ["/lokasyonlar/manisa", "Manisa'da araç kiralama hakkında"],
+    ["/en/lokasyonlar/manisa", "Renting a car in Manisa"],
+  ]) {
+    const head = buildHead({ path, locationName: "Manisa", slug: "manisa" });
+    assert.ok(head.bodyHtml.includes(title));
+    assert.ok(head.bodyHtml.includes("89 Sk. Tevfik Çiftçi No: 27A"));
+    const office = head.jsonLd.find((node) => node["@id"] === `${SITE_URL}/lokasyonlar/manisa#office`);
+    assert.ok(office, "office AutoRental node");
+    assert.equal(office["@type"], "AutoRental");
+    assert.equal(office.address.addressLocality, "Yunusemre");
+    assert.equal(office.address.addressRegion, "Manisa");
+    assert.equal(office.address.postalCode, "45140");
+    assert.deepEqual(office.parentOrganization, { "@id": `${SITE_URL}/#organization` });
+    // Google only places the address approximately — no coordinates until the
+    // shop has its own Business Profile pin.
+    assert.equal(office.geo, undefined);
+  }
+});
+
+test("only office locations get an office node", () => {
+  assert.equal(officeLd("bursa"), null);
+  const head = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa" });
+  assert.ok(!head.jsonLd.some((node) => String(node["@id"] || "").endsWith("#office")));
 });
 
 test("business structured data uses the confirmed Aliağa address coordinates", () => {

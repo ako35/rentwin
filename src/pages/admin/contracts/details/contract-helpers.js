@@ -1,6 +1,7 @@
 import moment from "moment/moment";
 import { utils } from "../../../../utils";
 import { services } from "../../../../services";
+import { constants } from "../../../../constants";
 
 // Every contract-screen customer dropdown is fed by the same query: all
 // Customer-role users, name-sorted, first 300.
@@ -55,6 +56,12 @@ export const kabisSystemFor = (lessorCompany, systemNames = []) => {
   if (!keyword) return "";
   return systemNames.find((name) => plainUpper(name).includes(keyword)) || "";
 };
+
+// The lessor company that runs the office at a pick-up location
+// (website.offices[slug].lessorCompany — Manisa → MOVİLO, owner 2026-12-06),
+// or "" for a location no single company runs.
+export const lessorForLocation = (locationName) =>
+  constants.website.offices[utils.functions.slugify(locationName || "")]?.lessorCompany || "";
 
 // Blank "Yeni Müşteri" quick-add form.
 export const EMPTY_NEW_CUST = {

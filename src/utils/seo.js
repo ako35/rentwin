@@ -77,6 +77,38 @@ export const autoRentalLd = ({ reviewSummary, reviews } = {}) => ({
   ...(reviews && reviews.length ? { review: reviews.map(reviewLd) } : {}),
 });
 
+// A further office (website.offices, keyed by Location slug): its own
+// AutoRental node on that office's location page, tied to the head-office
+// entity via parentOrganization. Same phone, e-mail and hours as Aliağa.
+// Mirrors backend/src/lib/seo-ld.js officeLd. null for a slug with no office.
+export const officeLd = (slug) => {
+  const office = website.offices[slug];
+  if (!office) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "@id": `${SITE_URL}/lokasyonlar/${slug}#office`,
+    name: `${website.businessName} ${office.name}`,
+    url: `${SITE_URL}${localizePath(`/lokasyonlar/${slug}`, currentLocale())}`,
+    image: `${SITE_URL}/logo_full.png`,
+    email: website.email,
+    telephone: website.phoneE164,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: office.streetAddress,
+      addressLocality: office.addressLocality,
+      addressRegion: office.addressRegion,
+      postalCode: office.postalCode,
+      addressCountry: office.addressCountry,
+    },
+    areaServed: { "@type": "City", name: office.name },
+    priceRange: "₺₺",
+    currenciesAccepted: "TRY",
+    openingHoursSpecification,
+    parentOrganization: { "@id": `${SITE_URL}/#organization` },
+  };
+};
+
 export const webSiteLd = () => {
   const locale = currentLocale();
   return {

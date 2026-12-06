@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import { BsArrowRight, BsCheck2, BsGeoAltFill } from "react-icons/bs";
 import { AppLink, JsonLd, Loading, MapEmbed, PageHeader, Spacer } from "../../../../components";
 import { usePageMeta } from "../../../../hooks/use-page-meta";
-import { breadcrumbLd, faqLd } from "../../../../utils/seo";
+import { breadcrumbLd, faqLd, officeLd } from "../../../../utils/seo";
 import { services } from "../../../../services";
 import { utils } from "../../../../utils";
 import { constants } from "../../../../constants";
@@ -96,17 +96,23 @@ const LocationDetailPage = () => {
     );
   }
 
-  const isOffice = slug === "aliaga";
+  // Map: the head office's own pin, another office's street address
+  // (website.offices), or else just the location's name. The name used to get
+  // " İzmir" appended, which put Bursa (and would put Manisa) in the wrong city.
   const { website } = constants;
-  const mapSrc = isOffice
-    ? website.mapEmbedUrl
-    : `https://www.google.com/maps?q=${encodeURIComponent(`${name} İzmir`)}&output=embed`;
-  const mapOpenUrl = isOffice
-    ? website.mapUrl
-    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} İzmir`)}`;
-  const mapCaption = isOffice
-    ? `${website.streetAddress}, ${website.postalCode} ${website.addressLocality}/${website.addressRegion}`
-    : name;
+  const office = website.offices[slug];
+  const mapQuery = office ? office.mapQuery : name;
+  const mapSrc =
+    slug === "aliaga"
+      ? website.mapEmbedUrl
+      : `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}${office ? "&z=16" : ""}&output=embed`;
+  const mapOpenUrl =
+    slug === "aliaga"
+      ? website.mapUrl
+      : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
+  const addressOf = (o) => `${o.streetAddress}, ${o.postalCode} ${o.addressLocality}/${o.addressRegion}`;
+  const mapCaption = slug === "aliaga" ? addressOf(website) : office ? addressOf(office) : name;
+  const officeData = officeLd(slug);
   // A location with its own copy (detail.local.<slug>) replaces the shared
   // lead / why / how template — with only the name swapped in, the location
   // pages read alike and Search Console folded them into one another.
@@ -127,6 +133,7 @@ const LocationDetailPage = () => {
           { name },
         ])}
       />
+      {officeData && <JsonLd id="ld-location-office" data={officeData} />}
       <PageHeader
         title={meta?.heading || t("detail.heading", { name })}
         crumbs={[{ label: t("pageTitle"), to: routes.locations }]}

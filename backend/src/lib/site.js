@@ -53,6 +53,21 @@ const business = {
   ],
 };
 
+// Offices besides the Aliağa head office, keyed by Location slug — mirrors
+// src/constants/index.js `website.offices` (see the reasons there). Same
+// phone, e-mail and 24/7 hours as Aliağa. No geo until Google places the
+// address exactly (own Business Profile).
+const offices = {
+  manisa: {
+    name: "Manisa",
+    streetAddress: "Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A",
+    addressLocality: "Yunusemre",
+    addressRegion: "Manisa",
+    postalCode: "45140",
+    addressCountry: "TR",
+  },
+};
+
 // URL slug from a display name — mirrors src/utils/functions/functions.js
 // slugify (and the copy in modules/sitemap) so location landing-page URLs match
 // what the SPA links to. Turkish letters are folded to ASCII.
@@ -85,4 +100,4 @@ const stripLocalePrefix = (path) => {
   return path;
 };
 
-module.exports = { SITE_URL, business, slugify, localeFromPath, localizePath, stripLocalePrefix };
+module.exports = { SITE_URL, business, offices, slugify, localeFromPath, localizePath, stripLocalePrefix };

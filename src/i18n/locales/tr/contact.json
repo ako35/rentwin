@@ -6,7 +6,8 @@
   "info": {
     "phone": "Telefon",
     "email": "E-posta",
-    "address": "Adres",
+    "address": "Aliağa Ofisi",
+    "office": "{{name}} Ofisi",
     "whatsapp": "WhatsApp ile Bize Yazın"
   },
   "form": {

@@ -16,6 +16,11 @@
         "seoTitle": "İzmir Airport Car Rental | Adnan Menderes Delivery – Rentwin",
         "seoDescription": "Car delivery and meet-and-greet at İzmir Adnan Menderes Airport, ready when you land. No deposit, daily and monthly rental, clear prices excluding VAT.",
         "heading": "İzmir Airport Car Rental"
+      },
+      "manisa": {
+        "seoTitle": "Manisa Car Rental | Rentwin Yunusemre Office",
+        "seoDescription": "Rentwin's Manisa office is at Muradiye Mah. 89 Sk. No: 27A, Yunusemre/Manisa, open 24/7. No deposit; daily and monthly car rental.",
+        "heading": "Car Rental in Manisa"
       }
     },
     "seoTitle": "{{name}} Car Rental | Rentwin",
@@ -157,6 +162,45 @@
         "paragraphs": [
           "For Rentwin car rentals in Bursa, the vehicle is delivered to an address agreed with the customer. Include your preferred delivery address and time with your booking request.",
           "Before your trip, confirm vehicle availability and delivery details with the Rentwin team. Browse the fleet to choose a vehicle for your time in Bursa."
+        ]
+      },
+      "manisa": {
+        "title": "Renting a car in Manisa",
+        "lead": "Rentwin's Manisa office is in Yunusemre, in the Muradiye neighbourhood. We usually bring cars to the office to match your booking, so you pick up your car at our Manisa office on the day and at the time you choose.",
+        "why": [
+          "Pick up your car at our Manisa office on Muradiye Mah. 89 Sk.",
+          "Open 24 hours a day, 7 days a week; same phone and WhatsApp line: 0507 350 31 35",
+          "The car you choose is brought to the Manisa office to match your booking",
+          "Besides cars, light commercial vans, panel vans and double-cab pickups for work at Manisa OSB",
+          "Monthly rental as well as short-term hire"
+        ],
+        "how": [
+          "Choose your pick-up and drop-off dates and times and select Manisa as the pick-up point.",
+          "Select your car and any extras and place the booking; your car is brought to the Manisa office to match it.",
+          "Come to our Manisa office with your ID, licence and card to pick up your car — no deposit required."
+        ],
+        "paragraphs": [
+          "Rentwin's Manisa office is at Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa. Muradiye is a few kilometres from the Manisa Organised Industrial Zone (OSB); anyone visiting companies there on business can pick up a car at our office.",
+          "As cars are mostly brought to the Manisa office per booking, we recommend booking ahead. For a same-day car, call 0507 350 31 35 or message us on WhatsApp."
+        ],
+        "faqTitle": "Car rental in Manisa: frequently asked questions",
+        "faq": [
+          {
+            "q": "Where do I pick up my car in Manisa?",
+            "a": "You can pick up your car at our office at Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa. The office is open 24 hours a day, 7 days a week."
+          },
+          {
+            "q": "Can I rent a car in Manisa on the same day?",
+            "a": "Cars are mostly brought to the Manisa office per booking, so we recommend booking ahead. For a same-day car, call 0507 350 31 35 or message us on WhatsApp and we will help depending on availability."
+          },
+          {
+            "q": "Can I rent a car for work at Manisa OSB?",
+            "a": "Yes. For work in the Manisa Organised Industrial Zone we offer light commercial vans, panel vans and double-cab pickups as well as cars. For jobs that last weeks, monthly rental works out better than the daily rate."
+          },
+          {
+            "q": "Can I return the car outside Manisa?",
+            "a": "Yes. You can pick up the car in Manisa and return it elsewhere, for example at our Aliağa office or İzmir Adnan Menderes Airport; a one-way fee is then added to the contract. Tell us where you want to return it when you book."
+          }
         ]
       }
     }

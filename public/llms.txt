@@ -1,8 +1,9 @@
 # Rentwin Araç Kiralama
 
-> Rentwin, İzmir'in Aliağa ilçesinde günlük ve aylık araç kiralama yapan yerel bir firmadır. Filoda binek araçlar, panelvanlar (Fiat Fiorino, Fiat Doblo, Fiat Ducato), çift kabin kamyonet (Ford Transit Çift Kabin) ve yolcu vanı (Citroen Jumpy SpaceTourer) bulunur. Ofis 7/24 açıktır, depozito alınmaz, İzmir Adnan Menderes Havalimanı'nda teslim yapılır.
+> Rentwin, İzmir'in Aliağa ilçesinde günlük ve aylık araç kiralama yapan yerel bir firmadır. Filoda binek araçlar, panelvanlar (Fiat Fiorino, Fiat Doblo, Fiat Ducato), çift kabin kamyonet (Ford Transit Çift Kabin) ve yolcu vanı (Citroen Jumpy SpaceTourer) bulunur. Aliağa'daki merkez ofisin yanında Manisa'nın Yunusemre ilçesinde de ofisi vardır. Ofisler 7/24 açıktır, depozito alınmaz, İzmir Adnan Menderes Havalimanı'nda teslim yapılır.
 
-- Adres: Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa / İzmir
+- Adres (merkez): Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa / İzmir
+- Manisa ofisi: Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre / Manisa
 - Telefon: +90 507 350 31 35
 - E-posta: info@rentwin.com.tr
 - Çalışma saatleri: Her gün 24 saat
@@ -21,6 +22,7 @@
 ## Teslim noktaları
 
 - [Aliağa](https://rentwin.com.tr/lokasyonlar/aliaga): ofisten teslim
+- [Manisa](https://rentwin.com.tr/lokasyonlar/manisa): Yunusemre'deki ofisten teslim; araç rezervasyona göre getirilir
 - [İzmir Adnan Menderes Havalimanı](https://rentwin.com.tr/lokasyonlar/izmir-havalimani): havalimanında teslim ve karşılama
 - [Tüm lokasyonlar](https://rentwin.com.tr/lokasyonlar)
 

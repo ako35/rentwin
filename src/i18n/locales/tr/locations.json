@@ -16,6 +16,11 @@
         "seoTitle": "İzmir Havalimanı Araç Kiralama | Adnan Menderes Teslim – Rentwin",
         "seoDescription": "İzmir Adnan Menderes Havalimanı'nda araç teslimi ve karşılama; inişten sonra aracınız hazır. Depozito yok, günlük ve aylık kiralama, KDV hariç açık fiyatlar.",
         "heading": "İzmir Havalimanı Araç Kiralama"
+      },
+      "manisa": {
+        "seoTitle": "Manisa Araç Kiralama | Rentwin Yunusemre Ofisi",
+        "seoDescription": "Rentwin Manisa ofisi Muradiye Mah. 89 Sk. No: 27A, Yunusemre/Manisa adresinde, 7/24 açık. Depozito yok; günlük ve aylık araç kiralama.",
+        "heading": "Manisa Araç Kiralama"
       }
     },
     "seoTitle": "{{name}} Araç Kiralama | Rentwin",
@@ -157,6 +162,45 @@
         "paragraphs": [
           "Bursa'daki Rentwin araç kiralama hizmetinde araç, müşteriyle belirlenen adrese teslim edilir. Rezervasyon talebinizde teslimat adresinizi ve tercih ettiğiniz saati belirtin.",
           "Yola çıkmadan önce araç müsaitliğini ve teslimat ayrıntılarını Rentwin ekibiyle teyit edin. Bursa seyahatinize uygun aracı görmek için araç listemizi inceleyin."
+        ]
+      },
+      "manisa": {
+        "title": "Manisa'da araç kiralama hakkında",
+        "lead": "Rentwin'in Manisa ofisi Yunusemre'de, Muradiye Mahallesi'nde. Araçlarımızı çoğunlukla rezervasyonunuza göre ofise getiriyoruz; aracınızı seçtiğiniz gün ve saatte Manisa ofisimizden teslim alırsınız.",
+        "why": [
+          "Muradiye Mah. 89 Sk.'deki Manisa ofisimizden aracınızı teslim alabilirsiniz",
+          "Haftanın 7 günü, 24 saat açığız; telefon ve WhatsApp hattımız aynı: 0507 350 31 35",
+          "Seçtiğiniz araç rezervasyonunuza göre Manisa ofisine getirilir",
+          "Manisa OSB'deki işler için binek araçların yanında hafif ticari, panelvan ve çift kabin seçenekleri",
+          "Kısa süreli kiralamanın yanında aylık kiralama seçenekleri"
+        ],
+        "how": [
+          "Alış–bırakış tarih ve saatlerinizi seçin, alış yeri olarak Manisa'yı belirleyin.",
+          "Aracınızı ve ek hizmetleri seçip rezervasyonu oluşturun; aracınız rezervasyonunuza göre Manisa ofisine getirilir.",
+          "Kimlik, ehliyet ve kartınızla Manisa ofisimize gelip aracınızı teslim alın; depozito talep edilmez."
+        ],
+        "paragraphs": [
+          "Rentwin'in Manisa ofisi Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa adresindedir. Muradiye, Manisa Organize Sanayi Bölgesi'ne birkaç kilometre uzaklıktadır; OSB'deki firmalara iş için gelenler aracını ofisimizden teslim alabilir.",
+          "Araçlar çoğunlukla rezervasyona göre Manisa ofisine getirildiği için rezervasyonunuzu önceden yapmanızı öneririz. Aynı gün araç ihtiyacınızda 0507 350 31 35 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."
+        ],
+        "faqTitle": "Manisa'da araç kiralama: sık sorulan sorular",
+        "faq": [
+          {
+            "q": "Manisa'da aracı nereden teslim alırım?",
+            "a": "Aracınızı Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa adresindeki ofisimizden teslim alabilirsiniz. Ofisimiz haftanın 7 günü, 24 saat açıktır."
+          },
+          {
+            "q": "Manisa'da aynı gün araç kiralayabilir miyim?",
+            "a": "Araçlar çoğunlukla rezervasyona göre Manisa ofisine getirildiği için önceden rezervasyon yapmanızı öneririz. Aynı gün araç için 0507 350 31 35 numarasını arayın ya da WhatsApp'tan yazın; müsaitliğe göre yardımcı oluruz."
+          },
+          {
+            "q": "Manisa OSB'deki bir iş için araç kiralayabilir miyim?",
+            "a": "Evet. Manisa Organize Sanayi Bölgesi'ndeki işler için binek araçların yanında hafif ticari, panelvan ve çift kabin seçeneklerimiz var. Haftalarca sürecek işlerde aylık kiralama, günlük tarifeye göre daha avantajlıdır."
+          },
+          {
+            "q": "Aracı Manisa dışında bırakabilir miyim?",
+            "a": "Evet. Aracı Manisa'da teslim alıp farklı bir noktada, örneğin Aliağa ofisimizde ya da İzmir Adnan Menderes Havalimanı'nda bırakmak mümkündür; bu durumda sözleşmeye tek yön ücreti eklenir. Bırakmak istediğiniz yeri rezervasyonda belirtin."
+          }
         ]
       }
     }

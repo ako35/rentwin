@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import moment from "moment/moment";
@@ -5,7 +6,7 @@ import { GiGasPump, GiGearStick } from "react-icons/gi";
 import { BsBuilding } from "react-icons/bs";
 import { CustomForm } from "../../../../../components";
 import { buildFuelEighthsOptions } from "../../../../../utils/fuel-eighths";
-import { computeBillableDays } from "../contract-helpers";
+import { computeBillableDays, lessorForLocation } from "../contract-helpers";
 import { constants } from "../../../../../constants";
 import "./vehicle-section.scss";
 
@@ -37,6 +38,17 @@ const VehicleSection = ({
   // field re-locks once an extension exists; the Uzatma tab is the only path
   // for pushing the drop-off out from there.
   const dropOffLocked = !isCreate && extensions.length > 0;
+
+  // A new contract picked up at an office one company runs (Manisa → MOVİLO)
+  // preselects that lessor — only while none is chosen, so it never
+  // overrides a pick. KbsSection then follows with that company's portal.
+  const { pickUpLocation, lessorCompany } = formik.values;
+  useEffect(() => {
+    if (!isCreate || lessorCompany) return;
+    const lessor = lessorForLocation(pickUpLocation);
+    if (lessor) formik.setFieldValue("lessorCompany", lessor);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isCreate, pickUpLocation]);
 
   // A saved contract may carry a location that is no longer in the Location list
   // (renamed, removed, or a legacy free-text value). Keep it as an option so the

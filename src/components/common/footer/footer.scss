@@ -118,13 +118,16 @@ $breakpoint: 992px;
         @include m.reset-list;
         @include m.flexbox(column, flex-start, flex-start, 0.85rem);
 
+        // Icon sits on the first line, so an address that wraps (Manisa
+        // office) keeps its pin beside the start of the text.
         li a {
-            @include m.flexbox(row, flex-start, center, 0.55rem);
+            @include m.flexbox(row, flex-start, flex-start, 0.55rem);
             color: rgba(255, 255, 255, 0.72);
             text-decoration: none;
 
             svg {
                 flex-shrink: 0;
+                margin-top: 0.15em;
                 color: v.$color1;
                 font-size: 1.1rem;
             }

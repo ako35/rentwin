@@ -209,6 +209,28 @@ const website = {
   sameAs: [rentwinMapsUrl, ...Object.values(rentwinSocial).filter(Boolean)],
 };
 
+// Offices besides the Aliağa head office, keyed by their Location slug
+// (/lokasyonlar/<slug>). Same phone, e-mail and 24/7 hours as Aliağa unless an
+// entry says otherwise. Mirrored in backend/src/lib/site.js `offices`.
+//
+// manisa (owner, 2026-12-06): run by MOVİLO, so a new contract picked up there
+// preselects MOVİLO as the lessor. Cars are mostly brought over per booking.
+// No geo yet — Google only places the address approximately; add the pin
+// (and a mapUrl) once the shop has its own Google Business Profile.
+website.offices = {
+  manisa: {
+    name: "Manisa",
+    address: "MURADİYE MAH. 89 SK. TEVFİK ÇİFTÇİ NO: 27A YUNUSEMRE / MANİSA",
+    streetAddress: "Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A",
+    addressLocality: "Yunusemre",
+    addressRegion: "Manisa",
+    postalCode: "45140",
+    addressCountry: "TR",
+    mapQuery: "Muradiye Mah. 89 Sk. No:27A, 45140 Yunusemre/Manisa",
+    lessorCompany: "MOVILO",
+  },
+};
+
 // Legacy combined legal identity — kept only so a contract created before
 // lessorCompany existed (Contract.lessorCompany === null) keeps printing
 // exactly what it always did. New/edited contracts print one specific
