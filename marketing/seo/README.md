@@ -283,3 +283,35 @@ Sahibi: "Haritalar'da ilk 3'e girmişiz, bu güzel haber. Sitemiz biraz aşağı
 | 8 | JavaScript'i bölmek ve Google Fonts'u engellemez yapmak | Claude | Gerçek kullanıcı verisi oluşunca ya da TBT ziyaretçiyi etkilerse |
 
 **Ölçüm:** 17 Aralık'ta Search Console (14 gün) ve PageSpeed tekrar.
+
+## 6 Aralık 2026: Manisa ofisi
+
+Sahibinin isteği: "Manisa'da da bir dükkânımız var, orada da lokasyon oluşturup araç kiralama noktası oluşturacağız."
+
+**Sahibinin verdiği bilgiler:**
+- Adres: Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, Yunusemre / Manisa (posta kodu 45140)
+- Telefon ve çalışma saatleri Aliağa ile aynı.
+- Sitede "Manisa" olarak görünecek.
+- Şirket olarak MOVİLO üzerinden.
+- Araçlar genelde rezervasyona göre getirilecek.
+
+**Yapılanlar:**
+- `/lokasyonlar/manisa` sayfası için kendi metni: giriş, neden Rentwin, nasıl işler, Manisa hakkında iki paragraf ve 4 soruluk SSS. Metin Türkçe ve İngilizce. Başlık: "Manisa Araç Kiralama | Rentwin Yunusemre Ofisi".
+  - Sayfa şablon metinle açılsaydı Google onu diğer lokasyon sayfalarının kopyası sayabilirdi. Ekim'de Aliağa ve Havalimanı sayfaları Bursa'ya katlanmıştı. Testler Manisa sayfasının diğerlerine benzemediğini de ölçüyor.
+- Sayfada ofisin kendi yapısal verisi var: ayrı bir `AutoRental` kaydı (adres, telefon, 7/24), Aliağa'daki ana kayda `parentOrganization` ile bağlı. Konum (geo) yok; Google adresi kesin yerleştirmiyor.
+- Harita Manisa adresini gösteriyor.
+- **Hata düzeltmesi:** Aliağa dışındaki lokasyonların haritası "<ad> İzmir" diye aranıyordu. Bu yüzden Bursa sayfası yanlış şehri arıyordu. Artık yalnızca lokasyonun adı aranıyor; ofisi olan yerlerde adresi.
+- İletişim sayfasına ve alt bilgiye "Manisa Ofisi" adresi eklendi; bağlantı Manisa sayfasına gidiyor. Böylece her sayfadan bu sayfaya bağlantı var.
+- `llms.txt`: Manisa ofisi ve sayfası eklendi.
+- Kontrat ekranı: yeni kontratta alış yeri Manisa seçilince "Kiralayan Şirket" boşsa MOVİLO seçilir. KABİS portalı da buna göre gelir. Seçim elle değiştirilebilir.
+- Admin panelinde "Manisa" lokasyonu eklendi (Lokasyon ekranı). Rezervasyon ve kontrat formlarındaki alış/bırakış listelerinde artık Manisa var; site haritasına kendiliğinden girdi.
+- Canlıda kontrol edildi (6 Aralık, commit e10d9f3): sayfa TR/EN açılıyor; botlara giden sürümde başlık, H1 ve ofis kaydı var; site haritasında iki adres var; ana sayfadaki Alış Yeri listesinde Manisa görünüyor.
+
+**Sahibinde kalanlar:**
+
+| # | İş | Not |
+|---|---|---|
+| 1 | Manisa için Google İşletme Profili | `yer-siteleri.md` "Manisa ofisi" bölümü. Saatler gerçeği yansıtmalı. |
+| 2 | Dükkânın fotoğrafı (dış cephe, tabela) | Admin → Lokasyon → Manisa'ya yüklenince sayfanın üst görseli olur. |
+| 3 | KABİS | Manisa kiralamaları MOVİLO'nun KABİS portalından mı bildirilecek, yoksa ayrı bir işyeri kaydı mı gerekiyor? Emniyet tarafında teyit. |
+| 4 | Basılı kontratlardaki adres | Şu an her kontratta Aliağa adresi basılıyor. Manisa kontratlarında Manisa adresi mi yazsın? Karar sahibinde. |

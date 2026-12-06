@@ -39,6 +39,30 @@ Rentwin, Aliağa'da günlük ve aylık araç kiralama hizmeti veren yerel bir i�
 - Kapak: `marketing/google/gorseller/kapak-skoda-octavia-cami-1200x675.jpg`
 - Araç fotoğrafları (plakalar bulanık): `marketing/google/gorseller/gercek-2026-12-03/`
 
+## Manisa ofisi (6 Aralık 2026'dan beri)
+
+Sahibinin verdiği bilgiler. Telefon, e-posta, web sitesi ve çalışma saatleri Aliağa ile aynı. Manisa ofisini MOVİLO işletiyor; araçlar çoğunlukla rezervasyona göre Aliağa'dan getiriliyor. Sitedeki sayfa: https://rentwin.com.tr/lokasyonlar/manisa
+
+| Alan | Değer |
+|---|---|
+| İşletme adı | Tabeladaki adla aynı olmalı (Google kuralı); tabela "Rentwin Araç Kiralama" ise öyle yazılır |
+| Adres | Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre / Manisa |
+| Telefon | 0507 350 31 35 |
+| Çalışma saatleri | Her gün 24 saat açık |
+| Konum | Henüz kesin değil. Google adresi yaklaşık yerleştiriyor (Muradiye, 23 Nisan Parkı civarı). Kesin iğne Google profili açılınca belli olur; sonra sitedeki ofis bilgisine (`website.offices.manisa`, `backend/src/lib/site.js`) konum ve harita bağlantısı eklenir. |
+
+**Kısa açıklama (160 karaktere kadar):**
+
+```
+Manisa Yunusemre'de günlük ve aylık araç kiralama: binek, panelvan ve çift kabin kamyonet. Depozitosuz, 7/24 açık, araç rezervasyona göre hazır.
+```
+
+**Manisa için Google İşletme Profili** (en büyük etki; sahibinin işi):
+- Ayrı bir profil açılır. Profilde yazan saatlerde dükkânda biri olmalı ve kalıcı bir tabela bulunmalı. Değilse Google profili askıya alabiliyor. 7/24 personel yoksa profile gerçek saatler yazılmalı; o zaman sitedeki saatler de değişir, bana haber verin.
+- Doğrulama genelde video ile yapılıyor: tabela, dükkânın içi ve işletmenin size ait olduğunu gösteren bir şey (anahtarla açılan kapı, kasa, belge).
+- Aliağa profilindeki gönderiler Manisa profiline kopyalanmaz; her profil kendi fotoğrafını ve gönderisini kullanır.
+- Profil açılınca web sitesi alanına `https://rentwin.com.tr/lokasyonlar/manisa` yazılır (ana sayfa değil).
+
 ## Kaydolunacak yerler (öncelik sırasıyla)
 
 Hesapları sahibi açar ve şifreleri kendisi girer. Giriş yapıldıktan sonra formları ben doldurabilirim; her gönderimden önce onay alırım.
@@ -72,3 +96,4 @@ Hesapları sahibi açar ve şifreleri kendisi girer. Giriş yapıldıktan sonra 
 | Bulurum.com | — | |
 | İzmir İş Rehberi | — | |
 | Foursquare | — | |
+| Google İşletme Profili, Manisa | — | |
