@@ -316,3 +316,46 @@ Sahibinin isteği: "Manisa'da da bir dükkânımız var, orada da lokasyon oluş
 | 3 | KABİS | Manisa kiralamaları MOVİLO'nun KABİS portalından mı bildirilecek, yoksa ayrı bir işyeri kaydı mı gerekiyor? Emniyet tarafında teyit. |
 
 **Karar (6 Aralık):** Manisa kontratlarının çıktısında da Aliağa adresi yazmaya devam edecek (sahibi: "Aliağa kalsın"). Kontrat çıktısında değişiklik yok.
+
+## 6 Aralık 2026: "manisa araç kiralama" aramasında üstte çıkmak
+
+Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde çıkmam lazım."
+
+**Canlı arama (6 Aralık akşam, sahibinin Chrome'u, konum Yunusemre):**
+- En üstte reklamlar var: Enterprise, obilet, Enuygun.
+- **Haritalar kutusu:**
+
+  | İşletme | Puan | Yorum | Adres | Saat |
+  |---|---|---|---|---|
+  | Öz-Aptur Oto Kiralama | 4,8 | 76 | Erler Cd. | 24 saat |
+  | BTL Car Rental | 5,0 | 102 | — | 24 saat |
+  | Manisa Tuğra Oto Kiralama | 4,5 | 51 | Erler Cd. | 24 saat |
+
+- **"Yer siteleri" kutusu:** Enuygun, obilet, Yolcu360, sahibinden, VIP Cars, Skyscanner, Facebook, Miniyol, Bilet, Armut.
+- **Organik:** Enuygun, obilet, Garenta, Avis, Enterprise, sahibinden, Yaman Filo (yerel firma), Budget, Almira (Instagram), Gri Rent.
+- Rentwin yok. Manisa sayfası bugün açıldı; Search Console'a göre Google sayfayı henüz tanımıyor ("URL is unknown to Google").
+
+**Bu aramada iki ayrı yarış var:**
+1. **Haritalar kutusu.** En hızlı yol bu. Yerel firmalar burada; Aliağa'da Rentwin'i ilk 3'e çıkaran da buydu. Şart: Manisa dükkânı için doğrulanmış bir Google İşletme Profili. Sonrasında sıra yorum sayısına, profilin dolu olmasına ve arayanın dükkâna uzaklığına göre belirlenir. Rakiplerde 51–102 yorum var.
+2. **Organik liste.** Burayı ulusal markalar ve karşılaştırma siteleri tutuyor. Yeni bir sayfanın buraya çıkması aylar sürer. Organikteki tek yerel firma Yaman Filo.
+
+**Bugün yapılanlar:**
+- Site haritası Search Console'a yeniden gönderildi. Manisa sayfasının TR ve EN adresleri için "Dizine eklenmesini iste" yapıldı.
+- Manisa sayfasına **"Manisa'ya getirebileceğimiz araçlar ve fiyatlar"** bölümü eklendi (commit fb51a5e).
+  - Filo binek ve ticari diye ikiye ayrılıyor. Her model kendi sayfasına bağlı ve en düşük günlük fiyatıyla görünüyor; liste filodan kendiliğinden geliyor.
+  - Bölümün başında "Manisa rent a car" ifadesi geçiyor.
+  - Rakip sayfaların hepsinde fiyat var; bizim sayfamızda yoktu. Bölüm aynı zamanda araç sayfalarına 13 iç bağlantı veriyor.
+  - Botlara giden sürümde de var. Yalnızca Manisa'da açık; diğer lokasyon sayfaları değişmedi.
+- Adres Google'da arandı. Haritalar'da bu adreste bir işletme kaydı yok, yalnızca düz adres çıkıyor. Firma rehberlerinde bu adreste MOVİLO Ulaşım Teknoloji A.Ş. kayıtlı (Find, Yandex). Manisa profili sıfırdan açılacak.
+
+**Sıradakiler:**
+
+| # | İş | Kim | Not |
+|---|---|---|---|
+| 1 | **Manisa Google İşletme Profili** | Sahibi doğrular, formu Claude doldurur | İki bilgi lazım: tabelada yazan ad ve dükkânda gerçekten biri olan saatler. Doğrulama videoyla yapılır: tabela, dükkânın içi, kapıyı anahtarla açmak. Web sitesi alanına `https://rentwin.com.tr/lokasyonlar/manisa` yazılır. Kategori: Araba Kiralama Şirketi. |
+| 2 | Profil açılınca ilk yorumlar | Sahibi | Manisa'da teslim alan her müşteriden yorum istenir. Kutuya girmek için yorum sayısı belirleyici. |
+| 3 | Dükkânın fotoğrafı | Sahibi | Hem profile hem Admin → Lokasyon → Manisa'ya. Sayfanın üst görseli olur. |
+| 4 | Profil açılınca kesin konum | Claude | Sitedeki ofis kaydına konum ve harita bağlantısı eklenir (`website.offices.manisa`, `backend/src/lib/site.js`). |
+| 5 | Yandex, Bing, Apple kayıtları (Manisa adresiyle) | Sahibi giriş yapar, Claude doldurur | `yer-siteleri.md`. Yandex Haritalar bu adreste MOVİLO'yu zaten gösteriyor. |
+| 6 | Karşılaştırma sitelerine Manisa noktası | obilet bağlantısı yazılınca | obilet, Enuygun, Yolcu360 Manisa aramasında hem reklamda hem organikte en üstte. Rentwin oralarda Manisa ofisiyle listelenirse bu aramada dolaylı olarak üste çıkar. |
+| 7 | Ölçüm | Claude | 20 Aralık: Search Console'da "manisa" içeren aramalar (gösterim, konum), sayfanın dizin durumu. |
