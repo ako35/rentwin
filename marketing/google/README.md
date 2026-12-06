@@ -7,6 +7,8 @@ Rentwin'in Google İşletme Profili, Google Arama ve Haritalar'da "rentwin" ya d
 
 Yönetim: business.google.com/locations → Rentwin satırında "Yayın oluştur". Gönderiler: business.google.com/local/business/16904751201323570394/promote/updates. Yayından sonra Google aynı gönderiyi hesaptaki diğer işletmelere (Kaya Temizlik, WebWheel) kopyalamayı önerir; "Atla" seçilir.
 
+**7 Aralık 2026'dan beri hesapta iki "Rentwin Araç Kiralama" profili var:** Aliağa (Atatürk Mah., yukarıdaki kimlik) ve Manisa (Muradiye Mah., Yunusemre; doğrulama bekliyor, ayrıntılar `marketing/seo/yer-siteleri.md` "Manisa ofisi"). Bu dosyadaki gönderiler, açıklama, hizmetler ve fotoğraflar **Aliağa profili** içindir. Konumlar listesinde satırı adrese bakarak seçin. Google gönderiyi Manisa profiline kopyalamayı önerirse de "Atla" seçilir; Manisa profiline gönderi yalnızca sahibi ayrıca isterse yapılır.
+
 ## Kurallar
 
 - **Görsel:** Google gönderi görselini yatay 4:3 oranında gösterir. Facebook'taki 1080×1350 dikey görsellerin üstü ve altı kesilir. Bu yüzden Google için ayrı 1200×900 görsel kullanılır (`gorseller/`).

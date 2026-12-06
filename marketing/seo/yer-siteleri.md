@@ -45,7 +45,7 @@ Sahibinin verdiği bilgiler. Telefon, e-posta, web sitesi ve çalışma saatleri
 
 | Alan | Değer |
 |---|---|
-| İşletme adı | Tabeladaki adla aynı olmalı (Google kuralı); tabela "Rentwin Araç Kiralama" ise öyle yazılır |
+| İşletme adı | Rentwin Araç Kiralama (Aliağa ile aynı ad; Google kuralı gereği tabelada da bu ad yazmalı, "Manisa" eklenmez) |
 | Adres | Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre / Manisa |
 | Telefon | 0507 350 31 35 |
 | Çalışma saatleri | Her gün 24 saat açık |
@@ -57,8 +57,38 @@ Sahibinin verdiği bilgiler. Telefon, e-posta, web sitesi ve çalışma saatleri
 Manisa Yunusemre'de günlük ve aylık araç kiralama: binek, panelvan ve çift kabin kamyonet. Depozitosuz, 7/24 açık, araç rezervasyona göre hazır.
 ```
 
-**Manisa için Google İşletme Profili** (en büyük etki; sahibinin işi):
-- Ayrı bir profil açılır. Profilde yazan saatlerde dükkânda biri olmalı ve kalıcı bir tabela bulunmalı. Değilse Google profili askıya alabiliyor. 7/24 personel yoksa profile gerçek saatler yazılmalı; o zaman sitedeki saatler de değişir, bana haber verin.
+**Manisa için Google İşletme Profili** (en büyük etki):
+
+7 Aralık 2026'da sahibinin isteğiyle ("Haritalarda ayrı bir şube olarak yine rentwin adı altında gösteririz") aynı Google hesabında ikinci profil açıldı. Doğrulanana kadar herkese görünmüyor.
+
+| Alan | Girilen |
+|---|---|
+| Ad | Rentwin Araç Kiralama (yeni işletme olarak; Google'ın önerdiği Rentwin Aliağa ve Garenta Manisa Şehir kayıtları için "Bunların hiçbiri" seçildi) |
+| Kategori | Araba Kiralama Şirketi |
+| Adres | Muradiye Mah. 89 Sk. No: 27A, Tevfik Çiftçi, 45140 Yunusemre/Manisa |
+| Hizmet bölgesi | Yok (müşteri dükkândan teslim alıyor; eve/ofise teslimat seçilmedi) |
+| Telefon | 0507 350 31 35 |
+| Web sitesi | https://rentwin.com.tr/lokasyonlar/manisa |
+| Saatler | Her gün 24 saat açık |
+| Boş bırakılanlar | Açıklama (taslak aşağıda, onay bekliyor), vitrin fotoğrafı, işletme fotoğrafları, ek kategoriler, sosyal profiller. Google Ads kredisi ve Workspace denemesi reddedildi. |
+| Doğrulama | Yalnızca video seçeneği var; "Daha sonra doğrula" ile geçildi. Doğrulama bağlantısı: business.google.com/verify/l/08184779363015792789 |
+
+Doğrulama videosu (sahibi, dükkânda, telefondan tek çekim, kesintisiz):
+1. Dışarıdan başla: sokak tabelası veya bina numarası (89 Sk. No 27A) ve çevredeki bir işaret, sonra dükkânın önü ve **"Rentwin Araç Kiralama" tabelası**.
+2. Kapıyı anahtarla aç, içeri gir.
+3. İçeride işletmeye ait olduğunu gösteren şeyler: masa, Rentwin kontratları veya ruhsat/vergi levhası, araç anahtarları; mümkünse kapıda bir Rentwin aracı.
+4. Telefonda Google Haritalar veya İşletme Profili uygulamasından "Doğrula" → "Video kaydet" ile çekilir. Kişisel bilgi (TCKN, müşteri adı) kadraja girmesin.
+
+Tabela yoksa doğrulama büyük ihtimalle reddedilir; Google kalıcı tabela istiyor. Doğrulama birkaç gün sürebilir.
+
+Önerilen profil açıklaması (sahibinin onayı bekleniyor; Google açıklamada fiyat ve bağlantı istemiyor):
+
+```
+Rentwin Araç Kiralama'nın Manisa ofisi, Yunusemre Muradiye Mahallesi'nde günlük ve aylık araç kiralama hizmeti verir. Filomuzda Fiat Egea, Renault Clio ve Skoda Octavia gibi binek araçların yanı sıra Fiorino, Doblo ve Ducato panelvanlar, Transit Çift Kabin ve Isuzu kamyonet bulunur. Depozitosuz kiralama, şirketlere fatura ve Manisa OSB'deki işler için aylık kiralama sunuyoruz. Araçlar çoğunlukla rezervasyona göre ofise getirildiği için önceden rezervasyon öneririz; araçları ve fiyatları web sitemizden inceleyip online rezervasyon yapabilirsiniz.
+```
+
+Kurallar:
+- Ayrı profil. Profilde yazan saatlerde dükkânda biri olmalı ve kalıcı bir tabela bulunmalı. Değilse Google profili askıya alabiliyor. 7/24 personel yoksa profile gerçek saatler yazılmalı; o zaman sitedeki saatler de değişir, bana haber verin.
 - Doğrulama genelde video ile yapılıyor: tabela, dükkânın içi ve işletmenin size ait olduğunu gösteren bir şey (anahtarla açılan kapı, kasa, belge).
 - Aliağa profilindeki gönderiler Manisa profiline kopyalanmaz; her profil kendi fotoğrafını ve gönderisini kullanır.
 - Profil açılınca web sitesi alanına `https://rentwin.com.tr/lokasyonlar/manisa` yazılır (ana sayfa değil).
@@ -96,4 +126,4 @@ Hesapları sahibi açar ve şifreleri kendisi girer. Giriş yapıldıktan sonra 
 | Bulurum.com | — | |
 | İzmir İş Rehberi | — | |
 | Foursquare | — | |
-| Google İşletme Profili, Manisa | — | |
+| Google İşletme Profili, Manisa | Açıldı; video doğrulaması bekliyor (sahibi, dükkânda) | 7 Aralık 2026 |

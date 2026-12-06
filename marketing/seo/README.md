@@ -352,7 +352,7 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 | # | İş | Kim | Not |
 |---|---|---|---|
-| 1 | **Manisa Google İşletme Profili** | Sahibi doğrular, formu Claude doldurur | İki bilgi lazım: tabelada yazan ad ve dükkânda gerçekten biri olan saatler. Doğrulama videoyla yapılır: tabela, dükkânın içi, kapıyı anahtarla açmak. Web sitesi alanına `https://rentwin.com.tr/lokasyonlar/manisa` yazılır. Kategori: Araba Kiralama Şirketi. |
+| 1 | **Manisa Google İşletme Profili** | Sahibi doğrular, formu Claude doldurur | 7 Aralık: profil "Rentwin Araç Kiralama" adıyla açıldı (Araba Kiralama Şirketi, Manisa adresi, her gün 24 saat, web sitesi Manisa sayfası). Doğrulanana kadar Haritalar'da görünmüyor. Sıradaki: sahibi dükkânda doğrulama videosunu çeker (adımlar `yer-siteleri.md` "Manisa ofisi"); tabelada "Rentwin Araç Kiralama" yazmalı. Açıklama taslağı onay bekliyor. |
 | 2 | Profil açılınca ilk yorumlar | Sahibi | Manisa'da teslim alan her müşteriden yorum istenir. Kutuya girmek için yorum sayısı belirleyici. |
 | 3 | Dükkânın fotoğrafı | Sahibi | Hem profile hem Admin → Lokasyon → Manisa'ya. Sayfanın üst görseli olur. |
 | 4 | Profil açılınca kesin konum | Claude | Sitedeki ofis kaydına konum ve harita bağlantısı eklenir (`website.offices.manisa`, `backend/src/lib/site.js`). |
