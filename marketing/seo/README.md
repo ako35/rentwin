@@ -314,4 +314,5 @@ Sahibinin isteği: "Manisa'da da bir dükkânımız var, orada da lokasyon oluş
 | 1 | Manisa için Google İşletme Profili | `yer-siteleri.md` "Manisa ofisi" bölümü. Saatler gerçeği yansıtmalı. |
 | 2 | Dükkânın fotoğrafı (dış cephe, tabela) | Admin → Lokasyon → Manisa'ya yüklenince sayfanın üst görseli olur. |
 | 3 | KABİS | Manisa kiralamaları MOVİLO'nun KABİS portalından mı bildirilecek, yoksa ayrı bir işyeri kaydı mı gerekiyor? Emniyet tarafında teyit. |
-| 4 | Basılı kontratlardaki adres | Şu an her kontratta Aliağa adresi basılıyor. Manisa kontratlarında Manisa adresi mi yazsın? Karar sahibinde. |
+
+**Karar (6 Aralık):** Manisa kontratlarının çıktısında da Aliağa adresi yazmaya devam edecek (sahibi: "Aliağa kalsın"). Kontrat çıktısında değişiklik yok.
