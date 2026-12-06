@@ -31,7 +31,7 @@
 
 ## Seçenekler
 
-1. **obilet ile doğrudan anlaşma ve Rentwin'e obilet bağlantısı (önerilen).**
+1. **obilet ile doğrudan anlaşma ve Rentwin'e obilet bağlantısı (seçildi, 6 Aralık 2026).** Sahibi: "broker programını biz kendi yazılımımıza yapamaz mıyız kendimiz". Broker programı kullanılmayacak.
    - obilet'ten tedarikçi entegrasyon dokümanı istenir.
    - Rentwin backend'ine araç grupları, fiyat, müsaitlik, rezervasyon ve iptal bağlantısı yazılır.
    - obilet rezervasyonu panelde rezervasyon olarak düşer; aynı aracın iki kez kiralanması engellenir.
@@ -51,7 +51,7 @@
 
 ## Sıradaki adımlar
 
-1. ~~obilet'e yazmak~~: 3 Aralık'ta `destek@obilet.com`'a gönderildi. Bir hafta içinde yanıt gelmezse yardım merkezindeki "Online Asistan" üzerinden tedarikçi ekibine yönlendirme istenir.
+1. ~~obilet'e yazmak~~: 3 Aralık'ta `destek@obilet.com`'a gönderildi. 4 Aralık'ta yanıt geldi; 6 Aralık'ta başvuru `arackiralama@obilet.com`'a gönderildi (aşağıda). Yanıt bekleniyor.
 2. obilet'in isteyeceği belgeler hazırlanır. Kesin liste obilet'ten gelecek; platformların genelde istedikleri: vergi levhası, ticaret sicil gazetesi veya faaliyet belgesi, imza sirküleri, IBAN, filo listesi, sigorta ve kasko bilgisi, ofis adresi, kiralama koşulları.
 3. obilet'in teknik dokümanı gelince Rentwin'e bağlantı yazılır ve önce test ortamında denenir.
 4. Siteye "Foça" teslim noktası ve sayfası eklenir; Google'da Foça aramalarında da görünür.
@@ -80,6 +80,21 @@ Gönderilen metin (imzanın son hâli: Ali Koçan, Rentwin Araç Kiralama, telef
 > [Şirket unvanı]
 > Rentwin Araç Kiralama
 > 0507 350 31 35 · info@rentwin.com.tr · rentwin.com.tr
+
+## obilet'in yanıtı ve başvuru (4–6 Aralık 2026)
+
+**4 Aralık 17:39, obilet Müşteri Deneyim Ekibi** (talep no 6DXD1Y-04ZG2): başvuru `arackiralama@obilet.com` adresine e-postayla yapılmalı. E-postada yetkilinin adı soyadı, e-posta adresi ve telefonu olmalı, talep kısaca anlatılmalı. Broker (aracı firma) programı kullanılıyorsa belirtilmeli. Talep alınınca ilgili ekip değerlendirecek.
+
+**6 Aralık, başvuru e-postası** `arackiralama@obilet.com`'a gönderildi (sahibinin onayıyla, "Evet, gönder"):
+- Konu: "Araç kiralama tedarikçi başvurusu – Rentwin Araç Kiralama (Aliağa / Foça)".
+- Yetkili Ali Koçan, info@rentwin.com.tr, 0507 350 31 35, firma adresi.
+- Foça'da teslim, havalimanı teslimi, 39 araçlık filo listesi, 7/24 ofis.
+- "Broker programı kullanmıyoruz. obilet bağlantısını, obilet'in tedarikçi dokümanına göre kendi kiralama yazılımımızda yapacağız."
+- İstenen: belgeler, komisyon ve ödeme modeli, teknik entegrasyon dokümanı.
+
+**Gönderim hatası:** İlk gönderim (19:06) Outlook'taki bir hata yüzünden info@rentwin.com.tr yerine sahibinin kişisel e-posta adresinden çıktı. Sahibinin onayıyla aynı e-posta 19:12'de info@rentwin.com.tr'den yeniden gönderildi. En üstüne şu not eklendi: "Bu başvuru az önce yanlışlıkla kişisel e-posta adresimden gitti. Lütfen yazışmalar için bu adresi (info@rentwin.com.tr) esas alınız." obilet'in yanıtı kişisel adrese de gelebilir; ikisi de kontrol edilmeli.
+
+Yanıtlara sahibinin onayı olmadan cevap verilmez.
 
 ## Kaynaklar
 
