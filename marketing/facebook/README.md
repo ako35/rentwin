@@ -732,6 +732,7 @@ Sahibi: "Her şeyi senin kontrol edip senin yapmanı istiyorum."
 | 2026-12-05 | 750 | 1.775 | etkileşim kaydından |
 | 2026-12-06 | 784 | 1.979 | etkileşim kaydından |
 | 2026-12-08 | 814 | 2.047 | Instagram ve Business Suite oturumu kapalı, erişim okunamadı; takip 2 günde +68 (Claude takip yapmadı) |
+| 2026-12-08 16:30 | 822 | 2.057 | günlük tur: Chrome bağlı değil, yerleşik tarayıcıda oturum kapalı; erişim, yorum ve DM okunamadı. 7 yorum + 8 takip taslağı onayda |
 
 ## 14. Instagram banner ve Reels kalitesi (6 Aralık 2026)
 
