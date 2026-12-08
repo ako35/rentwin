@@ -51,7 +51,7 @@
 
 ## Sıradaki adımlar
 
-1. ~~obilet'e yazmak~~: 3 Aralık'ta `destek@obilet.com`'a gönderildi. 4 Aralık'ta yanıt geldi; 6 Aralık'ta başvuru `arackiralama@obilet.com`'a gönderildi (aşağıda). Yanıt bekleniyor.
+1. ~~obilet'e yazmak~~: 3 Aralık'ta `destek@obilet.com`'a gönderildi. 4 Aralık'ta yanıt geldi; 6 Aralık'ta başvuru `arackiralama@obilet.com`'a gönderildi. 8 Aralık'ta obilet bilgi formu istedi, aynı gün dolduruldu ve gönderildi (aşağıda). Değerlendirme sonucu bekleniyor.
 2. obilet'in isteyeceği belgeler hazırlanır. Kesin liste obilet'ten gelecek; platformların genelde istedikleri: vergi levhası, ticaret sicil gazetesi veya faaliyet belgesi, imza sirküleri, IBAN, filo listesi, sigorta ve kasko bilgisi, ofis adresi, kiralama koşulları.
 3. obilet'in teknik dokümanı gelince Rentwin'e bağlantı yazılır ve önce test ortamında denenir.
 4. Siteye "Foça" teslim noktası ve sayfası eklenir; Google'da Foça aramalarında da görünür.
@@ -95,6 +95,16 @@ Gönderilen metin (imzanın son hâli: Ali Koçan, Rentwin Araç Kiralama, telef
 **Gönderim hatası:** İlk gönderim (19:06) Outlook'taki bir hata yüzünden info@rentwin.com.tr yerine sahibinin kişisel e-posta adresinden çıktı. Sahibinin onayıyla aynı e-posta 19:12'de info@rentwin.com.tr'den yeniden gönderildi. En üstüne şu not eklendi: "Bu başvuru az önce yanlışlıkla kişisel e-posta adresimden gitti. Lütfen yazışmalar için bu adresi (info@rentwin.com.tr) esas alınız." obilet'in yanıtı kişisel adrese de gelebilir; ikisi de kontrol edilmeli.
 
 Yanıtlara sahibinin onayı olmadan cevap verilmez.
+
+## Bilgi formu (8 Aralık 2026)
+
+**8 Aralık 08:37, `arackiralama@obilet.com`:** başvuruyu değerlendirmeye almak için şu bilgiler istendi: firma unvanı, web sitesi, kullanılan yazılım sistemi, hizmet verilen lokasyonlar, hizmet verilen bölge, filo araç adedi, yetkili kişi ve telefon.
+
+**8 Aralık 18:44, yanıt** info@rentwin.com.tr'den gönderildi (sahibinin onayıyla, "Evet, gönder"; Gönderilenler'de doğrulandı). Sahibinin kararları:
+- Firma unvanı: ŞAİR TURİZM OTO KİRALAMA NAKLİYAT İLETİŞİM İNŞAAT TAAHHÜT SANAYİ VE TİCARET LİMİTED ŞİRKETİ (Rentwin Araç Kiralama markasıyla). MOVİLO değil.
+- Lokasyonlara Manisa ofisi (Yunusemre) de eklendi.
+
+Gönderilen bilgiler: rentwin.com.tr; kendi web tabanlı kiralama yazılımı, broker yok, obilet bağlantısı tedarikçi dokümanına göre bu yazılımda yapılacak; Aliağa ofisi (7/24), Manisa ofisi, Foça'ya teslim, İzmir Adnan Menderes Havalimanı'na teslim; bölge İzmir (Aliağa, Foça, havalimanı) ve Manisa; 39 araç (binek, hafif ticari, panelvan, minibüs, kamyonet); yetkili Ali Koçan ve telefonu.
 
 ## Kaynaklar
 
