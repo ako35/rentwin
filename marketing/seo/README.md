@@ -359,3 +359,27 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 | 5 | Yandex, Bing, Apple kayıtları (Manisa adresiyle) | Sahibi giriş yapar, Claude doldurur | `yer-siteleri.md`. Yandex Haritalar bu adreste MOVİLO'yu zaten gösteriyor. |
 | 6 | Karşılaştırma sitelerine Manisa noktası | obilet bağlantısı yazılınca | obilet, Enuygun, Yolcu360 Manisa aramasında hem reklamda hem organikte en üstte. Rentwin oralarda Manisa ofisiyle listelenirse bu aramada dolaylı olarak üste çıkar. |
 | 7 | Ölçüm | Claude | 20 Aralık: Search Console'da "manisa" içeren aramalar (gösterim, konum), sayfanın dizin durumu. |
+
+## 8 Aralık 2026: "Rentwin'i en üste taşıyalım"
+
+**Canlı arama ("aliağa araç kiralama", oturumsuz Google, konum Aliağa Samurlu):**
+- **Haritalar kutusu: 3.** Önde Dinç Oto Kiralama (36 yorum, 4,8) ve Aliağa Ensar Rent A Car (34 yorum, 4,6). Rentwin 10 yorum, 5,0. Yorum sayısı 22 Kasım'dan beri 10'da duruyor.
+- **Organik: 9.** Çıkan sayfa artık **ana sayfa**. Önceki ölçümlerde organikte fiyat sayfası ya da uzun dönem sayfası çıkıyordu. 30 Kasım'daki "ana sayfaya bağlantı" düzeltmesi (950dee9) işe yaramış görünüyor.
+- Organikte öndekiler: enuygun, sahibinden, Dinç'in Instagram'ı, aliagarentacar.com, sairturizm.com, turna, Yandex Haritalar'daki Dinç kaydı, aliagaarackiralama.com. Bizden sonra yolcu360.
+
+**Search Console, 1–7 Aralık ("aliağa araç kiralama"):** 26 gösterim, 3 tıklama, ortalama konum 9,0. Günlük konum: 1 Ara 1,4 / 2 Ara 20 / 3 Ara 4,6 / 4 Ara 37,5 / 6 Ara 4,5. Haritalar kutusuna bazı günler giriyoruz, bazı günler çıkıyoruz; ortalamayı oynatan bu. "aliağa rent a car": 11 gösterim, konum 6,4.
+
+**Bugün yapılanlar:**
+- **Yandex Haritalar düzeltmesi gönderildi** (sahibinin onayıyla, hesapsız "Hatayı düzelt" formu). Yandex'teki Rentwin kaydı sahiplenilmemişti. Kayıtta eski adres (Kültür Mah. 260 Sok. 3D) ve "Leasing hizmetleri" kategorisi vardı; çalışma saati yoktu. Gönderilen düzeltme:
+  - Ad: Rentwin Araç Kiralama
+  - Adres: Atatürk Mah. 356 Sok. 16, Aliağa
+  - Kategori: Oto kiralama
+  - Çalışma saatleri: her gün 24 saat
+  - Instagram bağlantısı (telefon ve site zaten doğruydu)
+
+  Yandex "düzeltme kontrol ediliyor" dedi. Bu önemli, çünkü Google bu aramada Yandex Haritalar sayfalarını organik ilk sayfada gösteriyor.
+- **com.com.tr:** ücretsiz "Standart" kayıt var. Aliağa araç kiralama listesinde 38 firma var, Rentwin yok. Form Google ile giriş ve **iki fotoğraf** istiyor. Uygulamanın tarayıcısı dosya yükleyemiyor, Chrome eklentisi de bağlı değil. Bu yüzden kayıt Chrome bağlanınca ya da sahibi kendisi açınca yapılacak. Bilgiler `yer-siteleri.md`'de.
+- **Bing Places:** giriş seçenekleri Facebook, Microsoft hesabı ya da iş hesabı; Google ile giriş yok. Sahibi giriş yapınca "Google İşletme Profili'nden içe aktar" ile açılacak.
+- **rentacarss.com** (Şair'in telefonu, site bağlantısı yok): sahibi bugün düzeltme e-postasını seçmedi; kayıt olduğu gibi kaldı.
+
+**Haritalar'da 1. olmak için:** Dinç ve Ensar'ın 34–36 yorumu var, Rentwin'in 10. Kutuya girmemizi sağlayan da yorumlardı (30 Kasım'da 7 yorumla yoktuk, 1 Aralık'ta 10 yorumla 3. olduk). Admin → Sistem → "Google Yorumu İste" listesinde bekleyen müşterilere günde 8–10 mesaj gitmeli. Hedef: Aralık sonunda 25–30 yorum.

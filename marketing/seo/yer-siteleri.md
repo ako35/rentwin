@@ -120,9 +120,10 @@ Hesapları sahibi açar ve şifreleri kendisi girer. Giriş yapıldıktan sonra 
 |---|---|---|
 | Google İşletme Profili | Var, doğrulanmış | — |
 | Facebook, Instagram, YouTube | Var | Kasım 2026 |
-| Bing Places | — | |
+| Bing Places | Sahibinin girişi bekleniyor. Giriş: Facebook, Microsoft hesabı ya da iş hesabı (Google ile giriş yok); sonra "Google İşletme Profili'nden içe aktar" | 8 Aralık 2026 |
 | Apple Business Connect | — | |
-| Yandex Business | — | |
+| Yandex Haritalar | Sahiplenilmemiş eski kayıt (Kültür Mah. 260 Sok. 3D, "Leasing hizmetleri", saat yok). Hesapsız düzeltme gönderildi: doğru adres, Oto kiralama, her gün 24 saat, Instagram. Yandex inceliyor. Kaydı sahiplenmek için Yandex hesabı gerekir: yandex.com.tr/rehber/search?permalink=174764375389 | 8 Aralık 2026 |
+| com.com.tr | Ücretsiz "Standart" kayıt mümkün; Aliağa araç kiralama listesinde 38 firma var, Rentwin yok. Google ile giriş ve 2 fotoğraf gerekiyor (Chrome eklentisi ya da sahibi) | 8 Aralık 2026 |
 | Bulurum.com | — | |
 | İzmir İş Rehberi | — | |
 | Foursquare | — | |
