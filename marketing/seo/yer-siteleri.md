@@ -120,7 +120,7 @@ Hesapları sahibi açar ve şifreleri kendisi girer. Giriş yapıldıktan sonra 
 |---|---|---|
 | Google İşletme Profili | Var, doğrulanmış | — |
 | Facebook, Instagram, YouTube | Var | Kasım 2026 |
-| Bing Places | Sahibinin girişi bekleniyor. Giriş: Facebook, Microsoft hesabı ya da iş hesabı (Google ile giriş yok); sonra "Google İşletme Profili'nden içe aktar" | 8 Aralık 2026 |
+| Bing Places | **Doğrulandı, yayın bekliyor** (Bing: 7–12 gün). Google İşletme Profili'nden içe aktarıldı, haftada bir otomatik eşitleniyor. Ad, adres, telefon, site, kategori (Araç kiralama acentesi, Kamyon kiralama), 7/24, açıklama, 13 fotoğraf ve sosyal profiller Google'dan geldi; e-posta boş. Bing hesabı sahibinin "Ali Koçan" hesabı. İçe aktarma hesaptaki **üç** profili de aldı: Kaya Temizlik Vidanjör ve WebWheel de yayın bekliyor; ne yapılacağı sahibinde. | 9 Aralık 2026 |
 | Apple Business Connect | — | |
 | Yandex Haritalar | Sahiplenilmemiş eski kayıt (Kültür Mah. 260 Sok. 3D, "Leasing hizmetleri", saat yok). Hesapsız düzeltme gönderildi: doğru adres, Oto kiralama, her gün 24 saat, Instagram. Yandex inceliyor. Kaydı sahiplenmek için Yandex hesabı gerekir: yandex.com.tr/rehber/search?permalink=174764375389 | 8 Aralık 2026 |
 | com.com.tr | Ücretsiz "Standart" kayıt mümkün; Aliağa araç kiralama listesinde 38 firma var, Rentwin yok. Google ile giriş ve 2 fotoğraf gerekiyor (Chrome eklentisi ya da sahibi) | 8 Aralık 2026 |
