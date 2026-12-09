@@ -735,6 +735,7 @@ Sahibi: "Her şeyi senin kontrol edip senin yapmanı istiyorum."
 | 2026-12-08 16:30 | 822 | 2.057 | günlük tur, onaydan önce |
 | 2026-12-08 akşam | 823 | 2.065 | sahibi onayladı ve giriş yaptı: 7 yerel yorum + 6 takip yapıldı, uyarı yok (2 öneri zaten takip ediliyordu). Chrome bağlı olmadığı için gece Reels'i yine yüklenemedi. Mesaj isteklerinde 2 kişi "ısrarla takip isteği gönderiyorsunuz" diye şikâyet etmiş: kapalı kişisel hesaplara tekrar tekrar takip isteği gönderilmemeli |
 | 2026-12-09 | 827 | 2.067 | günlük tur, onaydan önce. Instagram web oturumu yine kapalı, Business Suite açık: son 7 gün (2–8 Ara) ~1.270 görüntüleme, günlük erişim toplamı ~290, yeni takip 139 (1–7 Ara). 22 Kasım'dan beri Instagram'a Reels girmedi; Octavia Reels bugün 19:30'da planlı. Yeni çekim yok. Instagram yorumu yok (sonuncusu 20 Kas); Business Suite'te Instagram mesaj bağlantısı kopuk ("Erişimi onayla") |
+| 2026-12-09 akşam | 828 | 2.073 | sahibi onayladı ve giriş yaptı: 5 yerel yorum + 4 yerel takip yapıldı (60+ sn arayla), uyarı yok. @aliaga.da.yasam videosu "yapay zeka" etiketli olduğu için yorumlanmadı; Foça videosuna içeriğe uyan yorum yazıldı. Chrome bağlı olmadığı için Reels yüklenmedi (Octavia Reels zaten planlıydı) |
 
 ## 14. Instagram banner ve Reels kalitesi (6 Aralık 2026)
 
