@@ -780,6 +780,9 @@ Sahibi: "Videoda gece yarısı yazması biraz sıkıntı, taleplere sağlıklı 
 - Gece videosu yeniden yazıldı: `reels/reel-octavia-depozitosuz.mp4`. Ekranda "Aliağa'da araç mı lazım?" → "Depozitosuz kiralama" + "Skoda Octavia · otomatik"; kart: "Aliağa · online rezervasyon". Eski `reel-gece-7-24` dosyaları kaldırıldı.
 - Açıklama: "Aliağa'da araç mı lazım? 🚗 / Skoda Octavia otomatik, depozito yok. Online rezervasyon ya da WhatsApp ile hemen ayarlayalım. / 📞 WhatsApp: 0507 350 31 35 / 🌐 rentwin.com.tr / #aliağa #aliağaaraçkiralama #izmiraraçkiralama #araçkiralama #rentacar #kiralıkaraç #skodaoctavia"
 - Yükleme notu: uygulamanın tarayıcısında dosya seçme penceresini sahibi kendisi açmalı ("Add video"ya kendisi tıklar); Claude'un açtığı pencereden seçilen dosya sayfaya iletilmiyor. Pencere İndirilenler'de açılıyor; oradaki WhatsApp dosyaları (uzun rakamlı adlar) ham çekimdir, hazır Reels değil.
+- **Planlandı (9 Aralık 2026):** Business Suite'te Facebook (Rentwin Araç Kiralama) + Instagram (rentwin_tr) Reels, **9 Aralık Çarşamba 19:30**, herkese açık, öne çıkarma yok. YouTube Shorts aynı saatte: "Aliağa'da araç mı lazım? 🚗 Depozitosuz araç kiralama #shorts" → https://youtube.com/shorts/-74hgRyEeJk (çocuklara özel değil).
+- **Müzik:** Business Suite'te Reels'e müzik eklenince "Düzenlenmiş Reels videolarını Instagram'da yayınlama şu anda desteklenmiyor" uyarısı çıkıyor; Instagram'ı kaybetmemek için müzik eklenmedi, video sessiz. Müzik istenirse Instagram'da sahibi uygulamadan ekler.
+- **YouTube Studio notu:** başlık/açıklama kutusunda Escape'e basmak yükleme penceresini kapatıp videoyu taslağa atıyor; taslak İçerik › Shorts listesinden kalemle açılıp devam ediliyor.
 
 ### Sahibinin tarafı: kaliteyi en çok bunlar artırır
 
