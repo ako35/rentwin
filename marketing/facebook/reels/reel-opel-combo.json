@@ -1,0 +1,22 @@
+{
+  "output": "reel-opel-combo.mp4",
+  "fps": 30,
+  "cover": { "at": 3.6, "output": "reel-opel-combo-kapak.jpg" },
+  "segments": [
+    { "src": "C:/temp/rentwin-cekimler/2026-12-10/opel-combo-tur.mp4", "from": 0.5, "to": 3.5, "layout": "auto", "stabilize": true,
+      "texts": [ { "text": "Ekip ya da aile için\naraç mı lazım?", "from": 0, "to": 3, "pos": "top" } ] },
+    { "src": "C:/temp/rentwin-cekimler/2026-12-10/opel-combo-tur.mp4", "from": 8.2, "to": 11.7, "layout": "auto", "stabilize": true,
+      "texts": [
+        { "text": "Opel Combo", "from": 0, "to": 3.5, "pos": "top", "accent": "Combo" },
+        { "text": "Günlük ve aylık kiralık", "from": 0.4, "to": 3.5, "pos": "bottom", "size": "small" } ] },
+    { "src": "C:/temp/rentwin-cekimler/2026-12-10/opel-combo-tur.mp4", "from": 16.2, "to": 18.2, "layout": "auto", "stabilize": true,
+      "texts": [ { "text": "Temiz ve bakımlı", "from": 0, "to": 2, "pos": "top" } ] },
+    { "src": "C:/temp/rentwin-cekimler/2026-12-10/opel-combo-tur.mp4", "from": 19.6, "to": 22.4, "layout": "auto", "stabilize": true,
+      "texts": [ { "text": "Hemen ayarlayalım", "from": 0, "to": 2.8, "pos": "top", "accent": "ayarlayalım" } ] }
+  ],
+  "endCard": { "seconds": 2.2, "lines": [
+    { "text": "Rentwin Araç Kiralama", "size": 66 },
+    { "text": "Aliağa · online rezervasyon", "size": 50, "color": "#3eb846" },
+    { "text": "0507 350 31 35", "size": 54 },
+    { "text": "rentwin.com.tr", "size": 44, "color": "#cfd8d2" } ] }
+}
