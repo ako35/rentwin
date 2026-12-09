@@ -665,7 +665,7 @@ Nedeni:
 
 - Betik: `reels/make-real-reel.cjs <spec.json>`. Gerçek videoyu 9:16'ya kırpar ya da bulanık zeminle sığdırır, ekrana yazı koyar ve sona Rentwin kartını ekler. Sessiz çıkar; müzik uygulamadan eklenir.
 - Bilgisayarda bellek az (29 Kasım'da 0,8 GB boş), bu yüzden kodlayıcı 2 iş parçacığıyla çalışır.
-- İlk iş: `reels/reel-gece-7-24.mp4` (8 sn). 19 Kasım'daki gerçek gece çekimi: Octavia benzinlikte, stop lambaları yanıyor. Ekranda "Gece yarısı araç mı lazım?" → "Rentwin 7/24 açık". Spec: `reels/reel-gece-7-24.json`.
+- İlk iş: `reels/reel-octavia-depozitosuz.mp4` (8 sn). 19 Kasım'daki gerçek gece çekimi: Octavia benzinlikte, stop lambaları yanıyor. Ekranda "Aliağa'da araç mı lazım?" → "Depozitosuz kiralama". Spec: `reels/reel-octavia-depozitosuz.json`. (8 Aralık'a kadar adı `reel-gece-7-24` idi ve "Gece yarısı araç mı lazım?" → "Rentwin 7/24 açık" yazıyordu; aşağıdaki nota bakın.)
 - Yeni Reels için gereken tek şey yeni çekim (§11 çekim listesi). `C:\temp\rentwin-cekimler\` klasörüne bırakılan her çekim aynı gün düzenlenir.
 
 ### Hedef ve ölçüm (4 hafta)
@@ -682,7 +682,7 @@ Sahibi: "Sosyal medya hesaplarını kasmaya devam edelim, bu konuda ne gerekiyor
 - Instagram: **715 takipçi, 1.704 takip** (22 Kasım: 463 / 1.137; 29 Kasım: 652 / 1.600).
 - Facebook: **55 takipçi** (15 Kasım: 44).
 - Instagram'da ad hâlâ "Rentwin Araç Kiralama", biyografide site bağlantısı yok (§12-A 1 ve 2 yapılmamış).
-- Kullanılmamış gerçek çekim kalmadı. Yıkama videosu 22 Kasım'da paylaşıldı (1.471 izlenme). Gece videosu `reels/reel-gece-7-24.mp4` hazır, yüklenmeyi bekliyor.
+- Kullanılmamış gerçek çekim kalmadı. Yıkama videosu 22 Kasım'da paylaşıldı (1.471 izlenme). Gece videosu `reels/reel-gece-7-24.mp4` hazır, yüklenmeyi bekliyor (8 Aralık'ta yerini `reel-octavia-depozitosuz.mp4` aldı).
 - Hesaplara Business Suite ve Instagram oturumu uygulamanın tarayıcısında düşmüş. Claude in Chrome başka hesapla açık, bu yüzden video yükleyemiyorum (§12'deki not).
 
 **Takip sayısı uyarısı:** Takip edilen hesap sayısı 24 Kasım'dan beri ~375 arttı. Takip, takipçinin 2,4 katı. Instagram bunu spam davranışı sayabilir; erişim düşer, işlem engeli gelebilir. Toplu takip durdurulur; günde en fazla 20–30, yalnızca Aliağa ve çevresinden kişi ve işletme takip edilir (§12-C 6).
@@ -770,7 +770,16 @@ Sahibi: "Instagram hesabımda banner ekle diyor, onu ekleyelim, kaliteli bir gö
 - Altyazı satırı: `"pos": "sub"`.
 - Kare hızı videoya uyuyor (`"fps": 24`). Kodlama daha yüksek kalitede (CRF 18, BT.709, 48 kHz ses).
 - Kaynak 1080 px'ten küçükse betik uyarıyor: "Sahibinden videonun aslını Belge olarak göndermesini iste."
-- Gece videosu `reels/reel-gece-7-24.mp4` bu ayarlarla yeniden üretildi (8 sn, 24 fps, 4,9 MB). Hâlâ yüklenmeyi bekliyor.
+- Gece videosu bu ayarlarla yeniden üretildi (8 sn, 24 fps, 4,9 MB).
+
+### Gece ve 7/24 vaadi yok (8 Aralık 2026)
+
+Sahibi: "Videoda gece yarısı yazması biraz sıkıntı, taleplere sağlıklı dönüş yapamayabiliriz."
+
+- Reels'te, kapanış kartında ve açıklamada "gece yarısı" ya da "7/24 açık" gibi gece hizmeti vaadi yazılmaz.
+- Gece videosu yeniden yazıldı: `reels/reel-octavia-depozitosuz.mp4`. Ekranda "Aliağa'da araç mı lazım?" → "Depozitosuz kiralama" + "Skoda Octavia · otomatik"; kart: "Aliağa · online rezervasyon". Eski `reel-gece-7-24` dosyaları kaldırıldı.
+- Açıklama: "Aliağa'da araç mı lazım? 🚗 / Skoda Octavia otomatik, depozito yok. Online rezervasyon ya da WhatsApp ile hemen ayarlayalım. / 📞 WhatsApp: 0507 350 31 35 / 🌐 rentwin.com.tr / #aliağa #aliağaaraçkiralama #izmiraraçkiralama #araçkiralama #rentacar #kiralıkaraç #skodaoctavia"
+- Yükleme notu: uygulamanın tarayıcısında dosya seçme penceresini sahibi kendisi açmalı ("Add video"ya kendisi tıklar); Claude'un açtığı pencereden seçilen dosya sayfaya iletilmiyor. Pencere İndirilenler'de açılıyor; oradaki WhatsApp dosyaları (uzun rakamlı adlar) ham çekimdir, hazır Reels değil.
 
 ### Sahibinin tarafı: kaliteyi en çok bunlar artırır
 

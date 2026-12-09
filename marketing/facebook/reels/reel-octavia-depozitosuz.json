@@ -1,9 +1,9 @@
 {
-  "output": "reel-gece-7-24.mp4",
+  "output": "reel-octavia-depozitosuz.mp4",
   "fps": 24,
   "cover": {
     "at": 3.2,
-    "output": "reel-gece-7-24-kapak.jpg"
+    "output": "reel-octavia-depozitosuz-kapak.jpg"
   },
   "segments": [
     {
@@ -14,17 +14,17 @@
       "zoom": 1.3,
       "texts": [
         {
-          "text": "Gece yarısı\naraç mı lazım?",
+          "text": "Aliağa'da\naraç mı lazım?",
           "from": 0,
           "to": 2.6,
           "pos": "top"
         },
         {
-          "text": "Rentwin 7/24 açık",
+          "text": "Depozitosuz kiralama",
           "from": 2.6,
           "to": 5.9,
           "pos": "top",
-          "accent": "7/24"
+          "accent": "Depozitosuz"
         },
         {
           "text": "Skoda Octavia · otomatik",
@@ -44,8 +44,8 @@
         "size": 66
       },
       {
-        "text": "Aliağa · 7/24 açık",
-        "size": 54,
+        "text": "Aliağa · online rezervasyon",
+        "size": 50,
         "color": "#3eb846"
       },
       {
