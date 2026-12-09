@@ -692,7 +692,7 @@ Sahibi: "Sosyal medya hesaplarını kasmaya devam edelim, bu konuda ne gerekiyor
 Telefonla, dikey, gün ışığında. Her sahne en az 5 saniye sabit. Düzenleme, yazı ve kapanış kartı benden.
 
 1. **Transit Çift Kabin turu (20–30 sn ham):** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sizin sesinizle: "Altı kişilik kabin, arkada kasa, B ehliyetle kullanılıyor. Günlük ve aylık kiralıyoruz."
-2. **"Depozito alıyor musunuz?" (15–20 sn):** ofiste, kameraya bakarak: "Bize en çok sorulan soru: depozito alıyor musunuz? Hayır, almıyoruz. Aliağa'dayız, 7/24 açığız, havalimanına da teslim ediyoruz."
+2. **"Depozito alıyor musunuz?" (15–20 sn):** ofiste, kameraya bakarak: "Bize en çok sorulan soru: depozito alıyor musunuz? Hayır, almıyoruz. Aliağa'dayız, havalimanına da teslim ediyoruz." (9 Aralık: "7/24 açığız" çıkarıldı; gece vaadi yok, §14.)
 3. **Sabah hazırlık (4 kısa sahne, toplam 20–30 sn):** yıkama, iç süpürme, torpido silme, lastiğe bakış.
 
 **Her gün 1–2 hikâye:** düzenlemeden, o günün gerçek anı (yola çıkan araç, sabah ofis). Bunları telefondan siz paylaşırsınız.
@@ -734,6 +734,7 @@ Sahibi: "Her şeyi senin kontrol edip senin yapmanı istiyorum."
 | 2026-12-08 | 814 | 2.047 | Instagram ve Business Suite oturumu kapalı, erişim okunamadı; takip 2 günde +68 (Claude takip yapmadı) |
 | 2026-12-08 16:30 | 822 | 2.057 | günlük tur, onaydan önce |
 | 2026-12-08 akşam | 823 | 2.065 | sahibi onayladı ve giriş yaptı: 7 yerel yorum + 6 takip yapıldı, uyarı yok (2 öneri zaten takip ediliyordu). Chrome bağlı olmadığı için gece Reels'i yine yüklenemedi. Mesaj isteklerinde 2 kişi "ısrarla takip isteği gönderiyorsunuz" diye şikâyet etmiş: kapalı kişisel hesaplara tekrar tekrar takip isteği gönderilmemeli |
+| 2026-12-09 | 827 | 2.067 | günlük tur, onaydan önce. Instagram web oturumu yine kapalı, Business Suite açık: son 7 gün (2–8 Ara) ~1.270 görüntüleme, günlük erişim toplamı ~290, yeni takip 139 (1–7 Ara). 22 Kasım'dan beri Instagram'a Reels girmedi; Octavia Reels bugün 19:30'da planlı. Yeni çekim yok. Instagram yorumu yok (sonuncusu 20 Kas); Business Suite'te Instagram mesaj bağlantısı kopuk ("Erişimi onayla") |
 
 ## 14. Instagram banner ve Reels kalitesi (6 Aralık 2026)
 
