@@ -20,6 +20,14 @@
 - Müşterinin yüzü ve sesi yalnızca izniyle. Belgeler ve ekranlar görünmesin.
 - "7/24" ya da "gece teslim" denmesin.
 
+## Ses evde kaydedilebilir
+
+Seslendirmeyi evde, araç görüntülerini ayrı çekebilirsiniz. Ben ikisini birleştiririm:
+
+- **Araç görüntüleri:** Sesi önemli değil. Siz ya da bir çalışanınız, aşağıdaki sahneleri sessizce çeker.
+- **Sesiniz:** Telefonun ses kaydedicisiyle, sessiz bir odada (halı, perde, dolap önü yankıyı keser). Telefon ağzınızdan bir karış uzakta. Her cümleyi ayrı ayrı, ikişer kez okuyun; aralarda 2 saniye susun.
+- **Yüzünüz görünsün isterseniz:** Evde, düz bir duvar önünde, telefona bakarak konuşun. Bu görüntüyü videonun bir köşesinde küçük daire olarak koyarım; araç görüntüsü arkada akar. Arka planı "dışarıdaymış gibi" değiştirmem: kenarlar ve ışık tutmaz, izleyici sahte olduğunu anlar ve güven kaybedilir.
+
 ## 1. "Depozito alıyor musunuz?" (Cuma)
 
 Ofiste, siz kameraya konuşuyorsunuz. Tek plan yeter. Ezberlemeyin, kendi cümlelerinizle söyleyin; iki üç kez çekin, en iyisini seçerim.
