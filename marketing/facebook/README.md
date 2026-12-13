@@ -578,6 +578,10 @@ Sahibi: "Paylaşımlar çok izlenmiyor, daha gerçekçi paylaşımlar yapmamız 
 | Yorumlar | Gerçek bir Google yorumunun ekran görüntüsü + o aracın kısa videosu | "Müşterimiz ne dedi?" |
 | Yerel | Aliağa'dan yol ve manzara, havalimanına giden yol, sanayi bölgesine teslim | "Aliağa'dan havalimanına 50 dakika" |
 
+### Haftalık çekim listeleri
+
+- 18–23 Aralık 2026: [cekim-listesi-18-23-aralik.md](cekim-listesi-18-23-aralik.md) (depozito sorusu, teslim alırken 4 kontrol, Transit Çift Kabin turu)
+
 ### İlk hafta çekim listesi
 
 Facebook'ta tasarım fotoğraf gönderisi artık planlanmıyor. Gerçek çekim gelene kadar Facebook ve Instagram'a yeni tasarım gönderisi eklenmez; mevcut planlı tasarım gönderileri sahibi isterse iptal edilir.
