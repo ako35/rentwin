@@ -22,6 +22,7 @@ Yönetim: business.google.com/locations → Rentwin satırında "Yayın oluştur
 |---|---|---|---|---|---|---|
 | 1 | 12 Kas 2026 | Güncelleme | Tanıtım | `01-tanitim.png` | Rezervasyon yap → /vehicles | Yayında |
 | 2 | 21 Kas 2026 | Güncelleme | Skoda Octavia | `skoda-octavia-gece-cami.jpg` (gerçek çekim) | Daha fazla bilgi → /vehicles | İncelemede (Google onayladı; UTM eklenince yeniden incelemeye girdi) |
+| 3 | 13 Ara 2026 | Güncelleme | Ticari araç kiralama | `ticari-transit-cift-kabin-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /ticari-arac-kiralama | Yayında (yayın listesinde görünüyor, ret yok) |
 
 ### 1. Tanıtım (Güncelleme) · `gorseller/01-tanitim.png`
 
@@ -52,11 +53,32 @@ Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/vehicles?utm_source=goo
 
 Aynı çekimden Facebook ve Instagram Reels'i 22 Kasım 19:00'a planlandı (bkz. `marketing/facebook/README.md` §9).
 
+### 3. Ticari araç kiralama (Güncelleme) · `gorseller/ticari-transit-cift-kabin-gercek.jpg`
+
+Sahibinin 3 Aralık'ta gönderdiği Transit Çift Kabin fotoğrafının (`gercek-2026-12-03/ford-transit-cift-kabin-on-capraz.jpg`, plaka bulanık) 1200×900 kırpımı. Bilgiler 13 Aralık'ta canlı /ticari-arac-kiralama sayfasından doğrulandı; sahibinin 8 Aralık isteği üzerine çalışma saati/7-24 yazılmadı. 3 Aralık'ta üretici görseliyle hazırlanan aynı konulu taslak (`ticari-ford-transit-cift-kabin.jpg`, depoda değil) yayınlanmamıştı.
+
+```
+Aliağa'da ticari araç kiralama 🚚
+
+Saha işleri, sevkiyat ve ekip taşıma için panelvan ve kamyonet kiralıyoruz: Fiorino, Doblo, Combo, Ducato, Transit Çift Kabin ve Isuzu NPR3D. Günlük 2.750 TL + KDV'den başlayan fiyatlarla kiralayabilir, aylık kiralamada daha avantajlı tarifeden yararlanabilirsiniz.
+
+• Depozito yok
+• Kurumsal kiralamada şirket ünvanına fatura
+• Aynı modelden birden fazla araçla ekiplere toplu kiralama
+• Talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim
+
+Araçları ve fiyatları görmek için "Daha fazla bilgi" düğmesine dokunun.
+```
+
+Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/ticari-arac-kiralama?utm_source=google&utm_medium=business_profile&utm_campaign=ticari-arac
+
+Yayından sonra Google'ın "Duyuruyu kopyala" önerisi (Kaya Temizlik, WebWheel) "Atla" ile geçildi.
+
 ## Sıradaki adaylar
 
 Facebook takvimindeki konular buraya uyarlanabilir (her biri için 1200×900 görsel gerekir):
 
-- Ticari araç kiralama → /ticari-arac-kiralama
+- ~~Ticari araç kiralama~~ (3. gönderi, 13 Ara)
 - Uzun dönem (aylık) kiralama → /uzun-donem-arac-kiralama
 - Havalimanı teslimi
 - Güncel kampanyalar (Teklif türünde, tarih aralığıyla) → /kampanyalar
