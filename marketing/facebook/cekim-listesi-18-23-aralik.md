@@ -59,7 +59,7 @@ Faydalı bilgi videosu. İnsanlar bunu kaydeder ve paylaşır; Instagram'da eri�
 
 Şantiye, bakım ve saha ekiplerine yönelik. Kurumsal firmaları aradığınız haftaya denk geliyor.
 
-**Ekran yazısı (ilk 2 sn):** "Ekip + malzeme tek araçta 👇"
+**Ekran yazısı (ilk 2 sn):** "7 kişilik ekip + malzeme tek araçta 👇"
 
 **Sahneler:**
 1. Aracın yandan görüntüsü, yavaşça yürüyerek (plaka görünmesin). 4 sn.
@@ -69,9 +69,8 @@ Faydalı bilgi videosu. İnsanlar bunu kaydeder ve paylaşır; Instagram'da eri�
 5. (Varsa) Kasaya malzeme konuluyor ya da ekip biniyor. İzinli kişilerle, yüz şart değil. 3 sn.
 
 **Ses (sizin sesiniz, sahnelerin üstüne):**
-> "Ford Transit Çift Kabin: önde ikinci sıra koltuklu kabin, arkada yük kasası. B ehliyetle kullanılır, günlük ya da aylık kiralanır. Ekip ve malzeme tek araçta."
+> "Ford Transit Çift Kabin: 7 kişilik kabin, arkada yük kasası. B ehliyetle kullanılır, günlük ya da aylık kiralanır. Ekip ve malzeme tek araçta."
 
-**Sizden bilgi:** Kabin kaç kişilik? Doğru sayıyı yazıya eklerim.
 
 **Yedek:** O hafta gerçek bir teslim olursa (müşteri izin verirse) 3. video yerine teslim anı çekilebilir: anahtarın verilmesi ve aracın çıkışı, 3–4 sahne.
 

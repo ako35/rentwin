@@ -572,7 +572,7 @@ Sahibi: "Paylaşımlar çok izlenmiyor, daha gerçekçi paylaşımlar yapmamız 
 |---|---|---|
 | Hazırlık | Yıkama, iç temizlik, lastik ve yağ kontrolü, yakıt | "Aracınız size gelmeden önce 👇" |
 | Teslim anı | Anahtar teslimi, aracın yola çıkışı (müşterinin izniyle; istemezse yalnızca eller) | "Bugünkü teslimat: Transit Çift Kabin, Aliağa" |
-| Araç turu | Aracın etrafında yürüyüş, kapılar, kabin, bagaj veya kasa; sahibinin sesiyle 2–3 bilgi | "6 kişilik kabin + kasa, B ehliyetle" |
+| Araç turu | Aracın etrafında yürüyüş, kapılar, kabin, bagaj veya kasa; sahibinin sesiyle 2–3 bilgi | "7 kişilik kabin + kasa, B ehliyetle" |
 | Sorulara cevap | Sahibi kameraya: müşterilerin gerçekten sorduğu sorular | "En çok sorulan soru: depozito alıyor musunuz?" |
 | 7/24 | Gece teslim, sabah erken açılış (yalnızca gerçekten olduysa) | "Saat 23:40, havalimanından dönen müşterimizin aracı hazır" |
 | Yorumlar | Gerçek bir Google yorumunun ekran görüntüsü + o aracın kısa videosu | "Müşterimiz ne dedi?" |
@@ -589,7 +589,7 @@ Facebook'ta tasarım fotoğraf gönderisi artık planlanmıyor. Gerçek çekim g
 Telefonla, dikey, gün ışığında. Her sahneyi en az 5 saniye sabit tut; düzenlemeyi Claude yapar.
 
 1. **Sabah hazırlık:** bir aracın yıkanması, süpürülmesi, torpidonun silinmesi, lastiğe bakılması. 4 kısa sahne, toplam 20–30 saniye ham çekim.
-2. **Transit Çift Kabin turu:** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sahibinin sesiyle: "Altı kişilik kabin, arkada kasa, B ehliyetle kullanılıyor, aylık kiralanabiliyor."
+2. **Transit Çift Kabin turu:** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sahibinin sesiyle: "Yedi kişilik kabin, arkada kasa, B ehliyetle kullanılıyor, aylık kiralanabiliyor."
 3. **Sorulara cevap 1, depozito:** ofiste, kameraya bakarak: "Bize en çok sorulan soru: depozito alıyor musunuz? Hayır, almıyoruz..." 15–20 saniye.
 4. **Sorulara cevap 2, HGS:** "Bazı firmalar HGS'yi ikinci kez KDV ekleyerek faturalıyor. Biz geçiş ücretini ödediğimiz tutarla, tarihleriyle yansıtıyoruz." Bu soru 19 Kasım'da gerçek bir firmadan geldi.
 5. **Bir teslim:** o hafta gerçekleşen bir teslimde anahtarın verilmesi ve aracın çıkışı. Müşteriye sor; istemezse yüzü değil, yalnızca eller ve araç.
@@ -695,7 +695,7 @@ Sahibi: "Sosyal medya hesaplarını kasmaya devam edelim, bu konuda ne gerekiyor
 
 Telefonla, dikey, gün ışığında. Her sahne en az 5 saniye sabit. Düzenleme, yazı ve kapanış kartı benden.
 
-1. **Transit Çift Kabin turu (20–30 sn ham):** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sizin sesinizle: "Altı kişilik kabin, arkada kasa, B ehliyetle kullanılıyor. Günlük ve aylık kiralıyoruz."
+1. **Transit Çift Kabin turu (20–30 sn ham):** aracın etrafında yavaş yürüyüş, arka kapı açık kabin, kasa. Sizin sesinizle: "Yedi kişilik kabin, arkada kasa, B ehliyetle kullanılıyor. Günlük ve aylık kiralıyoruz."
 2. **"Depozito alıyor musunuz?" (15–20 sn):** ofiste, kameraya bakarak: "Bize en çok sorulan soru: depozito alıyor musunuz? Hayır, almıyoruz. Aliağa'dayız, havalimanına da teslim ediyoruz." (9 Aralık: "7/24 açığız" çıkarıldı; gece vaadi yok, §14.)
 3. **Sabah hazırlık (4 kısa sahne, toplam 20–30 sn):** yıkama, iç süpürme, torpido silme, lastiğe bakış.
 
