@@ -879,7 +879,7 @@ Ekran kaydı her güncel fiyat değişikliğinde yeniden alınabilir: sayfa tele
 
 **Açıklamalar (sahibi 13 Aralık'ta onayladı, Business Suite'e aynen girildi):**
 
-Yükleme notu (13 Ara): Claude in Chrome bağlıyken Business Suite Reels oluşturucuda "Video Ekle"nin açtığı dosya alanı, sayfada  dosya alanları için yerel pencere açmayacak şekilde değiştirilip yakalanır; sonra  ile dosya verilir. Sınır 10 MB (daha büyük dosya ~4,3 Mbps ile yeniden kodlanır).
+Yükleme notu (13 Ara): Claude in Chrome bağlıyken Business Suite Reels oluşturucuda "Video Ekle"nin açtığı dosya alanı, sayfada `HTMLInputElement.prototype.click` dosya alanları için yerel pencere açmayacak şekilde değiştirilip yakalanır; sonra `file_upload` ile dosya verilir. Sınır 10 MB (daha büyük dosya ~4,3 Mbps ile yeniden kodlanır).
 
 *Online rezervasyon:* "Telefondan 1 dakikada araç kiralayın 📱 Lokasyonu ve tarihi seçin, aracınızı seçin, fiyatı görün, rezervasyonu oluşturun. Depozito yok, ek ücret sürprizi yok. 👉 rentwin.com.tr · 📞 0507 350 31 35 #araçkiralama #aliağa #manisa #rentacar #izmir"
 
