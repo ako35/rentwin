@@ -55,6 +55,7 @@
     "quill": "2.0.2",
     "react-data-table-component": {
       "deepmerge": "4.1.1"
-    }
+    },
+    "cross-spawn": "7.1.1"
   }
 }
