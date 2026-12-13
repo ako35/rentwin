@@ -70,7 +70,7 @@ Manisa Yunusemre'de günlük ve aylık araç kiralama: binek, panelvan ve çift 
 | Telefon | 0507 350 31 35 |
 | Web sitesi | https://rentwin.com.tr/lokasyonlar/manisa |
 | Saatler | Her gün 24 saat açık |
-| Boş bırakılanlar | Açıklama (taslak aşağıda, onay bekliyor), vitrin fotoğrafı, işletme fotoğrafları, ek kategoriler, sosyal profiller. Google Ads kredisi ve Workspace denemesi reddedildi. |
+| Boş bırakılanlar | Vitrin fotoğrafı, işletme fotoğrafları, ek kategoriler, sosyal profiller. Google Ads kredisi ve Workspace denemesi reddedildi. |
 | Doğrulama | Yalnızca video seçeneği var; "Daha sonra doğrula" ile geçildi. Doğrulama bağlantısı: business.google.com/verify/l/08184779363015792789 |
 
 Doğrulama videosu (sahibi, dükkânda, telefondan tek çekim, kesintisiz):
@@ -81,7 +81,7 @@ Doğrulama videosu (sahibi, dükkânda, telefondan tek çekim, kesintisiz):
 
 Tabela yoksa doğrulama büyük ihtimalle reddedilir; Google kalıcı tabela istiyor. Doğrulama birkaç gün sürebilir.
 
-Önerilen profil açıklaması (sahibinin onayı bekleniyor; Google açıklamada fiyat ve bağlantı istemiyor):
+Profil açıklaması (sahibinin onayıyla 13 Aralık 2026'da profile eklendi; Google açıklamada fiyat ve bağlantı istemiyor):
 
 ```
 Rentwin Araç Kiralama'nın Manisa ofisi, Yunusemre Muradiye Mahallesi'nde günlük ve aylık araç kiralama hizmeti verir. Filomuzda Fiat Egea, Renault Clio ve Skoda Octavia gibi binek araçların yanı sıra Fiorino, Doblo ve Ducato panelvanlar, Transit Çift Kabin ve Isuzu kamyonet bulunur. Depozitosuz kiralama, şirketlere fatura ve Manisa OSB'deki işler için aylık kiralama sunuyoruz. Araçlar çoğunlukla rezervasyona göre ofise getirildiği için önceden rezervasyon öneririz; araçları ve fiyatları web sitemizden inceleyip online rezervasyon yapabilirsiniz.
