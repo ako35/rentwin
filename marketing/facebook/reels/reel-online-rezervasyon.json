@@ -1,0 +1,76 @@
+{
+  "output": "reel-online-rezervasyon.mp4",
+  "fps": 30,
+  "cover": {
+    "at": 0.8,
+    "output": "reel-online-rezervasyon-kapak.jpg"
+  },
+  "segments": [
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-13/site-rezervasyon-ekran-kaydi.mp4",
+      "from": 0,
+      "to": 14.2,
+      "layout": "auto",
+      "texts": [
+        {
+          "text": "Telefondan 1 dakikada\naraç kirala 👇",
+          "from": 0,
+          "to": 1.9,
+          "pos": "top",
+          "size": 62
+        },
+        {
+          "text": "1. Lokasyon ve tarih",
+          "from": 1.9,
+          "to": 3.3,
+          "pos": "top",
+          "accent": "tarih"
+        },
+        {
+          "text": "2. Aracını seç",
+          "from": 3.3,
+          "to": 7.8,
+          "pos": "top",
+          "accent": "seç"
+        },
+        {
+          "text": "3. Fiyatı gör · depozito yok",
+          "from": 7.8,
+          "to": 12,
+          "pos": "top",
+          "accent": "Fiyatı"
+        },
+        {
+          "text": "4. Rezervasyonu oluştur ✓",
+          "from": 12,
+          "to": 14.2,
+          "pos": "top",
+          "accent": "oluştur"
+        }
+      ]
+    }
+  ],
+  "endCard": {
+    "seconds": 2.2,
+    "lines": [
+      {
+        "text": "Rentwin Araç Kiralama",
+        "size": 66
+      },
+      {
+        "text": "Aliağa · Manisa · online rezervasyon",
+        "size": 46,
+        "color": "#3eb846"
+      },
+      {
+        "text": "0507 350 31 35",
+        "size": 54
+      },
+      {
+        "text": "rentwin.com.tr",
+        "size": 44,
+        "color": "#cfd8d2"
+      }
+    ]
+  }
+}

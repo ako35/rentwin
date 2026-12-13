@@ -865,3 +865,20 @@ Her satır çekim gelince yayına girer; çekim yoksa o gün boş geçer, tasar�
 | Çar 30 Ara | 5. POV teslim | O haftanın gerçek bir teslimi |
 
 **Haftalık iş:** Sahibi Pazar akşamına kadar o haftanın üç çekimini `C:\temp\rentwin-cekimler\<tarih>\` klasörüne (WhatsApp'tan **Belge** olarak) bırakır ve "çekimler klasörde" der. Claude aynı gün üç Reels'i, açıklamaları ve kapakları hazırlar; onaydan sonra planlar. Dört hafta sonunda (10 Ocak 2027) formatlar 48 saatlik izlenme, ortalama izlenme süresi, kaydetme ve paylaşıma göre sıralanır; en iyi iki format daha sık çekilir.
+
+### Çekimsiz hazırlanan iki Reels (13 Aralık 2026, sahibinin onayını bekliyor)
+
+Sahibi "1 ve 2 ile başla" dedi. İkisi de yeni çekim gerektirmez, rakip videosu kullanılmaz.
+
+| Dosya | İçerik | Süre | Ne zaman |
+|---|---|---|---|
+| `reels/reel-online-rezervasyon.mp4` (kapak `-kapak.jpg`, ayar `.json`) | rentwin.com.tr'nin telefon görünümünde gerçek ekran kaydı: arama formu → "Araç Ara" → Fiat Egea otomatik → fiyat (2.500 TL + KDV/gün) → rezervasyon formu. Rezervasyon **gönderilmedi**. Yazılar: "Telefondan 1 dakikada araç kirala", 1–4 adım, "depozito yok". | 16,4 sn | Depozito konuşması gelmezse Pzt 14 Ara'nın yerine |
+| `reels/reel-hazirlik.mp4` (kapak `-kapak.jpg`, ayar `.json`) | Format 7 "Hazırlık": mevcut yıkama, Egea kontrol (gösterge + kaporta/lastik, plaka görünmeden) ve benzinlik videolarından yeni kurgu. "1. Yıkanır / 2. Kontrol edilir / 3. Teslime hazır ✓", alt yazı "Depozitosuz kiralama". | 16,2 sn | Çar 16 Ara (plandaki satır) |
+
+Ekran kaydı her güncel fiyat değişikliğinde yeniden alınabilir: sayfa telefon boyutunda (412×732) başsız Chrome ile kare kare kaydedilir, yeşil arka plan üzerine telefon ekranı olarak yerleştirilir, sonra `make-real-reel.cjs` ile yazı ve kapanış kartı eklenir. Kaynak kayıt `C:\temp\rentwin-cekimler\2026-12-13\` içinde (git'e girmez).
+
+**Açıklama taslakları (yayından önce sahibine gösterilir):**
+
+*Online rezervasyon:* "Telefondan 1 dakikada araç kiralayın 📱 Lokasyonu ve tarihi seçin, aracınızı seçin, fiyatı görün, rezervasyonu oluşturun. Depozito yok, ek ücret sürprizi yok. 👉 rentwin.com.tr · 📞 0507 350 31 35 #araçkiralama #aliağa #manisa #rentacar #izmir"
+
+*Hazırlık:* "Aracınız size gelmeden önce: yıkanır, kontrol edilir, teslime hazırlanır ✅ Depozitosuz kiralama, bakımlı ve sigortalı filo. Aliağa ve Manisa'da online rezervasyon: rentwin.com.tr · 📞 0507 350 31 35 #araçkiralama #aliağa #manisa #rentacar #kiralıkaraç"

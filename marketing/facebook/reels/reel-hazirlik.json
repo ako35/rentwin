@@ -1,0 +1,24 @@
+{
+  "output": "reel-hazirlik.mp4",
+  "fps": 30,
+  "cover": { "at": 1.2, "output": "reel-hazirlik-kapak.jpg" },
+  "segments": [
+    { "src": "../../google/gorseller/video-skoda-yikama.mp4", "from": 0.3, "to": 3.6, "layout": "auto",
+      "texts": [ { "text": "Aracınız size\ngelmeden önce 👇", "from": 0, "to": 3.3, "pos": "top" } ] },
+    { "src": "../../google/gorseller/video-skoda-yikama.mp4", "from": 7.5, "to": 10.0, "layout": "auto",
+      "texts": [ { "text": "1. Yıkanır", "from": 0, "to": 2.5, "pos": "top", "accent": "Yıkanır" } ] },
+    { "src": "C:/Users/alikc/Downloads/WhatsApp Video 2026-11-28 at 17.33.22.mp4", "from": 0.0, "to": 1.8, "layout": "fit", "zoom": 1.35,
+      "texts": [ { "text": "2. Kontrol edilir", "from": 0, "to": 3.8, "pos": "top", "accent": "Kontrol" } ] },
+    { "src": "C:/Users/alikc/Downloads/WhatsApp Video 2026-11-28 at 17.33.22.mp4", "from": 9.3, "to": 11.3, "layout": "fit", "zoom": 1.35,
+      "texts": [ { "text": "2. Kontrol edilir", "from": 0, "to": 2, "pos": "top", "accent": "Kontrol" },
+                 { "text": "Kaporta, lastik, göstergeler", "from": 0, "to": 2, "pos": "bottom", "size": "small" } ] },
+    { "src": "../../google/gorseller/video-skoda-gece-benzinlik.mp4", "from": 2.0, "to": 6.4, "layout": "auto", "zoom": 1.3,
+      "texts": [ { "text": "3. Teslime hazır ✓", "from": 0, "to": 4.4, "pos": "top", "accent": "hazır" },
+                 { "text": "Depozitosuz kiralama", "from": 0.6, "to": 4.4, "pos": "bottom", "size": "small" } ] }
+  ],
+  "endCard": { "seconds": 2.2, "lines": [
+    { "text": "Rentwin Araç Kiralama", "size": 66 },
+    { "text": "Aliağa · Manisa · online rezervasyon", "size": 46, "color": "#3eb846" },
+    { "text": "0507 350 31 35", "size": 54 },
+    { "text": "rentwin.com.tr", "size": 44, "color": "#cfd8d2" } ] }
+}
