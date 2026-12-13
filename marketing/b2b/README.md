@@ -312,3 +312,11 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 **Kurallar:** Aramayı sahibi ya da çalışanı yapar. "Aramayın" diyen bir daha aranmaz, e-posta da gitmez. Cep numaralarına toplu SMS / WhatsApp atılmaz (İYS). Aramadan sonra adı alınan kişiye giden e-posta da her gün sahibinin onayıyla gönderilir; telefonda fiyat konuşulabilir.
 
 **Akış:** Sahibi sonuçları dosyaya yazıp "aramalar işlendi" der → Claude adı alınan kişilere kısa e-postaları hazırlar, onaydan sonra gönderir ve planı günceller.
+
+## Manisa hatırlatmaları (16–19 Aralık 2026)
+
+Sahibi 13 Aralık'ta "planlandığı gibi" dedi: telefon aramalarıyla birlikte Manisa hatırlatmaları da gidecek. 9–10 Aralık'ta ilk e-postası ulaşan 122 firmaya bir kez hatırlatma; günde ~31 (16, 17, 18, 19 Aralık). 13 Aralık'ta ilk kez yazılan 5 firma çok yeni olduğu için bu turda yok. Metin Aliağa hatırlatmasının Manisa uyarlaması: Yunusemre ofisi, fiyat yok, 7/24 vaadi yok, çıkma cümlesi var. Telefonda "aramayın / ihtiyaç yok" diyen ya da yetkilisine ulaşılan firmaya genel hatırlatma gitmez.
+
+Zamanlanmış görev `rentwin-manisa-hatirlatma` her gün 09:30'da listeyi ve iki örnek metni gösterir, **sahibinin o günkü açık onayını bekler**, sonra gönderir ve Gönderilenler'den doğrular. Dosyalar `C:\temp\rentwin-manisa\` (hatirlatma-plan.json, hatirlatma-sablon.cjs, hatirlatma-list.cjs, mark-hatirlatma.cjs).
+
+Gönderim kaydı:
