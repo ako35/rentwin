@@ -810,3 +810,58 @@ Sahibi: "Videoda gece yarısı yazması biraz sıkıntı, taleplere sağlıklı 
 - Yazılar güvenli alanda. Kapak, ızgarada görünen orta 3:4 bölümde okunuyor.
 - Ses var: konuşma ya da uygulamadan eklenecek popüler ses.
 - Dosya 1080×1920, kaynağın kare hızında. Yükleme sırasında yeniden sıkıştırma yok.
+
+## 15. Rakip Reels araştırması ve bize uyarlanmış formatlar (13 Aralık 2026)
+
+Sahibi: "Piyasadaki araç kiralama şirketlerini araştır, Reels'lerini bizim logomuza, kurumsal rengimize ve adımıza uyarla, sonra yayın planına ekleyelim."
+
+**Başka firmanın videosu alınmaz, logosu değiştirilip yayınlanmaz.** Videonun hakkı çekeni ait; Instagram ve Facebook telif şikâyetinde videoyu kaldırıyor, tekrarında hesabı kısıtlıyor. Ayrıca başka firmanın aracını ve ofisini bizimmiş gibi göstermek yanıltıcı olur. Bizim hesabımız zaten Haritalar'da kısıtlı (bkz. `marketing/google/README.md`); risk alınmaz. Rakiplerden yalnızca **fikir ve kalıp** alınır: kanca cümlesi, sahne sırası, süre. Görüntü her zaman bizim gerçek çekimimiz, kapanış her zaman bizim kartımız (logo, yeşil `#3eb846`, "Rentwin Araç Kiralama", telefon, site). §11 kuralları geçerli: tasarım görsel, stok, yapay zekâ görüntüsü ve fotoğraftan Reels yok.
+
+### Ne bulundu (Instagram, 13 Aralık; izlenme Instagram'ın gösterdiği sayı)
+
+| Hesap | Tipik izlenme | Yüksek olanlar | Not |
+|---|---|---|---|
+| Garenta (23,3 B takipçi) | 1.300–5.500 | "Kastamonu şehir ofisimiz açıldı" **514 B**, bir Reels 1 Mn, biri 14,6 B | Neredeyse hepsi tasarım afiş/animasyon. Yüksekler büyük ihtimalle reklamla öne çıkarılmış. |
+| Yolcu360 | Kendi organik Reels'i 1.600–6.700 | 1,2–2,2 Mn ama yalnızca **10–23 beğeni** | Milyonluk olanlar reklam gösterimi (beğeni/izlenme oranı ~0,001%). Asıl etkileşim **içerik üreticisi** videolarında: "Araba kiralamadan mutlaka izleyin" 69 B izlenme / 356 beğeni / 68 yorum; "1 dakikada bütün sorun çözüldü" 36 B / 215 / 31. |
+| İzmir yerel firmalar (Cemak, Ildem, Yacar, Toprak Filo, Kral, Eser, Erboy, Tanba Tur, Yıldız Filo) | 2–24 beğeni | — | Araç fotoğrafı + uzun açıklama, fiyat afişi, mevsim mesajı. Kanca yok, insan yok. |
+| Yurt dışı (Enterprise, Sixt, Rent Smart, Keblawi, Honor, Sesa Grup) | 5–99 beğeni | — | Kalıplar: "Geldiğin gibi / gittiğin gibi" karşılaştırma, telefon ekranından rezervasyon, havalimanında karşılama, "kiralamadan önce bilmeniz gereken 5 şey". |
+
+**Karşılaştırma:** Bizim gerçek çekim Octavia Reels'imiz Instagram'da **1.548 izlenme / 1.324 erişim** aldı (reklamsız, 833 takipçiyle). Bu, Garenta'nın organik Reels'leriyle aynı seviyede, İzmir'deki yerel firmaların hepsinin üstünde. Yani doğru yoldayız: gerçek çekim + ilk saniyede soru. Eksik olan **insan** (sahibinin yüzü ve sesi) ve **düzenli ritim**. En çok etkileşim alan rakip videolarının ortak noktası, kameraya konuşan gerçek bir kişi.
+
+Kaynaklar: instagram.com/garenta/reels, instagram.com/yolcu360/reels, Instagram "izmir rent a car" ve "rent a car reels" aramaları; genel Reels kanca araştırmaları (Socialinsider Haziran 2026, Social Media Examiner, LocalShift bayi Reels fikirleri).
+
+### Bize uyarlanmış 8 format
+
+Her biri 7–20 sn, dikey, ilk 2 saniyede ekranda bir cümle, sonda 2 sn Rentwin kartı. Düzenleme `reels/make-real-reel.cjs` ile. "Çekim" sütunu sahibinin yapacağı iş.
+
+| # | Format (esin kaynağı) | Bizim uyarlamamız | İlk 2 sn yazısı | Çekim (sahibi) |
+|---|---|---|---|---|
+| 1 | **Yeni ofis açıldı** (Garenta "Kastamonu ofisimiz açıldı", 514 B) | Manisa ofisi: sokaktan tabelaya yürüyüş, kapı açılıyor, içerisi, önünde bir araç | "Manisa'dayız 📍" | Dükkânın önünden içeri tek çekim, 15–20 sn. Tabela "Rentwin Araç Kiralama" görünsün. Google doğrulama videosuyla aynı gün çekilebilir. |
+| 2 | **Kiralamadan önce bilmeniz gerekenler** (Yolcu360 içerik üreticisi 69 B, Sesa Grup) | Sahibi kameraya 3 madde: depozito, HGS/köprü nasıl yansır, km sınırı ve teslimde hasar kontrolü | "Araç kiralamadan önce bunu izleyin 👇" | Ofiste, kameraya bakarak 20–30 sn. Ben altyazı eklerim. |
+| 3 | **Sorulara cevap** (Sesa Grup, bayi "efsaneler" kalıbı) | Tek soru, tek cevap: "Depozito alıyor musunuz?" (§13 madde 2) | "En çok sorulan soru:" | 15 sn, kameraya. |
+| 4 | **Geldiğin gibi / gittiğin gibi** ("How you come / how you leave") | Bize dönen araç → yıkanmış ve hazırlanmış aynı araç | "Bize böyle geliyor…" → "size böyle gidiyor ✨" | Aynı aracı aynı açıdan iki kez: dönüşte (kirli) ve yıkamadan sonra. 2×5 sn + aradaki yıkama 4–5 sn. |
+| 5 | **POV teslim** (Rent Smart "aracınız sizi bekliyor") | Anahtarın uzatılması, kapının açılması, aracın park yerinden çıkışı | "Bugünkü teslimat: Transit Çift Kabin" | Gerçek bir teslimde, müşterinin izniyle; istemezse yalnızca eller ve araç. Plaka görünmesin. |
+| 6 | **Hangi iş için hangi araç?** (LocalShift "filomuzu puanlıyoruz") | 3 araç arka arkaya: Egea (şehir), Doblo/Combo (aile/ekip), Transit Çift Kabin (şantiye) | "Hangi iş için hangi araç?" | Üç aracın her biri için 5 sn yavaş yürüyüş. Video olmalı, fotoğraf değil. |
+| 7 | **Hazırlık** (zaten bizim en iyi videomuz: yıkama, 1.471) | Sabah hazırlık: yıkama, süpürme, lastik, yakıt (§13 madde 3) | "Aracınız size gelmeden önce 👇" | 4 kısa sahne, toplam 20–30 sn. |
+| 8 | **Mevsim** (Fuat Kuş "kış geldi, antenler dondu") | Kış kontrolü: kış lastiği diş derinliği, antifriz, cam suyu | "Kış geldi, araçlarımız hazır mı? ❄️" | Lastik ve kaput altı yakın çekim, 3–4 sahne. Gerçekte yapılan kontrol çekilir. |
+
+Kapanış kartı her formatta aynı: "Rentwin Araç Kiralama" / "Aliağa · Manisa · online rezervasyon" (yeşil) / "0507 350 31 35" / "rentwin.com.tr". Manisa'ya özel videoda ikinci satır "Manisa · Yunusemre". Gece veya 7/24 vaadi yazılmaz (§14).
+
+**Kullanılmayanlar:** reklamla şişirilmiş kampanya afişleri (Yolcu360, Garenta), yapay zekâ ile üretilmiş araç videoları (aramada çıktı), hazır şablonlu "Swipe. Pick. Drive." kolajları. Bunlar §11 kurallarına aykırı ve bizim ölçümümüzde gerçek çekimin gerisinde kaldı.
+
+### Yayın planı (Pzt / Çar / Cum 19:30; Facebook + Instagram Reels + YouTube Shorts)
+
+Her satır çekim gelince yayına girer; çekim yoksa o gün boş geçer, tasarım içerikle doldurulmaz. Her Reels'in metni ve videosu yayından önce sahibine gösterilir.
+
+| Tarih | Format | Gereken çekim |
+|---|---|---|
+| Pzt 14 Ara | 3. "Depozito alıyor musunuz?" | 15 sn konuşma (§13'te de istenmişti) |
+| Çar 16 Ara | 7. Hazırlık | 4 kısa sahne |
+| Cum 18 Ara | 1. Manisa ofisi açıldı | Dükkân yürüyüşü + tabela |
+| Pzt 21 Ara | 4. Geldiğin gibi / gittiğin gibi | Aynı araç, yıkama öncesi ve sonrası |
+| Çar 23 Ara | 6. Hangi iş için hangi araç? | 3 araç × 5 sn |
+| Cum 25 Ara | 8. Kış kontrolü | Lastik + kaput altı |
+| Pzt 28 Ara | 2. Kiralamadan önce bilmeniz gerekenler | 20–30 sn konuşma |
+| Çar 30 Ara | 5. POV teslim | O haftanın gerçek bir teslimi |
+
+**Haftalık iş:** Sahibi Pazar akşamına kadar o haftanın üç çekimini `C:\temp\rentwin-cekimler\<tarih>\` klasörüne (WhatsApp'tan **Belge** olarak) bırakır ve "çekimler klasörde" der. Claude aynı gün üç Reels'i, açıklamaları ve kapakları hazırlar; onaydan sonra planlar. Dört hafta sonunda (10 Ocak 2027) formatlar 48 saatlik izlenme, ortalama izlenme süresi, kaydetme ve paylaşıma göre sıralanır; en iyi iki format daha sık çekilir.
