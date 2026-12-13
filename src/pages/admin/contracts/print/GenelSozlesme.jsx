@@ -4,9 +4,10 @@ import { CompanyHeader } from "./print-primitives";
 
 const { website } = constants;
 
-// Article keys 1-8 in order; MADDE 5 (km limit / overage / fuel fee) gets a body
+// Article keys in print order: "aStamp" prints as MADDE 8 (stamp duty), so
+// "a8" prints as MADDE 9. MADDE 5 (km limit / overage / fuel fee) gets a body
 // rebuilt from the contract so the printed clause always matches EK-1.
-const ARTICLE_KEYS = ["a1", "a2", "a3", "a4", "a5", "a6", "a7", "a8"];
+const ARTICLE_KEYS = ["a1", "a2", "a3", "a4", "a5", "a6", "a7", "aStamp", "a8"];
 
 const Paras = ({ text }) =>
   String(text || "")
