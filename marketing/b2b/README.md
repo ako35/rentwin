@@ -320,3 +320,28 @@ Sahibi 13 Aralık'ta "planlandığı gibi" dedi: telefon aramalarıyla birlikte 
 Zamanlanmış görev `rentwin-manisa-hatirlatma` her gün 09:30'da listeyi ve iki örnek metni gösterir, **sahibinin o günkü açık onayını bekler**, sonra gönderir ve Gönderilenler'den doğrular. Dosyalar `C:\temp\rentwin-manisa\` (hatirlatma-plan.json, hatirlatma-sablon.cjs, hatirlatma-list.cjs, mark-hatirlatma.cjs).
 
 Gönderim kaydı:
+
+## Yeni firma listesi (14 Aralık 2026, henüz gönderilmedi)
+
+**Neden:** Sahibi 14 Aralık'ta Aliağa ve Manisa'da daha önce ulaşılmamış firmalara da yazılmasını istedi.
+
+**Dışlama:** Önceki tüm planlar, hatırlatmalar, arama listesi, ALTO ve Manisa OSB kaynak listeleri tarandı. E-postası, alan adı ya da adı daha önce yazılan, geri dönen, çıkmak isteyen ya da aranan firmalarla eşleşen her firma çıkarıldı.
+
+**Kaynaklar (daha önce kullanılmamış resmi listeler):**
+- Manisa: Turgutlu, Akhisar ve Salihli OSB'lerinin firma rehberleri; Akhisar TSO'nun 2025 ihracatçı listesi.
+- Aliağa ve çevresi: Bergama OSB firma listesi, GEMİSANDER (gemi söküm) üye listesi.
+- E-posta yalnızca firmanın kendi sitesinden ya da OSB rehberinden alındı. Kişisel, İK, muhasebe ve KEP adresleri alınmadı.
+
+**Sonuç:** 349 adaydan 97 firma kaldı: Manisa 89, Aliağa çevresi 8 (4 gemi söküm, 4 Bergama OSB). 52'si büyük tesis (A.Ş.), 45'i KOBİ. 20'si Transit kullanabilecek sektörlerden (makine, metal, inşaat, enerji, maden, gemi söküm); bunlar listenin başında. Gerisi çoğunlukla gıda ve tarım.
+
+**Neden Aliağa'dan az çıktı:** Aliağa Ticaret Odası listesi zaten tüm üyeleri kapsıyordu. Yeni firmalar daha çok komşu ilçelerden çıkıyor. Bergama OSB listesinde e-posta yok ve çoğunun sitesi bulunamadı. Bunlar telefonla aranabilir.
+
+**Metin:** 30 Kasım'daki Transit + binek metni temel alındı. Fiyat yok, 7/24 vaadi yok, çıkma cümlesi var. İki telefon numarası (telefon ve WhatsApp) yazılı. Aliağa ve Manisa ofisine göre ayrı metinler var. UTM: `aliaga-yeni`, `manisa-yeni`.
+
+**Önerilen takvim:** Manisa hatırlatmaları 19 Aralık'ta bitiyor. Sonrasında 21, 22 ve 23 Aralık'ta günde ~32 e-posta, her biri tek bir saatlik partide (saatte en fazla ~45). Her gün sahibinin sohbette açık onayı gerekir.
+
+**Dosyalar (depoda değil):** `C:\temp\rentwin-yeni-firmalar\`:
+- `yeni-firmalar-plan.json` (alıcı, konu, metin, planlanan gün, durum)
+- `Yeni-Firmalar.xlsx` (Yeni Firmalar, Elenenler, Metinler, Özet)
+- `dislama.json`
+- `scripts\` (sablon.cjs, build.cjs ve toplama betikleri)
