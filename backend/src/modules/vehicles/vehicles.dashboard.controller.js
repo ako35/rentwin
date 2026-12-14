@@ -299,6 +299,7 @@ const getFleetStatusBoard = asyncHandler(async (req, res) => {
       model: true,
       transmission: true,
       fuelType: true,
+      ownerName: true,
       branch: { select: { code: true, name: true } },
     },
     orderBy: { licensePlate: "asc" },
@@ -345,6 +346,7 @@ const getFleetStatusBoard = asyncHandler(async (req, res) => {
       model: v.model,
       transmission: v.transmission,
       fuelType: v.fuelType,
+      ownerName: v.ownerName || null,
       branchCode: v.branch?.code || null,
       contractId: c?.id || null,
       dropOffTime: c?.dropOffTime || null,
@@ -376,6 +378,7 @@ const getFleetStatusBoard = asyncHandler(async (req, res) => {
     model: v.model,
     transmission: v.transmission,
     fuelType: v.fuelType,
+    ownerName: v.ownerName || null,
     branchCode: v.branch?.code || null,
     nearestReservation: nearestByCarId.get(v.id) || null,
   }));

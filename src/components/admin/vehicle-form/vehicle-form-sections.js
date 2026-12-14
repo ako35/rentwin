@@ -3,7 +3,7 @@ import { buildFuelEighthsOptions } from "../../../utils/fuel-eighths";
 
 // Field layout for the vehicle "Araç" tab, grouped into Kimlik / Ruhsat
 // sections. brand/model are editable comboboxes fed by the current fleet.
-export const buildVehicleSections = ({ branches, brandOptions, modelOptions, t, tCommon }) => {
+export const buildVehicleSections = ({ branches, brandOptions, modelOptions, ownerOptions = [], t, tCommon }) => {
   const withNames = (arr, resolve) => arr.map((item) => ({ ...item, name: resolve(item) }));
   const fuelEighthsOptions = buildFuelEighthsOptions(t);
 
@@ -47,6 +47,7 @@ export const buildVehicleSections = ({ branches, brandOptions, modelOptions, t, 
       items: [
         { name: "registrationSerialNo" },
         { name: "registrationDate", type: "date" },
+        { name: "ownerName", editableSelect: true, options: ownerOptions },
         {
           name: "branchId",
           type: "select",

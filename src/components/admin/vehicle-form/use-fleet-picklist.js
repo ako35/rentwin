@@ -21,6 +21,7 @@ export const useFleetPicklist = (formik) => {
             brand: (v.brand || "").trim(),
             model: (v.model || "").trim(),
             plate: normPlate(v.licensePlate),
+            owner: (v.ownerName || "").trim(),
           }))
         )
       )
@@ -51,6 +52,15 @@ export const useFleetPicklist = (formik) => {
     );
   }, [fleet, selectedBrand, formik.values.model]);
 
+  // Owners already entered on other vehicles (Rentwin, a leasing company, a
+  // partner…), so the same name is picked rather than retyped with a typo.
+  const ownerOptions = useMemo(() => {
+    const own = (formik.values.ownerName || "").trim();
+    return [...new Set([...fleet.map((v) => v.owner).filter(Boolean), ...(own ? [own] : [])])].sort((a, b) =>
+      a.localeCompare(b, "tr")
+    );
+  }, [fleet, formik.values.ownerName]);
+
   // True when the typed plate already belongs to another vehicle (edit mode
   // excludes the vehicle being edited).
   const plateTaken = useMemo(() => {
@@ -71,5 +81,5 @@ export const useFleetPicklist = (formik) => {
     }
   };
 
-  return { branches, brandOptions, modelOptions, plateTaken, handleModelPicked };
+  return { branches, brandOptions, modelOptions, ownerOptions, plateTaken, handleModelPicked };
 };

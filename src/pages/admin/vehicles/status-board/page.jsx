@@ -96,14 +96,14 @@ const AdminVehicleStatusBoardPage = () => {
   const rentedRows = useMemo(
     () =>
       board.rented.filter((r) =>
-        matches(rentedSearch, [r.licensePlate, vehicleLabel(r), r.customerName, r.branchCode])
+        matches(rentedSearch, [r.licensePlate, vehicleLabel(r), r.customerName, r.ownerName, r.branchCode])
       ),
     [board.rented, rentedSearch]
   );
   const availableRows = useMemo(
     () =>
       board.available.filter((r) =>
-        matches(availableSearch, [r.licensePlate, vehicleLabel(r), r.branchCode])
+        matches(availableSearch, [r.licensePlate, vehicleLabel(r), r.ownerName, r.branchCode])
       ),
     [board.available, availableSearch]
   );
@@ -136,6 +136,7 @@ const AdminVehicleStatusBoardPage = () => {
                 <tr>
                   <th>{b("plate")}</th>
                   <th>{b("vehicle")}</th>
+                  <th>{b("owner")}</th>
                   <th>{b("dropOff")}</th>
                   <th>{b("customer")}</th>
                   <th>{b("specs")}</th>
@@ -144,7 +145,7 @@ const AdminVehicleStatusBoardPage = () => {
               <tbody>
                 {rentedRows.length === 0 && (
                   <tr>
-                    <td colSpan={5} className="status-board__empty">{b("noRented")}</td>
+                    <td colSpan={6} className="status-board__empty">{b("noRented")}</td>
                   </tr>
                 )}
                 {rentedRows.map((row) => (
@@ -156,6 +157,7 @@ const AdminVehicleStatusBoardPage = () => {
                       <span className="status-board__plate-text">{row.licensePlate}</span>
                     </td>
                     <td title={vehicleLabel(row)}>{vehicleLabel(row) || "—"}</td>
+                    <td className="status-board__owner" title={row.ownerName || ""}>{row.ownerName || "—"}</td>
                     <td>{row.dropOffTime ? utils.functions.getDateUTC(row.dropOffTime) : "—"}</td>
                     <td title={row.customerName || ""}>{row.customerName || "—"}</td>
                     <td className="status-board__specs">{specsText(row) || "—"}</td>
@@ -188,6 +190,11 @@ const AdminVehicleStatusBoardPage = () => {
                     {row.dropOffTime ? when(row.dropOffTime) : <span>—</span>}
                   </span>
                   {row.customerName && <span className="status-board__card-customer">{row.customerName}</span>}
+                  {row.ownerName && (
+                    <span className="status-board__card-owner">
+                      <span className="status-board__card-label">{b("ownerShort")}</span> {row.ownerName}
+                    </span>
+                  )}
                   {specsText(row) && <span className="status-board__card-specs">{specsText(row)}</span>}
                 </BoardCard>
               );
@@ -216,6 +223,7 @@ const AdminVehicleStatusBoardPage = () => {
                 <tr>
                   <th>{b("plate")}</th>
                   <th>{b("vehicle")}</th>
+                  <th>{b("owner")}</th>
                   <th>{b("nearestReservation")}</th>
                   <th>{b("specs")}</th>
                 </tr>
@@ -223,7 +231,7 @@ const AdminVehicleStatusBoardPage = () => {
               <tbody>
                 {availableRows.length === 0 && (
                   <tr>
-                    <td colSpan={4} className="status-board__empty">{b("noAvailable")}</td>
+                    <td colSpan={5} className="status-board__empty">{b("noAvailable")}</td>
                   </tr>
                 )}
                 {availableRows.map((row) => (
@@ -233,6 +241,7 @@ const AdminVehicleStatusBoardPage = () => {
                       <span className="status-board__plate-text">{row.licensePlate}</span>
                     </td>
                     <td title={vehicleLabel(row)}>{vehicleLabel(row) || "—"}</td>
+                    <td className="status-board__owner" title={row.ownerName || ""}>{row.ownerName || "—"}</td>
                     <td>
                       {row.nearestReservation ? utils.functions.getDateUTC(row.nearestReservation) : b("noReservation")}
                     </td>
@@ -262,6 +271,11 @@ const AdminVehicleStatusBoardPage = () => {
                     <span className="status-board__card-none">{b("noUpcomingReservation")}</span>
                   )}
                 </span>
+                {row.ownerName && (
+                  <span className="status-board__card-owner">
+                    <span className="status-board__card-label">{b("ownerShort")}</span> {row.ownerName}
+                  </span>
+                )}
                 {specsText(row) && <span className="status-board__card-specs">{specsText(row)}</span>}
               </BoardCard>
             ))}

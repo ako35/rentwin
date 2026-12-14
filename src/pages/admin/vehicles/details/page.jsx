@@ -82,6 +82,7 @@ const AdminVehicleDetailsPage = () => {
         color: toText(response.color),
         notes: toText(response.notes),
         registrationSerialNo: toText(response.registrationSerialNo),
+        ownerName: toText(response.ownerName),
         modelYear: response.modelYear ?? "",
         currentKm: response.currentKm ?? "",
         maintenanceIntervalKm: response.maintenanceIntervalKm ?? "",

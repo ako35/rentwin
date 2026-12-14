@@ -52,6 +52,7 @@
     "vehicle": "Marka / Model",
     "dropOff": "Bırakış Tarihi",
     "customer": "Müşteri",
+    "owner": "Sahibi",
     "branch": "Şube",
     "specs": "Vites / Yakıt",
     "nearestReservation": "En Yakın Rezervasyon",
@@ -62,6 +63,7 @@
     "dropOffShort": "Bırakış",
     "reservationShort": "Rezervasyon",
     "noUpcomingReservation": "Yaklaşan rezervasyon yok",
+    "ownerShort": "Sahibi",
     "cardHint": "Kontrat için Kirada kartına, araç sayfası için Boşta kartına dokunun."
   },
   "scheduleTable": {
@@ -272,6 +274,7 @@
       "color": "Renk",
       "registrationSerialNo": "Ruhsat Seri / No",
       "registrationDate": "Tescil Tarihi",
+      "ownerName": "Araç Sahibi (Ruhsat)",
       "notes": "Açıklama",
       "enterNew": "+ Yeni gir…",
       "pickFromList": "Listeden seç"
