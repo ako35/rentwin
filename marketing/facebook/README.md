@@ -888,3 +888,14 @@ Yükleme notu (13 Ara): Claude in Chrome bağlıyken Business Suite Reels oluşt
 *Online rezervasyon:* "Telefondan 1 dakikada araç kiralayın 📱 Lokasyonu ve tarihi seçin, aracınızı seçin, fiyatı görün, rezervasyonu oluşturun. Depozito yok, ek ücret sürprizi yok. 👉 rentwin.com.tr · 📞 0507 350 31 35 #araçkiralama #aliağa #manisa #rentacar #izmir"
 
 *Hazırlık:* "Aracınız size gelmeden önce: yıkanır, kontrol edilir, teslime hazırlanır ✅ Depozitosuz kiralama, bakımlı ve sigortalı filo. Aliağa ve Manisa'da online rezervasyon: rentwin.com.tr · 📞 0507 350 31 35 #araçkiralama #aliağa #manisa #rentacar #kiralıkaraç"
+
+## İkinci telefon numarası (14 Aralık 2026)
+
+Sahibinin isteğiyle 0552 961 50 50 ikinci numara olarak eklendi. Birincil numara ve WhatsApp 0507 350 31 35 olarak kaldı.
+
+- **Site:** üst şerit, iletişim sayfası ve footer, kampanya sayfalarındaki arama düğmesi, Manisa sayfası metinleri, arama motoruna giden sayfa, llms.txt, sözleşme ve cari çıktıları (e0fc35d).
+- **Facebook:** sayfada tek telefon alanı var; numara biyografiye eklendi ("Tel: 0507 350 31 35 · 0552 961 50 50").
+- **Instagram:** biyografi "📞 0507 350 31 35 · 0552 961 50 50".
+- **Google İşletme Profili:** Aliağa ve Manisa profillerine "Ek telefon numarası" olarak eklendi (Google incelemesi). Bing Places Google'dan haftalık eşitlendiği için oraya da geçer.
+- **YouTube:** kanal açıklaması "📞 Telefon ve WhatsApp: 0507 350 31 35 · Telefon: 0552 961 50 50".
+- **Güncellenmeyenler:** Facebook kapak görseli ve eski tasarım gönderileri yalnızca 0507'yi gösteriyor; görsellerin içindeki numara değiştirilmedi.

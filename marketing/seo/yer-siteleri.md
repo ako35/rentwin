@@ -10,7 +10,8 @@ Yerel aramada Google, işletmenin adının, adresinin ve telefonunun başka site
 |---|---|
 | İşletme adı | Rentwin Araç Kiralama |
 | Adres | Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa / İzmir |
-| Telefon | 0507 350 31 35 (uluslararası: +90 507 350 31 35) |
+| Telefon | 0507 350 31 35 (uluslararası: +90 507 350 31 35). Birincil numara budur. |
+| İkinci telefon | 0552 961 50 50 (+90 552 961 50 50), 14 Aralık 2026. Yalnızca arama; WhatsApp birincilde. Formda "ek telefon" alanı varsa oraya yazılır, birincil numara değiştirilmez. |
 | E-posta | info@rentwin.com.tr |
 | Web sitesi | https://rentwin.com.tr |
 | Çalışma saatleri | Her gün 24 saat açık |
