@@ -187,6 +187,10 @@ const website = {
   addressCountry: "TR",
   phone: "0507 350 31 35",
   phoneE164: "+905073503135",
+  // Second line (owner, 2026-12-14). Calls only: WhatsApp stays on the main number.
+  // Mirrored in backend/src/lib/site.js.
+  phone2: "0552 961 50 50",
+  phone2E164: "+905529615050",
   whatsapp: "https://wa.me/905073503135",
   // Opens the "write a review" box of Rentwin's Google Business Profile.
   googleReviewUrl: "https://g.page/r/CTKESQe2UScrEBM/review",

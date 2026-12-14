@@ -21,10 +21,11 @@ $bpsm: 576px;
         }
     }
 
-    // No room for the e-mail on phones (it's on the contact page and footer).
+    // Two phone numbers since 2026-12-14: the e-mail (also on the contact page
+    // and footer) gives way below 1100px so the numbers don't wrap.
     &__email,
     &__sep--email {
-        @media (max-width: $bpsm) { display: none; }
+        @media (max-width: 1100px) { display: none; }
     }
 
     &__contact {
@@ -33,6 +34,7 @@ $bpsm: 576px;
         a {
             color: rgba(255, 255, 255, 0.78);
             text-decoration: none;
+            white-space: nowrap;
             transition: color 0.15s ease;
 
             &:hover { color: #fff; }

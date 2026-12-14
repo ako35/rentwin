@@ -296,6 +296,9 @@ const LandingPage = ({ variant }) => {
             <a href={`tel:${website.phoneE164}`} className="btn btn-primary">
               <BsTelephoneFill /> {t("shared.call", { phone: website.phone })}
             </a>
+            <a href={`tel:${website.phone2E164}`} className="btn btn-outline-primary">
+              <BsTelephoneFill /> {website.phone2}
+            </a>
             <a href={website.whatsapp} target="_blank" rel="noopener noreferrer" className="btn btn-outline-primary">
               <BsWhatsapp /> {t("shared.whatsapp")}
             </a>

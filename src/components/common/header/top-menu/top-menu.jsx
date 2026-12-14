@@ -6,7 +6,7 @@ import { socialNetworks } from "../../social-icons/networks";
 import "./top-menu.scss";
 
 const {
-  website: { email, phone, legalAddress, mapUrl },
+  website: { email, phone, phone2, legalAddress, mapUrl },
 } = constants;
 
 // Thin strip above the main header row: contact details on the left,
@@ -19,6 +19,8 @@ const TopMenu = () => {
       <Container className="top-bar__inner">
         <div className="top-bar__contact">
           <a href={`tel:${phone.replace(/\s/g, "")}`}>{phone}</a>
+          <span className="top-bar__sep" />
+          <a href={`tel:${phone2.replace(/\s/g, "")}`}>{phone2}</a>
           <span className="top-bar__sep top-bar__sep--email" />
           <a className="top-bar__email" href={`mailto:${email}`}>{email}</a>
         </div>

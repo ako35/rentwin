@@ -52,7 +52,7 @@ const AdminCariStatementPrintPage = () => {
           <div>
             <div className="sprint-head__brand">{website.name}</div>
             <div className="sprint-head__meta">
-              {website.address} · {website.phone} · {website.email}
+              {website.address} · {website.phone} · {website.phone2} · {website.email}
             </div>
           </div>
           <div className="sprint-head__doc">

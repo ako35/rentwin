@@ -8,12 +8,13 @@ import AppLink from "../../app-link/app-link";
 import "./info.scss";
 
 const {
-  website: { address, email, phone, phoneE164, mapUrl, whatsapp, offices },
+  website: { address, email, phone, phoneE164, phone2, phone2E164, mapUrl, whatsapp, offices },
   routes,
 } = constants;
 
 const buildItems = (t) => [
   { key: "phone", icon: <BiHeadphone />, label: t("info.phone"), value: phone, href: `tel:${phoneE164}` },
+  { key: "phone2", icon: <BiHeadphone />, label: t("info.phone"), value: phone2, href: `tel:${phone2E164}` },
   { key: "email", icon: <MdEmail />, label: t("info.email"), value: email, href: `mailto:${email}` },
   {
     key: "address",

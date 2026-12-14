@@ -988,7 +988,7 @@ const renderContactBody = (locale = "tr") => {
   return (
     `<main><h1>${htmlEsc(locale === "en" ? "Contact Us" : "İletişim")}</h1><p>${htmlEsc(c.desc)}</p>` +
     "<ul>" +
-    `<li>${htmlEsc(c.phone)}: ${htmlEsc(business.phoneE164)}</li>` +
+    `<li>${htmlEsc(c.phone)}: ${htmlEsc(business.phoneE164)} · ${htmlEsc(business.phone2E164)}</li>` +
     `<li>${htmlEsc(c.email)}: ${htmlEsc(business.email)}</li>` +
     `<li>${htmlEsc(c.address)}: ${htmlEsc(addr)}</li>` +
     "</ul></main>"
@@ -1153,6 +1153,7 @@ const renderLandingBody = ({ page, canonicalPath, vehicles, priceRows = [] }, lo
     `<p>${htmlEsc(shared.faqMore)} ${link("/sss", shared.faqMoreLink)}${htmlEsc(shared.faqMoreSuffix)}</p></section>` +
     `<section><h2>${htmlEsc(copy.ctaTitle)}</h2><p>${htmlEsc(copy.ctaText)}</p>` +
     `<p><a href="tel:${htmlEsc(business.phoneE164)}">${htmlEsc(shared.call.replace("{{phone}}", displayPhone(business.phoneE164)))}</a>` +
+      ` · <a href="tel:${htmlEsc(business.phone2E164)}">${htmlEsc(displayPhone(business.phone2E164))}</a>` +
     ` · ${link("/contact", shared.contactForm)}</p></section>` +
     `<p>${htmlEsc(copy.relatedLead)} ${link(page.relatedPath, copy.relatedLabel)}</p>` +
     // Names the homepage as the "Aliağa araç kiralama" page (KEEP IN SYNC with

@@ -29,6 +29,8 @@ const business = {
   businessName: "Rentwin Araç Kiralama",
   email: "info@rentwin.com.tr",
   phoneE164: "+905073503135",
+  // Second line (2026-12-14); mirrors src/constants/index.js phone2E164.
+  phone2E164: "+905529615050",
   // 2026-10-14: corrected to match src/constants/index.js — was the stale
   // "Kültür Mah. 260 Sk. No: 3 E" (see that file's comment for why).
   streetAddress: "Atatürk Mah. 356 Sk. No: 16/31",
