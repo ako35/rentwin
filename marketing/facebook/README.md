@@ -891,11 +891,11 @@ Yükleme notu (13 Ara): Claude in Chrome bağlıyken Business Suite Reels oluşt
 
 ## İkinci telefon numarası (14 Aralık 2026)
 
-Sahibinin isteğiyle 0552 961 50 50 ikinci numara olarak eklendi. Birincil numara ve WhatsApp 0507 350 31 35 olarak kaldı.
+Sahibinin isteğiyle 0552 961 50 50 ikinci numara olarak eklendi. İkisi de arama ve WhatsApp hattı; birincil numara 0507 350 31 35 olarak kaldı. Sitedeki WhatsApp düğmeleri 0507'yi açar.
 
 - **Site:** üst şerit, iletişim sayfası ve footer, kampanya sayfalarındaki arama düğmesi, Manisa sayfası metinleri, arama motoruna giden sayfa, llms.txt, sözleşme ve cari çıktıları (e0fc35d).
 - **Facebook:** sayfada tek telefon alanı var; numara biyografiye eklendi ("Tel: 0507 350 31 35 · 0552 961 50 50").
 - **Instagram:** biyografi "📞 0507 350 31 35 · 0552 961 50 50".
 - **Google İşletme Profili:** Aliağa ve Manisa profillerine "Ek telefon numarası" olarak eklendi (Google incelemesi). Bing Places Google'dan haftalık eşitlendiği için oraya da geçer.
-- **YouTube:** kanal açıklaması "📞 Telefon ve WhatsApp: 0507 350 31 35 · Telefon: 0552 961 50 50".
+- **YouTube:** kanal açıklaması "📞 Telefon ve WhatsApp: 0507 350 31 35 · 0552 961 50 50".
 - **Güncellenmeyenler:** Facebook kapak görseli ve eski tasarım gönderileri yalnızca 0507'yi gösteriyor; görsellerin içindeki numara değiştirilmedi.
