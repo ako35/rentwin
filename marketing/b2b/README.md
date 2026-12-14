@@ -321,7 +321,7 @@ Zamanlanmış görev `rentwin-manisa-hatirlatma` her gün 09:30'da listeyi ve ik
 
 Gönderim kaydı:
 
-## Yeni firma listesi (14 Aralık 2026, henüz gönderilmedi)
+## Yeni firma listesi (14 Aralık 2026; gönderim 21–23 Aralık)
 
 **Neden:** Sahibi 14 Aralık'ta Aliağa ve Manisa'da daha önce ulaşılmamış firmalara da yazılmasını istedi.
 
@@ -338,10 +338,18 @@ Gönderim kaydı:
 
 **Metin:** 30 Kasım'daki Transit + binek metni temel alındı. Fiyat yok, 7/24 vaadi yok, çıkma cümlesi var. İki telefon numarası (telefon ve WhatsApp) yazılı. Aliağa ve Manisa ofisine göre ayrı metinler var. UTM: `aliaga-yeni`, `manisa-yeni`.
 
-**Önerilen takvim:** Manisa hatırlatmaları 19 Aralık'ta bitiyor. Sonrasında 21, 22 ve 23 Aralık'ta günde ~32 e-posta, her biri tek bir saatlik partide (saatte en fazla ~45). Her gün sahibinin sohbette açık onayı gerekir.
+**Takvim (sahibi 14 Aralık'ta "Evet, planla" dedi):** 21 Aralık 33, 22 Aralık 32, 23 Aralık 32 e-posta.
+- Zamanlanmış görev `rentwin-yeni-firmalar` her gün 09:30'da çalışır.
+- Önce gelen kutusuna (geri dönen, yanıt veren, çıkmak isteyen) ve arama listesine bakar.
+- O günün sayısını ve iki örnek metni gösterir, **sahibinin o günkü açık onayını bekler**.
+- Önce tek bir e-postayla dener, sonra gönderir (saatte en fazla ~45) ve Gönderilenler'den doğrular.
+- Liste bitince görev kendini siler.
 
 **Dosyalar (depoda değil):** `C:\temp\rentwin-yeni-firmalar\`:
 - `yeni-firmalar-plan.json` (alıcı, konu, metin, planlanan gün, durum)
 - `Yeni-Firmalar.xlsx` (Yeni Firmalar, Elenenler, Metinler, Özet)
 - `dislama.json`
 - `scripts\` (sablon.cjs, build.cjs ve toplama betikleri)
+- `gonder-list.cjs` (günün listesini webmail yardımcılarıyla birleştirir), `mark-yeni.cjs` (durum kaydı)
+
+Gönderim kaydı:
