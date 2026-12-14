@@ -226,7 +226,6 @@ model Vehicle {
   currentFuelEighths     Int? // fuel / charge gauge reading, 0-8
   registrationSerialNo   String?
   registrationDate       DateTime?
-  ownerName              String? // Ruhsat sahibi / mülkiyet (Rentwin, leasing şirketi, ortak…); yalnızca yönetim ekranları
   color                  String?
   dailyPrice             Float? // Fiyat Listesi (admin/price-list) — list price per rental day
   monthlyPrice           Float? // Fiyat Listesi (admin/price-list) — list price per rental month

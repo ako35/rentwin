@@ -48,10 +48,9 @@ const DOCUMENTS = {
       fuelType: field("STRING", "Yakıt türü.", { enum: ENUMS.fuelType }),
       registrationSerialNo: field("STRING", "Tescil belgesi seri numarası."),
       registrationDate: field("STRING", "İlk tescil tarihi, YYYY-MM-DD."),
-      ownerName: field("STRING", "Ruhsat sahibinin adı soyadı veya ticari unvanı, belgede yazdığı gibi."),
     }),
     prompt:
-      "Türkiye motorlu taşıt tescil belgesini (ruhsat) incele. Marka, ticari ad/model, plaka, model yılı, şasi ve motor numarası, renk, yakıt türü, belge seri numarası, ilk tescil tarihi ve ruhsat sahibinin adı soyadı veya ticari unvanını çıkar. Plakayı boşluksuz büyük harfle yaz. Yakıt türünü yalnızca Diesel, Gasoline, Hybrid, Electricity, LPG, CNG veya Hydrogen olarak eşleştir. Görselde okunmayan veya açıkça bulunmayan alanları null bırak; tahmin etme.",
+      "Türkiye motorlu taşıt tescil belgesini (ruhsat) incele. Marka, ticari ad/model, plaka, model yılı, şasi ve motor numarası, renk, yakıt türü, belge seri numarası ve ilk tescil tarihini çıkar. Plakayı boşluksuz büyük harfle yaz. Yakıt türünü yalnızca Diesel, Gasoline, Hybrid, Electricity, LPG, CNG veya Hydrogen olarak eşleştir. Görselde okunmayan veya açıkça bulunmayan alanları null bırak; tahmin etme.",
   },
   insurance: {
     schema: documentSchema({

@@ -41,12 +41,12 @@ const VehicleForm = ({
       : "vehicle"
   );
 
-  const { branches, brandOptions, modelOptions, ownerOptions, plateTaken, handleModelPicked } =
+  const { branches, brandOptions, modelOptions, plateTaken, handleModelPicked } =
     useFleetPicklist(formik);
 
   const sections = useMemo(
-    () => buildVehicleSections({ branches, brandOptions, modelOptions, ownerOptions, t, tCommon }),
-    [branches, brandOptions, modelOptions, ownerOptions, t, tCommon]
+    () => buildVehicleSections({ branches, brandOptions, modelOptions, t, tCommon }),
+    [branches, brandOptions, modelOptions, t, tCommon]
   );
 
   const title =

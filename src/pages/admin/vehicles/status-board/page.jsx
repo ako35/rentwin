@@ -96,14 +96,14 @@ const AdminVehicleStatusBoardPage = () => {
   const rentedRows = useMemo(
     () =>
       board.rented.filter((r) =>
-        matches(rentedSearch, [r.licensePlate, vehicleLabel(r), r.customerName, r.ownerName, r.branchCode])
+        matches(rentedSearch, [r.licensePlate, vehicleLabel(r), r.customerName, r.branchCode, r.branchName])
       ),
     [board.rented, rentedSearch]
   );
   const availableRows = useMemo(
     () =>
       board.available.filter((r) =>
-        matches(availableSearch, [r.licensePlate, vehicleLabel(r), r.ownerName, r.branchCode])
+        matches(availableSearch, [r.licensePlate, vehicleLabel(r), r.branchCode, r.branchName])
       ),
     [board.available, availableSearch]
   );
@@ -136,7 +136,7 @@ const AdminVehicleStatusBoardPage = () => {
                 <tr>
                   <th>{b("plate")}</th>
                   <th>{b("vehicle")}</th>
-                  <th>{b("owner")}</th>
+                  <th>{b("branch")}</th>
                   <th>{b("dropOff")}</th>
                   <th>{b("customer")}</th>
                   <th>{b("specs")}</th>
@@ -157,7 +157,7 @@ const AdminVehicleStatusBoardPage = () => {
                       <span className="status-board__plate-text">{row.licensePlate}</span>
                     </td>
                     <td title={vehicleLabel(row)}>{vehicleLabel(row) || "—"}</td>
-                    <td className="status-board__owner" title={row.ownerName || ""}>{row.ownerName || "—"}</td>
+                    <td className="status-board__branch" title={row.branchName || ""}>{row.branchName || row.branchCode || "—"}</td>
                     <td>{row.dropOffTime ? utils.functions.getDateUTC(row.dropOffTime) : "—"}</td>
                     <td title={row.customerName || ""}>{row.customerName || "—"}</td>
                     <td className="status-board__specs">{specsText(row) || "—"}</td>
@@ -190,9 +190,9 @@ const AdminVehicleStatusBoardPage = () => {
                     {row.dropOffTime ? when(row.dropOffTime) : <span>—</span>}
                   </span>
                   {row.customerName && <span className="status-board__card-customer">{row.customerName}</span>}
-                  {row.ownerName && (
-                    <span className="status-board__card-owner">
-                      <span className="status-board__card-label">{b("ownerShort")}</span> {row.ownerName}
+                  {(row.branchName || row.branchCode) && (
+                    <span className="status-board__card-branch">
+                      <span className="status-board__card-label">{b("branch")}</span> {row.branchName || row.branchCode}
                     </span>
                   )}
                   {specsText(row) && <span className="status-board__card-specs">{specsText(row)}</span>}
@@ -223,7 +223,7 @@ const AdminVehicleStatusBoardPage = () => {
                 <tr>
                   <th>{b("plate")}</th>
                   <th>{b("vehicle")}</th>
-                  <th>{b("owner")}</th>
+                  <th>{b("branch")}</th>
                   <th>{b("nearestReservation")}</th>
                   <th>{b("specs")}</th>
                 </tr>
@@ -241,7 +241,7 @@ const AdminVehicleStatusBoardPage = () => {
                       <span className="status-board__plate-text">{row.licensePlate}</span>
                     </td>
                     <td title={vehicleLabel(row)}>{vehicleLabel(row) || "—"}</td>
-                    <td className="status-board__owner" title={row.ownerName || ""}>{row.ownerName || "—"}</td>
+                    <td className="status-board__branch" title={row.branchName || ""}>{row.branchName || row.branchCode || "—"}</td>
                     <td>
                       {row.nearestReservation ? utils.functions.getDateUTC(row.nearestReservation) : b("noReservation")}
                     </td>
@@ -271,9 +271,9 @@ const AdminVehicleStatusBoardPage = () => {
                     <span className="status-board__card-none">{b("noUpcomingReservation")}</span>
                   )}
                 </span>
-                {row.ownerName && (
-                  <span className="status-board__card-owner">
-                    <span className="status-board__card-label">{b("ownerShort")}</span> {row.ownerName}
+                {(row.branchName || row.branchCode) && (
+                  <span className="status-board__card-branch">
+                    <span className="status-board__card-label">{b("branch")}</span> {row.branchName || row.branchCode}
                   </span>
                 )}
                 {specsText(row) && <span className="status-board__card-specs">{specsText(row)}</span>}

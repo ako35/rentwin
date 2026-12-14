@@ -92,7 +92,6 @@ export const adminNewVehicleFormInitialValues = {
     currentFuelEighths: "",
     registrationSerialNo: "",
     registrationDate: "",
-    ownerName: "",
     color: "",
     notes: "",
 };

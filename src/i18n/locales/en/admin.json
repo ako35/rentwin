@@ -52,7 +52,6 @@
     "vehicle": "Make / Model",
     "dropOff": "Drop-off Date",
     "customer": "Customer",
-    "owner": "Owner",
     "branch": "Branch",
     "specs": "Transmission / Fuel",
     "nearestReservation": "Nearest Reservation",
@@ -63,7 +62,6 @@
     "dropOffShort": "Drop-off",
     "reservationShort": "Reservation",
     "noUpcomingReservation": "No upcoming reservation",
-    "ownerShort": "Owner",
     "cardHint": "Tap a Rented card for its contract, an Available card for the vehicle page."
   },
   "scheduleTable": {
@@ -274,7 +272,6 @@
       "color": "Color",
       "registrationSerialNo": "Registration Serial / No",
       "registrationDate": "Registration Date",
-      "ownerName": "Owner (Registration)",
       "notes": "Notes",
       "enterNew": "+ Enter new…",
       "pickFromList": "Pick from list"

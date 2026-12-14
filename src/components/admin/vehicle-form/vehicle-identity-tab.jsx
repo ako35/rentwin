@@ -8,7 +8,7 @@ import ModelImagePreview from "./model-image-preview";
 // Ruhsattan okunan alanları formik'e aktarır — boş/okunamayan alanlar dokunulmadan kalır.
 const REGISTRATION_FIELDS = [
   "brand", "model", "licensePlate", "modelYear", "chassisNo",
-  "engineNo", "color", "fuelType", "registrationSerialNo", "registrationDate", "ownerName",
+  "engineNo", "color", "fuelType", "registrationSerialNo", "registrationDate",
 ];
 
 // The "Araç" tab: model-image preview column + the grouped identity/registration
