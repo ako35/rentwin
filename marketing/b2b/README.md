@@ -309,6 +309,17 @@ Excel'in "İletişim Bulunanlar" sayfasına üç sütun ekleyin: **Gönderim tar
 
 **Liste:** `C:\temp\rentwin-b2b\Arama-Listesi.xlsx` (firma verisi olduğu için git'e girmez). Aliağa 295, Manisa 147 firma. Numaraların çoğu sabit hat: Aliağa'da 55 firmanın cep numarası var, Manisa'da hiç yok. Sıra: A sıcak (yanıt veren) → B cep numarası → C yerel sabit hat → D genel merkez / 444-850 → E "ihtiyaç yok" diyenler (Mart 2027). Grup içinde araç kullanan sektörler (inşaat, bakım-montaj, iskele, lojistik, gemi, liman, mühendislik) ve e-postası hiç ulaşmamış firmalar önce. Dosyada konuşma metni ve sonuç sütunları (açılır liste) var. Üretici: `C:\temp\rentwin-b2b\build-arama-listesi.cjs` (yeniden üretmek elle yazılan sonuçları siler).
 
+**Bergama sayfası (16 Aralık 2026):** Sahibinin isteğiyle Bergama OSB'de e-posta adresi bulunamayan firmalar eklendi.
+- **Kapsam:** 46 firma. 2 firma Aliağa ve Manisa sayfalarında zaten olduğu için eklenmedi.
+- **Numaralar:** Firma sitelerinden ve web aramasından bulundu. BOSBİ'nin firma sayfalarında yalnızca adres var.
+- **Gruplar:**
+  - B, cep numarası: 2
+  - C, yerel sabit hat: 15
+  - D, genel merkez: 9 (Bergama tesisinin numarası istenecek)
+  - F, numara bulunamadı: 20 (BOSBİ 0232 631 50 05'ten istenebilir)
+- **Teyit:** 8 numaranın firma adı tam tutmayabilir; açılışta firma adı doğrulanır.
+- **Dosyalar:** Sayfayı ekleyen betik `C:\temp\rentwin-bergama\ekle-bergama.cjs`; diğer sayfalara dokunmaz.
+
 **Kurallar:** Aramayı sahibi ya da çalışanı yapar. "Aramayın" diyen bir daha aranmaz, e-posta da gitmez. Cep numaralarına toplu SMS / WhatsApp atılmaz (İYS). Aramadan sonra adı alınan kişiye giden e-posta da her gün sahibinin onayıyla gönderilir; telefonda fiyat konuşulabilir.
 
 **Akış:** Sahibi sonuçları dosyaya yazıp "aramalar işlendi" der → Claude adı alınan kişilere kısa e-postaları hazırlar, onaydan sonra gönderir ve planı günceller.
