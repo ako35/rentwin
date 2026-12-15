@@ -1,6 +1,7 @@
 const { Router } = require("express");
 const authenticate = require("../../middleware/authenticate");
 const requireAdmin = require("../../middleware/require-admin");
+const requireStaff = require("../../middleware/require-staff");
 const {
   getFleet,
   getVehicleTelematics,
@@ -32,7 +33,8 @@ router.post("/telematics/webhook", handleWebhook);
 router.post("/telematics/tick", handleTick);
 router.get("/telematics/tick", handleTick);
 
-router.get("/telematics/admin/fleet/auth", authenticate, requireAdmin, getFleet);
+// Also the Saha app's Filo Haritası: rented cars stay hidden (no grant).
+router.get("/telematics/admin/fleet/auth", authenticate, requireStaff, getFleet);
 router.get("/telematics/admin/access-logs/auth", authenticate, requireAdmin, listAccessLogs);
 router.get("/telematics/admin/alerts/auth", authenticate, requireAdmin, listAlerts);
 router.post("/telematics/admin/alerts/ack/auth", authenticate, requireAdmin, acknowledgeAlerts);

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import {
   ActivityIndicator,
+  Alert,
   Image,
   Linking,
   Pressable,
@@ -12,14 +13,28 @@ import {
 } from "react-native";
 import { Redirect, router, Stack, useFocusEffect, useLocalSearchParams } from "expo-router";
 import { useAuth } from "../../../auth/AuthContext";
-import { getFieldContract } from "../../../api/client";
+import { getFieldContract, returnFieldContract } from "../../../api/client";
 import { STAGE_LABEL } from "../../../constants/checklist";
 import { FUEL_TYPE_LABEL, TRANSMISSION_LABEL } from "../../../constants/labels";
 import { CARD, COLORS } from "../../../constants/theme";
 import { discardFailed, flushQueue, getQueue, subscribeQueue } from "../../../queue/upload-queue";
 import { formatKm, fuelLabel, groupThousands, wallDate, wallDayName, wallTime, whatsappNumber } from "../../../utils/format";
+import { apiError, money } from "../../../utils/admin";
 
-// Contract detail ÔÇö everything the crew needs at the car before shooting:
+// The confirm text for a field return: what the backend priced (preview).
+const returnSummary = (p) => {
+  const lines = [`Kullanılan: ${groupThousands(p.usedKm)} km`];
+  if (p.allowedKm != null) lines.push(`Km hakkı: ${groupThousands(p.allowedKm)} km`);
+  if (p.kmCharge > 0) lines.push(`Km aşımı: ${groupThousands(p.excessKm)} km → ${money(p.kmCharge)}`);
+  if (p.fuelCharge > 0) lines.push(`Eksik yakıt: ${p.missingEighths}/8 → ${money(p.fuelCharge)}`);
+  lines.push(p.total > 0 ? `Toplam ek ücret: ${money(p.total)}` : "Ek ücret yok.");
+  if (p.isEarlyReturn) {
+    lines.push("", `Erken iade: planlanan iade ${wallDate(p.dropOffTime)}. Kiralama bugüne göre yeniden fiyatlanır.`);
+  }
+  return lines.join("\n");
+};
+
+// Contract detail — everything the crew needs at the car before shooting:
 // the vehicle, who to call, when/where, notes, and per-stage progress.
 // Opened from the schedule with { id, stage, plate }; `stage` puts that
 // hand-over first.
@@ -31,6 +46,7 @@ export default function ContractScreen() {
   const [refreshing, setRefreshing] = useState(false);
   const [loadError, setLoadError] = useState(false);
   const [queueItems, setQueueItems] = useState([]);
+  const [closing, setClosing] = useState(false);
 
   const load = useCallback(async () => {
     try {
@@ -68,6 +84,40 @@ export default function ContractScreen() {
       params: { id: contractId, stage, plate: contract?.car?.licensePlate || plate || "" },
     });
 
+  // İadeyi tamamla: km/yakıt telefondan değil, sunucuya kaydedilmiş
+  // okumadan gider; ücreti sunucu hesaplar, eleman yalnızca onaylar.
+  const closeReturn = async () => {
+    const r = contract?.readings || {};
+    const body = { km: r.returnKm, fuelEighths: r.returnFuelEighths };
+    setClosing(true);
+    try {
+      const preview = await returnFieldContract(contractId, { ...body, preview: true });
+      setClosing(false);
+      Alert.alert("Kontrat kapatılsın mı?", returnSummary(preview), [
+        { text: "Vazgeç", style: "cancel" },
+        {
+          text: "Kapat",
+          style: preview.isEarlyReturn ? "destructive" : "default",
+          onPress: async () => {
+            setClosing(true);
+            try {
+              await returnFieldContract(contractId, { ...body, confirmEarly: preview.isEarlyReturn });
+              await load();
+              Alert.alert("İade tamamlandı", "Kontrat kapatıldı. Ofis gerekirse geri açıp düzenleyebilir.");
+            } catch (err) {
+              Alert.alert("Kapatılamadı", apiError(err));
+            } finally {
+              setClosing(false);
+            }
+          },
+        },
+      ]);
+    } catch (err) {
+      setClosing(false);
+      Alert.alert("Kapatılamadı", apiError(err));
+    }
+  };
+
   const failed = queueItems.filter((i) => i.status === "failed");
   const stages = focusStage === "RETURN" ? ["RETURN", "PICKUP"] : ["PICKUP", "RETURN"];
   const car = contract?.car;
@@ -81,14 +131,14 @@ export default function ContractScreen() {
       >
         {failed.length > 0 && (
           <View style={styles.failBanner}>
-            <Text style={styles.failTitle}>{failed.length} kay─▒t g├Ânderilemedi</Text>
+            <Text style={styles.failTitle}>{failed.length} kayıt gönderilemedi</Text>
             <Text style={styles.failText}>{failed[0].lastError}</Text>
             <View style={styles.failActions}>
               <Pressable onPress={flushQueue} style={styles.failButton}>
                 <Text style={styles.failButtonText}>Tekrar dene</Text>
               </Pressable>
               <Pressable onPress={() => discardFailed(contractId)} style={styles.failGhost}>
-                <Text style={styles.failGhostText}>Vazge├ğ</Text>
+                <Text style={styles.failGhostText}>Vazgeç</Text>
               </Pressable>
             </View>
           </View>
@@ -96,7 +146,7 @@ export default function ContractScreen() {
 
         {loadError && (
           <Pressable onPress={onRefresh} style={styles.errorBanner}>
-            <Text style={styles.errorText}>Kontrat bilgileri al─▒namad─▒. Yenilemek i├ğin dokun.</Text>
+            <Text style={styles.errorText}>Kontrat bilgileri alınamadı. Yenilemek için dokun.</Text>
           </Pressable>
         )}
 
@@ -115,10 +165,10 @@ export default function ContractScreen() {
                     <Text style={styles.vehicleImageFallback}>{car?.brand?.charAt(0) || "R"}</Text>
                   )}
                 </View>
-                <Text style={styles.plate}>{car?.licensePlate || plate || "ÔÇö"}</Text>
+                <Text style={styles.plate}>{car?.licensePlate || plate || "—"}</Text>
                 <Text style={styles.vehicleName}>
                   {[car?.brand, car?.model].filter(Boolean).join(" ").trim()}
-                  {car?.modelYear ? ` ┬À ${car.modelYear}` : ""}
+                  {car?.modelYear ? ` · ${car.modelYear}` : ""}
                 </Text>
                 <View style={styles.specRow}>
                   {[TRANSMISSION_LABEL[car?.transmission], FUEL_TYPE_LABEL[car?.fuelType], car?.color]
@@ -134,13 +184,13 @@ export default function ContractScreen() {
               <CustomerCard customer={contract.customer} drivers={contract.drivers} />
 
               <View style={styles.card}>
-                <Text style={styles.eyebrow}>K─░RALAMA</Text>
+                <Text style={styles.eyebrow}>KİRALAMA</Text>
                 <PlanRow label="Teslim" time={contract.pickUpTime} location={contract.pickUpLocation} />
                 <View style={styles.planLine} />
-                <PlanRow label="─░ade" time={contract.dropOffTime} location={contract.dropOffLocation} />
+                <PlanRow label="İade" time={contract.dropOffTime} location={contract.dropOffLocation} />
                 {!!contract.flightNo && (
                   <View style={styles.flight}>
-                    <Text style={styles.flightLabel}>U├ğu┼ş</Text>
+                    <Text style={styles.flightLabel}>Uçuş</Text>
                     <Text style={styles.flightValue}>{contract.flightNo}</Text>
                   </View>
                 )}
@@ -149,7 +199,7 @@ export default function ContractScreen() {
               {(contract.customerNote || contract.adminNote) && (
                 <View style={styles.card}>
                   {!!contract.adminNote && <Note label="Ofis notu" text={contract.adminNote} />}
-                  {!!contract.customerNote && <Note label="M├╝┼şteri notu" text={contract.customerNote} />}
+                  {!!contract.customerNote && <Note label="Müşteri notu" text={contract.customerNote} />}
                 </View>
               )}
             </>
@@ -157,7 +207,7 @@ export default function ContractScreen() {
         )}
 
         {/* Stage actions stay reachable even if the detail failed to load
-            (no signal at the car) ÔÇö capture works offline via the queue. */}
+            (no signal at the car) — capture works offline via the queue. */}
         {(contract || loadError) &&
           stages.map((stage) => (
             <StageCard
@@ -167,6 +217,8 @@ export default function ContractScreen() {
               focused={stage === focusStage}
               pending={queueItems.filter((i) => i.stage === stage && i.status !== "failed").length}
               onCapture={() => openCapture(stage)}
+              onCloseReturn={closeReturn}
+              closing={closing}
             />
           ))}
       </ScrollView>
@@ -179,8 +231,8 @@ function CustomerCard({ customer, drivers }) {
   const wa = whatsappNumber(customer.phone);
   return (
     <View style={styles.card}>
-      <Text style={styles.eyebrow}>M├£┼ŞTER─░</Text>
-      <Text style={styles.customerName}>{customer.name || "ÔÇö"}</Text>
+      <Text style={styles.eyebrow}>MÜŞTERİ</Text>
+      <Text style={styles.customerName}>{customer.name || "—"}</Text>
       {!!customer.contactName && <Text style={styles.customerSub}>Yetkili: {customer.contactName}</Text>}
       {!!customer.phone && (
         <View style={styles.actions}>
@@ -189,7 +241,7 @@ function CustomerCard({ customer, drivers }) {
             style={[styles.actionButton, styles.actionPrimary]}
             accessibilityRole="button"
           >
-            <Text style={styles.actionPrimaryText}>Ara ┬À {customer.phone}</Text>
+            <Text style={styles.actionPrimaryText}>Ara · {customer.phone}</Text>
           </Pressable>
           {!!wa && (
             <Pressable
@@ -204,7 +256,7 @@ function CustomerCard({ customer, drivers }) {
       )}
       {drivers?.length > 0 && (
         <View style={styles.drivers}>
-          <Text style={styles.driversTitle}>Ek s├╝r├╝c├╝ler</Text>
+          <Text style={styles.driversTitle}>Ek sürücüler</Text>
           {drivers.map((d, i) => (
             <View key={`${d.name}-${i}`} style={styles.driverRow}>
               <Text style={styles.driverName}>{d.name}</Text>
@@ -227,7 +279,7 @@ function PlanRow({ label, time, location }) {
       <View style={styles.planDot} />
       <View style={styles.planCopy}>
         <Text style={styles.planLabel}>{label}</Text>
-        <Text style={styles.planLocation}>{location || "ÔÇö"}</Text>
+        <Text style={styles.planLocation}>{location || "—"}</Text>
       </View>
       <View style={styles.planWhen}>
         <Text style={styles.planTime}>{wallTime(time)}</Text>
@@ -248,7 +300,7 @@ function Note({ label, text }) {
   );
 }
 
-function StageCard({ stage, contract, focused, pending, onCapture }) {
+function StageCard({ stage, contract, focused, pending, onCapture, onCloseReturn, closing }) {
   const r = contract?.readings || {};
   const photos = contract?.photoCounts?.[stage] || 0;
   const km = stage === "PICKUP" ? r.pickUpKm : r.returnKm;
@@ -257,6 +309,10 @@ function StageCard({ stage, contract, focused, pending, onCapture }) {
   const done = photos > 0;
   const status = pending > 0 ? "uploading" : done ? "done" : "waiting";
   const label = STAGE_LABEL[stage];
+  const isReturn = stage === "RETURN";
+  const closed = contract?.status === "DONE";
+  const canClose =
+    isReturn && contract?.status === "CREATED" && r.returnKm != null && r.returnFuelEighths != null && pending === 0;
 
   return (
     <View style={[styles.card, focused && styles.cardFocused]}>
@@ -264,19 +320,19 @@ function StageCard({ stage, contract, focused, pending, onCapture }) {
         <Text style={styles.stageTitle}>{label}</Text>
         <View style={[styles.chip, styles[`chip_${status}`]]}>
           <Text style={[styles.chipText, styles[`chipText_${status}`]]}>
-            {status === "uploading" ? `${pending} kay─▒t y├╝kleniyor` : status === "done" ? "Tamamland─▒" : "Bekliyor"}
+            {status === "uploading" ? `${pending} kayıt yükleniyor` : status === "done" ? "Tamamlandı" : "Bekliyor"}
           </Text>
         </View>
       </View>
       {contract && (
         <View style={styles.stageFacts}>
-          <Fact label="Foto─şraf" value={photos > 0 ? String(photos) : "ÔÇö"} />
+          <Fact label="Fotoğraf" value={photos > 0 ? String(photos) : "—"} />
           <Fact label="Km" value={formatKm(km)} />
-          <Fact label="Yak─▒t" value={fuelLabel(fuel)} />
+          <Fact label="Yakıt" value={fuelLabel(fuel)} />
         </View>
       )}
       {used != null && used >= 0 && (
-        <Text style={styles.usedKm}>Bu kiralamada {groupThousands(used)} km yap─▒ld─▒.</Text>
+        <Text style={styles.usedKm}>Bu kiralamada {groupThousands(used)} km yapıldı.</Text>
       )}
       <Pressable
         onPress={onCapture}
@@ -284,9 +340,27 @@ function StageCard({ stage, contract, focused, pending, onCapture }) {
         accessibilityRole="button"
       >
         <Text style={[styles.stageButtonText, done && styles.stageButtonTextSecondary]}>
-          {done ? "Ek foto─şraf / km d├╝zelt" : `${label} foto─şraflar─▒n─▒ ├ğek`}
+          {done ? (closed ? "Ek fotoğraf" : "Ek fotoğraf / km düzelt") : `${label} fotoğraflarını çek`}
         </Text>
       </Pressable>
+      {isReturn && closed && <Text style={styles.closedNote}>Kontrat kapandı.</Text>}
+      {canClose && (
+        <Pressable
+          onPress={onCloseReturn}
+          disabled={closing}
+          style={[styles.stageButton, styles.closeButton, closing && styles.buttonDisabled]}
+          accessibilityRole="button"
+        >
+          {closing ? (
+            <ActivityIndicator color="#fff" />
+          ) : (
+            <Text style={styles.stageButtonText}>İadeyi tamamla, kontratı kapat</Text>
+          )}
+        </Pressable>
+      )}
+      {isReturn && contract?.status === "CREATED" && done && r.returnKm == null && pending === 0 && (
+        <Text style={styles.closeHint}>Kontratı kapatmak için dönüş km ve yakıtını girin.</Text>
+      )}
     </View>
   );
 }
@@ -405,6 +479,10 @@ const styles = StyleSheet.create({
     marginTop: 14,
   },
   stageButtonSecondary: { backgroundColor: COLORS.greenSoft },
+  closeButton: { backgroundColor: COLORS.ink, marginTop: 10 },
+  buttonDisabled: { opacity: 0.6 },
+  closedNote: { color: COLORS.green, fontSize: 13, fontWeight: "800", marginTop: 10, textAlign: "center" },
+  closeHint: { color: COLORS.muted, fontSize: 12, marginTop: 8, textAlign: "center" },
   stageButtonText: { color: "#fff", fontSize: 14, fontWeight: "800" },
   stageButtonTextSecondary: { color: COLORS.green },
 });

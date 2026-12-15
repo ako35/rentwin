@@ -11,6 +11,8 @@ generator client {
 enum Role {
   Customer
   Administrator
+  // Saha elemanı: yalnızca Rentwin Saha uygulamasının saha ekranları.
+  Staff
 }
 
 enum Transmission {

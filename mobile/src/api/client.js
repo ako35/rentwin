@@ -55,6 +55,11 @@ export const getFieldContract = (contractId) =>
 export const saveReadings = (contractId, { stage, km, fuelEighths }) =>
   http.put(`/field/contracts/${contractId}/readings/auth`, { stage, km, fuelEighths }).then((r) => r.data);
 
+// Close the contract at the car. { km, fuelEighths, preview?, confirmEarly? };
+// charges are priced by the backend. preview: true only returns the summary.
+export const returnFieldContract = (contractId, body) =>
+  http.post(`/field/contracts/${contractId}/return/auth`, body).then((r) => r.data);
+
 // Photos already uploaded for a contract, with short-lived signed blobUrls.
 export const listPhotos = (contractId, stage) =>
   http.get(`/contracts/admin/${contractId}/photos/auth`, { params: { stage } }).then((r) => r.data);

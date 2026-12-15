@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useSelector } from "react-redux";
 import { useSearchParams } from "react-router-dom";
-import { Button, Form, InputGroup, Spinner } from "react-bootstrap";
+import { Badge, Button, Form, InputGroup, Spinner } from "react-bootstrap";
 import { BsCircleHalf, BsSun, BsMoonStars, BsTrash, BsPencil, BsPalette, BsCashCoin, BsShieldCheck, BsPeopleFill, BsBell, BsBroadcast, BsEnvelope } from "react-icons/bs";
 import { MdOutlineVisibility, MdOutlineVisibilityOff } from "react-icons/md";
 import { Loading } from "../../../components";
@@ -11,7 +11,11 @@ import { utils } from "../../../utils";
 import { useAdminTheme } from "../../../hooks/use-admin-theme";
 import "./style.scss";
 
-const EMPTY_ADMIN = { firstName: "", lastName: "", email: "", phoneNumber: "", password: "" };
+// role: "Administrator" (web panel + app) or "Staff" (saha elemanı: only the
+// Rentwin Saha app's field screens; the backend refuses it everywhere else).
+const EMPTY_ADMIN = { firstName: "", lastName: "", email: "", phoneNumber: "", password: "", role: "Administrator" };
+const STAFF_ROLES = ["Administrator", "Staff"];
+const accountRole = (user) => (user?.roles?.includes("Administrator") ? "Administrator" : "Staff");
 
 const THEME_OPTIONS = [
   { value: "system", icon: BsCircleHalf },
@@ -107,9 +111,16 @@ const AdminSettingsPage = () => {
       .catch(() => {});
 
   const loadAdmins = () =>
-    services.user
-      .getUsersByPage(0, 100, "firstName", "ASC", { role: "Administrator" })
-      .then((list) => setAdmins(list?.content || []))
+    Promise.all(
+      STAFF_ROLES.map((role) =>
+        services.user.getUsersByPage(0, 100, "firstName", "ASC", { role }).then((list) => list?.content || [])
+      )
+    )
+      .then((lists) => {
+        const byId = new Map(lists.flat().map((u) => [u.id, u]));
+        const name = (u) => `${u.firstName || ""} ${u.lastName || ""}`;
+        setAdmins([...byId.values()].sort((a, b) => name(a).localeCompare(name(b), "tr")));
+      })
       .catch(() => {});
 
   useEffect(() => {
@@ -238,6 +249,7 @@ const AdminSettingsPage = () => {
       email: admin.email || "",
       phoneNumber: admin.phoneNumber || "",
       password: "",
+      role: accountRole(admin),
     });
     setShowAdminPassword(false);
   };
@@ -260,10 +272,15 @@ const AdminSettingsPage = () => {
       };
       if (isEditingAdmin) {
         if (adminForm.password) payload.password = adminForm.password;
+        // Own role is never changed here (no locking yourself out of the panel).
+        const target = admins.find((a) => a.id === editingAdminId);
+        if (target && target.id !== currentUser?.id && accountRole(target) !== adminForm.role) {
+          payload.roles = [...(target.roles || []).filter((r) => !STAFF_ROLES.includes(r)), adminForm.role];
+        }
         await services.user.updateUserAdmin(editingAdminId, payload);
       } else {
         payload.password = adminForm.password;
-        payload.roles = ["Administrator"];
+        payload.roles = [adminForm.role];
         await services.user.createUserAdmin(payload);
       }
       setAdminForm(EMPTY_ADMIN);
@@ -602,6 +619,20 @@ const AdminSettingsPage = () => {
                   <Form.Control type="text" value={adminForm.phoneNumber} onChange={setAdminField("phoneNumber")} />
                 </Form.Group>
                 <Form.Group className="admin-settings__field">
+                  <Form.Label>{c("admins.role")}</Form.Label>
+                  <Form.Select
+                    value={adminForm.role}
+                    onChange={setAdminField("role")}
+                    disabled={isEditingAdmin && editingAdminId === currentUser?.id}
+                  >
+                    <option value="Administrator">{c("admins.roleAdmin")}</option>
+                    <option value="Staff">{c("admins.roleStaff")}</option>
+                  </Form.Select>
+                  <Form.Text muted>
+                    {c(adminForm.role === "Staff" ? "admins.roleStaffHint" : "admins.roleAdminHint")}
+                  </Form.Text>
+                </Form.Group>
+                <Form.Group className="admin-settings__field">
                   <Form.Label>{c("admins.password")}</Form.Label>
                   <InputGroup>
                     <Form.Control
@@ -645,6 +676,11 @@ const AdminSettingsPage = () => {
                       <li key={admin.id} className={editingAdminId === admin.id ? "is-editing" : ""}>
                         <span>
                           {admin.firstName} {admin.lastName}
+                          {accountRole(admin) === "Staff" && (
+                            <Badge bg="success" className="ms-2">
+                              {c("admins.staffBadge")}
+                            </Badge>
+                          )}
                           <span className="admin-settings__list-sub"> · {admin.email}</span>
                           {admin.phoneNumber ? <span className="admin-settings__list-sub"> · {admin.phoneNumber}</span> : null}
                         </span>

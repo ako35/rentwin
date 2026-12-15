@@ -381,6 +381,44 @@ const sanitizeReturnCharges = (raw) => {
     .filter((c) => c.amount > 0);
 };
 
+// The closing write of "Araç Teslim Al", shared with the Saha app's own return
+// (field.controller.returnFieldContract), which prices its charges server-side.
+const applyContractReturn = (existing, { returnKm, returnFuelEighths, returnedAt, isEarlyReturn, charges }) =>
+  prisma.$transaction(async (tx) => {
+    // Update first — takes a row lock so a duplicate/concurrent return blocks
+    // until this one commits, then replays the replace cleanly.
+    await tx.contract.update({
+      where: { id: existing.id },
+      data: {
+        status: "DONE",
+        returnKm,
+        returnFuelEighths,
+        returnedAt,
+        ...(isEarlyReturn ? { dropOffTime: returnedAt } : {}),
+      },
+    });
+    // Replace only this flow's own rows — manual + HGS charges are left alone.
+    await tx.contractReturnCharge.deleteMany({
+      where: { contractId: existing.id, source: "RETURN" },
+    });
+    if (charges.length) {
+      await tx.contractReturnCharge.createMany({
+        data: charges.map((c) => ({ ...c, contractId: existing.id })),
+      });
+    }
+    await recomputeContractFinancials(existing.id, tx);
+    // The vehicle's own record should reflect its latest known odometer/fuel
+    // once it's handed back — the next contract's pick-up fields prefill
+    // straight from this (contracts/details/page.jsx `selectedCar.currentKm`).
+    // Always runs now: returnKm/returnFuelEighths are required above.
+    await tx.vehicle.update({
+      where: { id: existing.carId },
+      data: { currentKm: returnKm, currentFuelEighths: returnFuelEighths },
+    });
+    // GPS takip: the dashboard km typed at hand-back recalibrates the device km.
+    await noteManualKm(tx, existing.carId, returnKm);
+  });
+
 // "Araç Teslim Al" -> DONE. Body: { returnKm?, returnFuelEighths?,
 // charges?: [{category, description, amount, quantity}] }. Records the hand-back
 // odometer/fuel, replaces this flow's own auto-generated return charges with the
@@ -444,40 +482,7 @@ const returnContract = asyncHandler(async (req, res) => {
   const isoDay = (d) => d.toISOString().slice(0, 10);
   const isEarlyReturn = isoDay(returnedAt) < isoDay(existing.dropOffTime);
 
-  await prisma.$transaction(async (tx) => {
-    // Update first — takes a row lock so a duplicate/concurrent return blocks
-    // until this one commits, then replays the replace cleanly.
-    await tx.contract.update({
-      where: { id: existing.id },
-      data: {
-        status: "DONE",
-        returnKm,
-        returnFuelEighths,
-        returnedAt,
-        ...(isEarlyReturn ? { dropOffTime: returnedAt } : {}),
-      },
-    });
-    // Replace only this flow's own rows — manual + HGS charges are left alone.
-    await tx.contractReturnCharge.deleteMany({
-      where: { contractId: existing.id, source: "RETURN" },
-    });
-    if (charges.length) {
-      await tx.contractReturnCharge.createMany({
-        data: charges.map((c) => ({ ...c, contractId: existing.id })),
-      });
-    }
-    await recomputeContractFinancials(existing.id, tx);
-    // The vehicle's own record should reflect its latest known odometer/fuel
-    // once it's handed back — the next contract's pick-up fields prefill
-    // straight from this (contracts/details/page.jsx `selectedCar.currentKm`).
-    // Always runs now: returnKm/returnFuelEighths are required above.
-    await tx.vehicle.update({
-      where: { id: existing.carId },
-      data: { currentKm: returnKm, currentFuelEighths: returnFuelEighths },
-    });
-    // GPS takip: the dashboard km typed at hand-back recalibrates the device km.
-    await noteManualKm(tx, existing.carId, returnKm);
-  });
+  await applyContractReturn(existing, { returnKm, returnFuelEighths, returnedAt, isEarlyReturn, charges });
 
   res.json({ id: existing.id, status: "DONE" });
 });
@@ -748,6 +753,7 @@ module.exports = {
   getKbsSwapPendingChanges,
   getSignPendingContracts,
   returnContract,
+  applyContractReturn,
   cancelContract,
   reopenContract,
 };

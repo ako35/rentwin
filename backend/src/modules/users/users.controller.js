@@ -143,7 +143,8 @@ const createUserAdmin = asyncHandler(async (req, res) => {
   // for the admin panel, not a rental customer — none of the CRM identity
   // fields (TC/VKN, unvan, adres…) apply to it, so it skips that validation
   // entirely rather than being asked for a TC kimlik numarası it has no use for.
-  const isAdminOnly = Array.isArray(roles) && roles.includes("Administrator");
+  // Saha elemanı ("Staff") hesapları da aynı: yalnızca uygulama girişi.
+  const isAdminOnly = Array.isArray(roles) && roles.some((r) => r === "Administrator" || r === "Staff");
 
   if (isAdminOnly) {
     if (!String(firstName || "").trim() || !String(lastName || "").trim() || !String(email || "").trim()) {

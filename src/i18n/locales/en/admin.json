@@ -1442,7 +1442,13 @@
       "editSuccess": "Administrator account updated.",
       "addError": "There was an error creating the administrator account.",
       "editError": "There was an error updating the administrator account.",
-      "deleteError": "There was an error deleting the administrator account."
+      "deleteError": "There was an error deleting the administrator account.",
+      "role": "Access",
+      "roleAdmin": "Administrator",
+      "roleStaff": "Field staff",
+      "roleAdminHint": "Full web panel and mobile app.",
+      "roleStaffHint": "Rentwin Saha app only: job list, photos, km/fuel, returns and fleet map. Finance, customers and settings are closed.",
+      "staffBadge": "Field"
     }
   },
   "inspectionAppointments": {

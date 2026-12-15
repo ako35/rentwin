@@ -1418,7 +1418,7 @@
     },
     "admins": {
       "title": "Yönetici Hesapları",
-      "hint": "Yönetim paneline giriş yapabilecek kişileri buradan ekleyip silin.",
+      "hint": "Yönetim paneline ya da Rentwin Saha uygulamasına giriş yapabilecek kişileri buradan ekleyip silin.",
       "editHint": "Yönetici bilgilerini güncelleyin. Şifre alanını boş bırakırsanız mevcut şifre değişmez.",
       "firstName": "Ad",
       "lastName": "Soyad",
@@ -1442,7 +1442,13 @@
       "editSuccess": "Yönetici hesabı güncellendi.",
       "addError": "Yönetici hesabı oluşturulurken bir hata oluştu.",
       "editError": "Yönetici hesabı güncellenirken bir hata oluştu.",
-      "deleteError": "Yönetici hesabı silinirken bir hata oluştu."
+      "deleteError": "Yönetici hesabı silinirken bir hata oluştu.",
+      "role": "Yetki",
+      "roleAdmin": "Yönetici",
+      "roleStaff": "Saha elemanı",
+      "roleAdminHint": "Web paneli ve mobil uygulamanın tamamı.",
+      "roleStaffHint": "Yalnızca Rentwin Saha uygulaması: iş listesi, fotoğraf, km/yakıt, iade ve filo haritası. Finans, müşteri ve ayarlar kapalı.",
+      "staffBadge": "Saha"
     }
   },
   "inspectionAppointments": {
