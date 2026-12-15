@@ -367,3 +367,23 @@ Gönderim kaydı:
 - **15 Aralık:** Sahibi sohbette "bugün tüm mailleri gönder" dedi; 21–23 Aralık takvimi yerine 97 e-postanın hepsi aynı gün üç partide gönderildi (13:17–13:22 44, 14:24–14:29 44, 15:29–15:30 9). Hepsi Gönderilenler'de doğrulandı, Taslaklar'a düşen olmadı.
 - **Geri dönen (aynı gün, 10):** 7 adres ya da alan adı yok (geçersiz), 2 posta kutusu dolu, 1 alıcı sunucusu gönderen sunucunun IP'sini kara listede (RBL) gördüğü için reddetti. Plana işlendi. Gelen 1 otomatik yanıta cevap verilmedi.
 - Planda "bekliyor" kalmadığı için `rentwin-yeni-firmalar` zamanlanmış görevi 16 Aralık'ta silindi.
+
+## İzmir OSB listesi (16 Aralık 2026, henüz gönderilmedi)
+
+**Neden:** Sahibi 16 Aralık'ta İzmir merkez ve çevresindeki, uzun dönem araç kiralama ihtiyacı olabilecek tüm şirketlere yazılmasını istedi.
+
+**Kaynaklar (daha önce kullanılmamış resmi listeler):**
+- Kemalpaşa OSB (KOSBİ) faaliyet gösteren firma listesi: e-posta listede var.
+- İzmir Atatürk OSB (İAOSB, Çiğli) firma sayfaları: e-posta ve site firma sayfasında.
+- Torbalı OSB (TOSBİ) firma listesi: yalnızca site; e-posta firmanın kendi sitesinden.
+- İTOB OSB (Menderes): firma sayfalarında e-posta yok, yalnızca telefon. 324 firma e-postaya girmedi; arama listesine eklenebilir.
+
+**Sonuç:** 1.581 adaydan 780 firma kaldı: Çiğli 391, Kemalpaşa 349, Torbalı 40. 435 büyük (A.Ş.), 345 KOBİ. 446'sı araç kullanan sektörlerden (lojistik, inşaat, enerji, makine, otomotiv, metal, gıda dağıtımı); bunlar önce.
+- Çıkarılanlar: daha önce ulaşılan 63, tekrar 150, e-posta ve site yok 427, yalnızca kişisel / ücretsiz / İK adresi 58, kişi adı ya da yazım hatası 9.
+- Yalnızca kurumsal adresler alındı. Kişisel, İK, muhasebe, KVKK ve KEP adresleri alınmadı.
+
+**Metin:** 14 Aralık metninin İzmir uyarlaması. Uzun dönem kiralama öne çıkıyor, ofis Aliağa, fiyat ve 7/24 vaadi yok, çıkma cümlesi var. UTM: `izmir-osb`.
+
+**Önerilen takvim:** 17, 18, 19, 22, 23 ve 24 Aralık'ta günde 130 e-posta, saatte en fazla ~45 (günde 3 parti). Her gün sahibinin sohbette açık onayı gerekir.
+
+**Dosyalar (depoda değil):** `C:\temp\rentwin-genis\`: `plan.json`, `Izmir-OSB-Firmalar.xlsx`, `sablon.cjs`, `topla.cjs`, `temizle.cjs`, `siteden.cjs`, `plan.cjs`, `gonder-list.cjs`, `mark.cjs`, `dislama.json`, `elenenler.json`.
