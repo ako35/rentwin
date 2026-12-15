@@ -321,7 +321,7 @@ Zamanlanmış görev `rentwin-manisa-hatirlatma` her gün 09:30'da listeyi ve ik
 
 Gönderim kaydı:
 
-## Yeni firma listesi (14 Aralık 2026; gönderim 21–23 Aralık)
+## Yeni firma listesi (14 Aralık 2026; hepsi 15 Aralık'ta gönderildi)
 
 **Neden:** Sahibi 14 Aralık'ta Aliağa ve Manisa'da daha önce ulaşılmamış firmalara da yazılmasını istedi.
 
@@ -338,7 +338,7 @@ Gönderim kaydı:
 
 **Metin:** 30 Kasım'daki Transit + binek metni temel alındı. Fiyat yok, 7/24 vaadi yok, çıkma cümlesi var. İki telefon numarası (telefon ve WhatsApp) yazılı. Aliağa ve Manisa ofisine göre ayrı metinler var. UTM: `aliaga-yeni`, `manisa-yeni`.
 
-**Takvim (sahibi 14 Aralık'ta "Evet, planla" dedi):** 21 Aralık 33, 22 Aralık 32, 23 Aralık 32 e-posta.
+**İlk takvim (sonra değişti, aşağıya bakın; sahibi 14 Aralık'ta "Evet, planla" demişti):** 21 Aralık 33, 22 Aralık 32, 23 Aralık 32 e-posta.
 - Zamanlanmış görev `rentwin-yeni-firmalar` her gün 09:30'da çalışır.
 - Önce gelen kutusuna (geri dönen, yanıt veren, çıkmak isteyen) ve arama listesine bakar.
 - O günün sayısını ve iki örnek metni gösterir, **sahibinin o günkü açık onayını bekler**.
@@ -353,3 +353,6 @@ Gönderim kaydı:
 - `gonder-list.cjs` (günün listesini webmail yardımcılarıyla birleştirir), `mark-yeni.cjs` (durum kaydı)
 
 Gönderim kaydı:
+- **15 Aralık:** Sahibi sohbette "bugün tüm mailleri gönder" dedi; 21–23 Aralık takvimi yerine 97 e-postanın hepsi aynı gün üç partide gönderildi (13:17–13:22 44, 14:24–14:29 44, 15:29–15:30 9). Hepsi Gönderilenler'de doğrulandı, Taslaklar'a düşen olmadı.
+- **Geri dönen (aynı gün, 10):** 7 adres ya da alan adı yok (geçersiz), 2 posta kutusu dolu, 1 alıcı sunucusu gönderen sunucunun IP'sini kara listede (RBL) gördüğü için reddetti. Plana işlendi. Gelen 1 otomatik yanıta cevap verilmedi.
+- Planda "bekliyor" kalmadığı için `rentwin-yeni-firmalar` zamanlanmış görevi 21 Aralık'ta hiçbir şey göndermez ve kendini siler.
