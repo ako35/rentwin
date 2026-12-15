@@ -376,7 +376,11 @@ Gönderim kaydı:
 - Kemalpaşa OSB (KOSBİ) faaliyet gösteren firma listesi: e-posta listede var.
 - İzmir Atatürk OSB (İAOSB, Çiğli) firma sayfaları: e-posta ve site firma sayfasında.
 - Torbalı OSB (TOSBİ) firma listesi: yalnızca site; e-posta firmanın kendi sitesinden.
-- İTOB OSB (Menderes): firma sayfalarında e-posta yok, yalnızca telefon. 324 firma e-postaya girmedi; arama listesine eklenebilir.
+- İTOB OSB (Menderes): firma sayfalarında e-posta yok, yalnızca telefon. 324 firma e-postaya girmedi.
+  - Sahibinin isteğiyle 16 Aralık'ta arama listesine `İTOB Menderes` sayfası olarak eklendi: 271 firma.
+  - Aynı firmanın 48 şubesi birleştirildi; daha önce e-posta giden ya da İzmir listesinde olan 5 firma çıkarıldı.
+  - Gruplar: cep 2, yerel sabit hat 214, genel merkez 11, numara yok 44.
+  - Sayfayı ekleyen betik: `C:\temp\rentwin-genis\ekle-itob.cjs`; diğer sayfalara dokunmaz.
 
 **Sonuç:** 1.581 adaydan 780 firma kaldı: Çiğli 391, Kemalpaşa 349, Torbalı 40. 435 büyük (A.Ş.), 345 KOBİ. 446'sı araç kullanan sektörlerden (lojistik, inşaat, enerji, makine, otomotiv, metal, gıda dağıtımı); bunlar önce.
 - Çıkarılanlar: daha önce ulaşılan 63, tekrar 150, e-posta ve site yok 427, yalnızca kişisel / ücretsiz / İK adresi 58, kişi adı ya da yazım hatası 9.
