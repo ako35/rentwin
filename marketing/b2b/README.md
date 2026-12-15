@@ -355,4 +355,4 @@ Gönderim kaydı:
 Gönderim kaydı:
 - **15 Aralık:** Sahibi sohbette "bugün tüm mailleri gönder" dedi; 21–23 Aralık takvimi yerine 97 e-postanın hepsi aynı gün üç partide gönderildi (13:17–13:22 44, 14:24–14:29 44, 15:29–15:30 9). Hepsi Gönderilenler'de doğrulandı, Taslaklar'a düşen olmadı.
 - **Geri dönen (aynı gün, 10):** 7 adres ya da alan adı yok (geçersiz), 2 posta kutusu dolu, 1 alıcı sunucusu gönderen sunucunun IP'sini kara listede (RBL) gördüğü için reddetti. Plana işlendi. Gelen 1 otomatik yanıta cevap verilmedi.
-- Planda "bekliyor" kalmadığı için `rentwin-yeni-firmalar` zamanlanmış görevi 21 Aralık'ta hiçbir şey göndermez ve kendini siler.
+- Planda "bekliyor" kalmadığı için `rentwin-yeni-firmalar` zamanlanmış görevi 16 Aralık'ta silindi.
