@@ -368,7 +368,7 @@ Gönderim kaydı:
 - **Geri dönen (aynı gün, 10):** 7 adres ya da alan adı yok (geçersiz), 2 posta kutusu dolu, 1 alıcı sunucusu gönderen sunucunun IP'sini kara listede (RBL) gördüğü için reddetti. Plana işlendi. Gelen 1 otomatik yanıta cevap verilmedi.
 - Planda "bekliyor" kalmadığı için `rentwin-yeni-firmalar` zamanlanmış görevi 16 Aralık'ta silindi.
 
-## İzmir OSB listesi (16 Aralık 2026, henüz gönderilmedi)
+## İzmir OSB listesi (16 Aralık 2026; gönderim 17–24 Aralık)
 
 **Neden:** Sahibi 16 Aralık'ta İzmir merkez ve çevresindeki, uzun dönem araç kiralama ihtiyacı olabilecek tüm şirketlere yazılmasını istedi.
 
@@ -384,6 +384,13 @@ Gönderim kaydı:
 
 **Metin:** 14 Aralık metninin İzmir uyarlaması. Uzun dönem kiralama öne çıkıyor, ofis Aliağa, fiyat ve 7/24 vaadi yok, çıkma cümlesi var. UTM: `izmir-osb`.
 
-**Önerilen takvim:** 17, 18, 19, 22, 23 ve 24 Aralık'ta günde 130 e-posta, saatte en fazla ~45 (günde 3 parti). Her gün sahibinin sohbette açık onayı gerekir.
+**Takvim (sahibi 16 Aralık'ta "Evet, planla" dedi):** 17, 18, 19, 22, 23 ve 24 Aralık'ta günde 130 e-posta.
+- Zamanlanmış görev `rentwin-izmir-osb` her gün 11:00'de çalışır. 17–19 Aralık'ta 09:30'daki Manisa hatırlatmalarından sonraya denk gelir.
+- Önce gelen kutusuna (geri dönen, yanıt veren, çıkmak isteyen) ve arama listesine bakar. Geri dönenler çoğalırsa ya da kara liste uyarısı gelirse durmayı önerir.
+- O günün sayısını ve iki örnek metni gösterir, **sahibinin o günkü açık onayını bekler**.
+- Önce tek bir e-postayla dener. Sonra yaklaşık bir saat arayla ~43'lük 3 partide gönderir (saatte en fazla ~45) ve Gönderilenler'den doğrular.
+- Liste bitince görev kendini siler.
 
 **Dosyalar (depoda değil):** `C:\temp\rentwin-genis\`: `plan.json`, `Izmir-OSB-Firmalar.xlsx`, `sablon.cjs`, `topla.cjs`, `temizle.cjs`, `siteden.cjs`, `plan.cjs`, `gonder-list.cjs`, `mark.cjs`, `dislama.json`, `elenenler.json`.
+
+Gönderim kaydı:
