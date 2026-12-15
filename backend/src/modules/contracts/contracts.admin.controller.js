@@ -293,6 +293,7 @@ const deleteContract = asyncHandler(async (req, res) => {
     include: {
       photos: { select: { pathname: true } },
       invoices: { select: { pdfPathname: true } },
+      signatures: { select: { signaturePathname: true, documentPathname: true } },
     },
   });
   if (!contract) throw new HttpError(404, "Contract not found.");
@@ -307,6 +308,7 @@ const deleteContract = asyncHandler(async (req, res) => {
   const paths = [
     ...contract.photos.map((photo) => photo.pathname),
     ...contract.invoices.map((invoice) => invoice.pdfPathname),
+    ...contract.signatures.flatMap((sig) => [sig.signaturePathname, sig.documentPathname]),
   ].filter(Boolean);
   await Promise.all(paths.map((pathname) => deletePrivateFile(pathname).catch(() => {})));
   res.json({ message: "Contract deleted." });

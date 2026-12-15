@@ -5,7 +5,7 @@ import { cancelReservation, confirmReservation, convertReservationToContract, cr
 import { cancelContract, changeVehicle, createContract, createInvoice, deleteContract, deleteExtension, deleteInvoice, deleteInvoicePdf, downloadContractReports, extendContract, getAdminSchedule, getAvailableCars, getContractByIdAdmin, getContractsByPage, getContractsByUser, getContractsByVehicle, getHgsPendingContracts, getInvoicePdfDownloadUrl, getInvoicePendingContracts, getInvoices, getKbsPendingContracts, getKbsReleasePendingContracts, getKbsSwapPendingChanges, getSignPendingContracts, reopenContract, returnContract, updateContract, updateInvoice, updateVehicleChangeKbs, uploadInvoicePdf, draftInvoiceWithAi } from "./contract/contract-service";
 
 import { addContractRecord, deleteContractRecord, getContractRecords, updateContractRecord } from "./contract/contract-record-service";
-import { getContractPhotos, deleteContractPhoto } from "./contract/contract-photo-service";
+import { getContractPhotos, deleteContractPhoto, getContractSignatures } from "./contract/contract-photo-service";
 
 import { addUserDocument, createUserAdmin, deleteUser, deleteUserDocument, downloadUserReports, getCustomerScoreAdmin, getUser, getUserAdmin, getUserDocuments, getUsersByPage, login, register, updatePassword, updateUser, updateUserAdmin } from "./user/user-service";
 
@@ -112,6 +112,7 @@ export const services = {
         deleteRecord: deleteContractRecord,
         getPhotos: getContractPhotos,
         deletePhoto: deleteContractPhoto,
+        getSignatures: getContractSignatures,
     },
     user: {
         // COMMON ENDPOINTS

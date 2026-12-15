@@ -367,7 +367,12 @@ const ContractDetail = () => {
                 as often as at pickup, so this stays usable after the contract
                 closes instead of locking with the rest of the form. */}
             {!isCreate && (
-              <SignatureSection formik={formik} locked={locked} onChangeSigned={handleSignedChange} />
+              <SignatureSection
+                formik={formik}
+                locked={locked}
+                onChangeSigned={handleSignedChange}
+                contractId={contractId}
+              />
             )}
             {/* HGS check-ins stay usable after the contract closes too — the
                 toll query itself often only comes in a few days after drop-off. */}

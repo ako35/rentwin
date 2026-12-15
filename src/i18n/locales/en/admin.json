@@ -917,7 +917,10 @@
         "dateLabel": "Signed date",
         "hint": "This contract has not been signed yet.",
         "hintClosed": "This contract has not been signed yet. You can still mark it signed while it's closed.",
-        "stamp": "{{name}} · {{date}}"
+        "stamp": "{{name}} · {{date}}",
+        "digitalTitle": "Digitally signed documents",
+        "openDocument": "Open document",
+        "collectedBy": "Field: {{name}}"
       },
       "photosTab": {
         "hint": "These are the pickup/return photos the field team shot on the mobile app — this view only lets you look through and delete them.",
@@ -2311,5 +2314,27 @@
         "CONTRACT_ROUTE": "Contract route"
       }
     }
+  },
+  "contractSign": {
+    "title": "Contract signature",
+    "loading": "Loading…",
+    "noSession": "No signing session. Please open this page from the Rentwin Saha app.",
+    "expired": "The signing session has expired. Open it again from the app.",
+    "loadError": "The contract could not be loaded. Check your connection and try again.",
+    "progress": "{{count}} of {{total}} documents signed.",
+    "readHint": "Read the document, then sign it.",
+    "sign": "Sign",
+    "signAgain": "Sign again",
+    "finish": "Done",
+    "signedBy": "Signed: {{name}} · {{date}}",
+    "modalTitle": "{{doc}} — signature",
+    "signerName": "Full name",
+    "padHint": "Sign in this box with your finger",
+    "agree": "I have read the {{doc}} and accept its content.",
+    "clear": "Clear",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "saving": "Saving…",
+    "saveError": "The signature could not be saved. Please try again."
   }
 }

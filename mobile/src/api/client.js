@@ -60,6 +60,10 @@ export const saveReadings = (contractId, { stage, km, fuelEighths }) =>
 export const returnFieldContract = (contractId, body) =>
   http.post(`/field/contracts/${contractId}/return/auth`, body).then((r) => r.data);
 
+// Müşteri imzası: a 30-minute session URL for the web signing page (/imza).
+export const createSignSession = (contractId) =>
+  http.post(`/field/contracts/${contractId}/sign-session/auth`).then((r) => r.data);
+
 // Photos already uploaded for a contract, with short-lived signed blobUrls.
 export const listPhotos = (contractId, stage) =>
   http.get(`/contracts/admin/${contractId}/photos/auth`, { params: { stage } }).then((r) => r.data);

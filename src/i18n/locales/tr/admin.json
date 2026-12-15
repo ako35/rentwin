@@ -917,7 +917,10 @@
         "dateLabel": "İmza tarihi",
         "hint": "Bu sözleşme henüz imzalanmadı.",
         "hintClosed": "Bu sözleşme henüz imzalanmadı. Kontrat kapalı olsa da imzalandı olarak işaretleyebilirsiniz.",
-        "stamp": "{{name}} · {{date}}"
+        "stamp": "{{name}} · {{date}}",
+        "digitalTitle": "Dijital imzalı belgeler",
+        "openDocument": "Belgeyi aç",
+        "collectedBy": "Saha: {{name}}"
       },
       "photosTab": {
         "hint": "Bu fotoğraflar saha ekibinin mobil uygulamadan çektiği teslim/iade fotoğraflarıdır — buradan yalnızca görüntülenip silinebilir.",
@@ -2311,5 +2314,27 @@
         "CONTRACT_ROUTE": "Kontrat rotası"
       }
     }
+  },
+  "contractSign": {
+    "title": "Sözleşme imzası",
+    "loading": "Yükleniyor…",
+    "noSession": "İmza oturumu bulunamadı. Lütfen Rentwin Saha uygulamasından açın.",
+    "expired": "İmza oturumunun süresi doldu. Uygulamadan yeniden açın.",
+    "loadError": "Sözleşme yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.",
+    "progress": "{{total}} belgeden {{count}} tanesi imzalandı.",
+    "readHint": "Belgeyi okuyun, ardından imzalayın.",
+    "sign": "İmzala",
+    "signAgain": "Yeniden imzala",
+    "finish": "Bitti",
+    "signedBy": "İmzalandı: {{name}} · {{date}}",
+    "modalTitle": "{{doc}} — imza",
+    "signerName": "Ad Soyad",
+    "padHint": "Parmağınızla bu alana imzanızı atın",
+    "agree": "{{doc}} belgesini okudum, içeriğini kabul ediyorum.",
+    "clear": "Temizle",
+    "cancel": "Vazgeç",
+    "confirm": "Onayla",
+    "saving": "Kaydediliyor…",
+    "saveError": "İmza kaydedilemedi. Tekrar deneyin."
   }
 }

@@ -127,6 +127,7 @@ const getFieldContract = asyncHandler(async (req, res) => {
         },
         drivers: { orderBy: { createdAt: "asc" }, select: { firstName: true, lastName: true, phone: true } },
         photos: { select: { stage: true } },
+        signatures: { orderBy: { createdAt: "asc" }, select: { docType: true, signerName: true, createdAt: true } },
       },
     }),
     loadModelImageMap(),
@@ -180,6 +181,10 @@ const getFieldContract = asyncHandler(async (req, res) => {
       phone: d.phone || null,
     })),
     photoCounts: photoCounts(contract.photos),
+    // Digital signatures (Genel Sözleşme / Ek-1 / Tutanak); signedAt is set by
+    // the first one or by the office's switch.
+    signedAt: contract.signedAt,
+    signatures: contract.signatures.map((s) => ({ docType: s.docType, signerName: s.signerName, signedAt: s.createdAt })),
   });
 });
 

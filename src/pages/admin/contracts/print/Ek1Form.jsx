@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { constants } from "../../../../constants";
-import { CompanyHeader } from "./print-primitives";
+import { CompanyHeader, SignedMark } from "./print-primitives";
 
 const { website } = constants;
 
@@ -14,7 +14,7 @@ const Row = ({ label, value }) => (
 // EK-1: Kiralama ve Finansal Detay Formu — the contract's financial and
 // operational terms laid out as a stand-alone annex. Every value is read from
 // the contract so each printout is specific to that rental.
-const Ek1Form = ({ data, p }) => {
+const Ek1Form = ({ data, p, signature }) => {
   const { t } = useTranslation("admin");
   const e = (key, opts) => t(`reservations.contract.print.ek1.${key}`, opts);
   const sz = (key, opts) => t(`reservations.contract.print.sozlesme.${key}`, opts);
@@ -124,7 +124,8 @@ const Ek1Form = ({ data, p }) => {
         <div>
           <span>{e("signLessee")}</span>
           <span className="cprint-legal__sign-name">{data.customerName}</span>
-          <div className="cprint-sign__line" />
+          <SignedMark signature={signature} />
+          <div className={`cprint-sign__line${signature ? " cprint-sign__line--signed" : ""}`} />
           <span className="cprint-legal__sign-foot">{e("signStamp")}</span>
         </div>
       </section>

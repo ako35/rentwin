@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Form, Spinner } from "react-bootstrap";
 import { BsFileEarmarkCheck, BsFileEarmarkX } from "react-icons/bs";
 import moment from "moment/moment";
+import { services } from "../../../../../services";
 import "./signature-section.scss";
 
 // Left card: whether the printed contract has actually been signed —
@@ -13,11 +14,36 @@ import "./signature-section.scss";
 // stamp, so there's no reason to make it depend on remembering to hit
 // "Kaydet" (which also disappears entirely once the contract is closed, see
 // ContractActions) — open or closed, checking the switch saves immediately.
-const SignatureSection = ({ formik, locked = false, onChangeSigned }) => {
+const SignatureSection = ({ formik, locked = false, onChangeSigned, contractId }) => {
   const { t } = useTranslation("admin");
   const c = (key, opts) => t(`reservations.contract.signature.${key}`, opts);
 
   const [saving, setSaving] = useState(false);
+  // Documents the customer signed in the Saha app (newest first).
+  const [digital, setDigital] = useState([]);
+
+  useEffect(() => {
+    if (!contractId) return;
+    services.contract
+      .getSignatures(contractId)
+      .then(setDigital)
+      .catch(() => {});
+  }, [contractId]);
+
+  // Download URLs live 5 minutes: fetch fresh ones on click. The tab is opened
+  // first, synchronously, so the popup blocker lets it through.
+  const openDocument = async (id) => {
+    const tab = window.open("", "_blank");
+    try {
+      const rows = await services.contract.getSignatures(contractId);
+      setDigital(rows);
+      const row = rows.find((r) => r.id === id);
+      if (row && tab) tab.location.href = row.documentUrl;
+      else tab?.close();
+    } catch {
+      tab?.close();
+    }
+  };
   const signedAt = formik.values.signedAt || "";
   const signed = !!signedAt;
 
@@ -73,6 +99,28 @@ const SignatureSection = ({ formik, locked = false, onChangeSigned }) => {
         </div>
       ) : (
         <p className="contract-page__sign-hint">{c(locked ? "hintClosed" : "hint")}</p>
+      )}
+
+      {digital.length > 0 && (
+        <div className="contract-page__sign-digital">
+          <h4>{c("digitalTitle")}</h4>
+          <ul>
+            {digital.map((row) => (
+              <li key={row.id}>
+                <div>
+                  <strong>{t(`reservations.contract.print.${row.docType}.tab`)}</strong>
+                  <span>
+                    {row.signerName} · {moment(row.signedAt).format("DD.MM.YYYY HH:mm")}
+                    {row.collectedByName ? ` · ${c("collectedBy", { name: row.collectedByName })}` : ""}
+                  </span>
+                </div>
+                <button type="button" className="btn btn-sm btn-outline-secondary" onClick={() => openDocument(row.id)}>
+                  {c("openDocument")}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
     </section>
   );

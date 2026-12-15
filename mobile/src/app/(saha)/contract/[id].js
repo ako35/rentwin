@@ -202,6 +202,13 @@ export default function ContractScreen() {
                   {!!contract.customerNote && <Note label="Müşteri notu" text={contract.customerNote} />}
                 </View>
               )}
+
+              {contract.status !== "CANCELLED" && (
+                <SignCard
+                  contract={contract}
+                  onOpen={() => router.push({ pathname: "/sign/[id]", params: { id: contractId } })}
+                />
+              )}
             </>
           )
         )}
@@ -269,6 +276,47 @@ function CustomerCard({ customer, drivers }) {
           ))}
         </View>
       )}
+    </View>
+  );
+}
+
+// The three printed documents the customer signs on the phone (web /imza).
+const SIGN_DOCS = [
+  { key: "sozlesme", label: "Genel Sözleşme" },
+  { key: "ek1", label: "Ek-1" },
+  { key: "tutanak", label: "Tutanak" },
+];
+
+function SignCard({ contract, onOpen }) {
+  const signed = new Set((contract.signatures || []).map((s) => s.docType));
+  const all = SIGN_DOCS.every((d) => signed.has(d.key));
+  return (
+    <View style={styles.card}>
+      <View style={styles.stageHead}>
+        <Text style={styles.stageTitle}>Müşteri İmzası</Text>
+        <View style={[styles.chip, styles[`chip_${contract.signedAt ? "done" : "waiting"}`]]}>
+          <Text style={[styles.chipText, styles[`chipText_${contract.signedAt ? "done" : "waiting"}`]]}>
+            {contract.signedAt ? "İmzalandı" : "İmzalanmadı"}
+          </Text>
+        </View>
+      </View>
+      <View style={styles.signDocs}>
+        {SIGN_DOCS.map((d) => (
+          <Text key={d.key} style={[styles.signDoc, signed.has(d.key) && styles.signDocDone]}>
+            {signed.has(d.key) ? "✓ " : "○ "}
+            {d.label}
+          </Text>
+        ))}
+      </View>
+      <Pressable
+        onPress={onOpen}
+        style={[styles.stageButton, all && styles.stageButtonSecondary]}
+        accessibilityRole="button"
+      >
+        <Text style={[styles.stageButtonText, all && styles.stageButtonTextSecondary]}>
+          {signed.size === 0 ? "Sözleşmeleri imzalat" : all ? "İmzaları gör / yeniden imzalat" : "Kalan belgeleri imzalat"}
+        </Text>
+      </Pressable>
     </View>
   );
 }
@@ -480,6 +528,9 @@ const styles = StyleSheet.create({
   },
   stageButtonSecondary: { backgroundColor: COLORS.greenSoft },
   closeButton: { backgroundColor: COLORS.ink, marginTop: 10 },
+  signDocs: { flexDirection: "row", flexWrap: "wrap", gap: 12, marginTop: 12 },
+  signDoc: { color: COLORS.muted, fontSize: 13, fontWeight: "700" },
+  signDocDone: { color: COLORS.green },
   buttonDisabled: { opacity: 0.6 },
   closedNote: { color: COLORS.green, fontSize: 13, fontWeight: "800", marginTop: 10, textAlign: "center" },
   closeHint: { color: COLORS.muted, fontSize: 12, marginTop: 8, textAlign: "center" },

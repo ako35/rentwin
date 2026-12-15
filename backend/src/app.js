@@ -19,6 +19,7 @@ const contractsRoutes = require("./modules/contracts/contracts.routes");
 const contractRecordsRoutes = require("./modules/contract-records/contract-records.routes");
 const contractPhotosRoutes = require("./modules/contract-photos/contract-photos.routes");
 const fieldRoutes = require("./modules/field/field.routes");
+const contractSignatureRoutes = require("./modules/contract-signatures/contract-signatures.routes");
 const contactMessagesRoutes = require("./modules/contact-messages/contact-messages.routes");
 const excelRoutes = require("./modules/excel/excel.routes");
 const branchesRoutes = require("./modules/branches/branches.routes");
@@ -69,7 +70,8 @@ app.use(
       return callback(new HttpError(403, "Origin not allowed."));
     },
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
+    // x-sign-token: the customer signing page (/imza), see contract-signatures.
+    allowedHeaders: ["Content-Type", "Authorization", "x-sign-token"],
   })
 );
 
@@ -103,6 +105,7 @@ api.use(contractsRoutes);
 api.use(contractPhotosRoutes);
 api.use(contractRecordsRoutes);
 api.use(fieldRoutes);
+api.use(contractSignatureRoutes);
 api.use(contactMessagesRoutes);
 api.use(excelRoutes);
 api.use(branchesRoutes);

@@ -31,6 +31,7 @@ const purgeVehicle = async (vehicleId) => {
       select: {
         photos: { select: { pathname: true } },
         invoices: { select: { pdfPathname: true } },
+        signatures: { select: { signaturePathname: true, documentPathname: true } },
       },
     }),
     prisma.vehicleDocument.findMany({ where: { vehicleId }, select: { pathname: true } }),
@@ -61,6 +62,7 @@ const purgeVehicle = async (vehicleId) => {
     ...contractsWithFiles.flatMap((contract) => [
       ...contract.photos.map((photo) => photo.pathname),
       ...contract.invoices.map((invoice) => invoice.pdfPathname),
+      ...(contract.signatures || []).flatMap((sig) => [sig.signaturePathname, sig.documentPathname]),
     ]),
     ...vehicleDocuments.map((document) => document.pathname),
   ].filter(Boolean);

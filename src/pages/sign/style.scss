@@ -1,0 +1,213 @@
+@use '../../styles/variables' as v;
+
+// Customer signing page (/imza) — phone-first, shown inside the Saha app.
+.sign-page {
+  min-height: 100vh;
+  background: v.$color3_5;
+  padding-bottom: 9rem;
+  color: #0f172a;
+
+  &--message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+    font-size: 1rem;
+  }
+
+  &__head {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.7rem 1rem;
+    background: #fff;
+    border-bottom: 1px solid v.$color3;
+
+    strong { display: block; font-size: 1rem; }
+    span { font-size: 0.8rem; color: #64748b; }
+  }
+
+  &__lang {
+    display: flex;
+    gap: 0.3rem;
+
+    button {
+      border: 1px solid v.$color3;
+      background: #fff;
+      border-radius: 6px;
+      padding: 0.25rem 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+
+      &.is-active { background: v.$color1; border-color: v.$color1; color: #fff; }
+    }
+  }
+
+  &__tabs {
+    display: flex;
+    gap: 0.4rem;
+    padding: 0.75rem 1rem 0;
+    overflow-x: auto;
+
+    button {
+      flex: 1 0 auto;
+      border: 1px solid v.$color3;
+      background: #fff;
+      border-radius: 999px;
+      padding: 0.45rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      white-space: nowrap;
+
+      &.is-active { background: v.$color1; border-color: v.$color1; color: #fff; }
+    }
+  }
+
+  &__progress {
+    margin: 0.5rem 1rem 0;
+    font-size: 0.8rem;
+    color: #64748b;
+  }
+
+  // On a phone the sheet reflows to the screen width (max-width: 100%).
+  &__sheet {
+    margin: 0.75rem auto;
+    padding: 6mm 5mm;
+  }
+
+  // Fixed A4 width, out of view — html2canvas photographs this copy.
+  &__capture {
+    position: absolute;
+    left: -10000px;
+    top: 0;
+    width: 210mm;
+
+    .cprint-sheet { margin: 0; box-shadow: none; }
+  }
+
+  &__bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 6;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+    background: #fff;
+    border-top: 1px solid v.$color3;
+    box-shadow: 0 -6px 18px rgba(15, 23, 42, 0.08);
+  }
+
+  &__hint { font-size: 0.8rem; color: #64748b; }
+  &__done { font-size: 0.85rem; font-weight: 700; color: v.$color2; }
+
+  &__actions {
+    display: flex;
+    gap: 0.5rem;
+
+    .sign-btn { flex: 1; }
+  }
+}
+
+.sign-btn {
+  border: 1px solid v.$color1;
+  background: v.$color1;
+  color: #fff;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  &:disabled { opacity: 0.5; }
+
+  &--ghost {
+    background: #fff;
+    color: #0f172a;
+    border-color: v.$color3;
+  }
+}
+
+.sign-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.45);
+
+  &__card {
+    width: 100%;
+    max-width: 640px;
+    background: #fff;
+    border-radius: 16px 16px 0 0;
+    padding: 1rem 1rem calc(1rem + env(safe-area-inset-bottom));
+
+    h2 { font-size: 1.05rem; font-weight: 800; margin: 0 0 0.75rem; }
+  }
+
+  &__field {
+    display: block;
+    margin-bottom: 0.6rem;
+
+    span { display: block; font-size: 0.8rem; color: #64748b; margin-bottom: 0.2rem; }
+
+    input {
+      width: 100%;
+      border: 1px solid v.$color3;
+      border-radius: 8px;
+      padding: 0.6rem 0.7rem;
+      font-size: 1rem;
+    }
+  }
+
+  &__pad {
+    position: relative;
+    margin-bottom: 0.6rem;
+  }
+
+  &__pad-hint {
+    position: absolute;
+    left: 0.7rem;
+    bottom: 0.4rem;
+    font-size: 0.72rem;
+    color: #94a3b8;
+    pointer-events: none;
+  }
+
+  &__agree {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+
+    input { width: 1.2rem; height: 1.2rem; margin-top: 0.1rem; flex: none; }
+  }
+
+  &__error { color: #b42318; font-size: 0.85rem; margin: 0 0 0.6rem; }
+
+  &__actions {
+    display: flex;
+    gap: 0.5rem;
+
+    .sign-btn { flex: 1; padding: 0.7rem 0.5rem; }
+  }
+}
+
+.sign-pad {
+  display: block;
+  width: 100%;
+  height: 200px;
+  border: 1.5px dashed #94a3b8;
+  border-radius: 10px;
+  background: #fff;
+  touch-action: none;
+}

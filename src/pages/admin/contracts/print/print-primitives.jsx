@@ -86,3 +86,15 @@ export const Signatures = ({ leftLabel, rightLabel }) => (
     </div>
   </section>
 );
+
+// The customer's digital signature (signing page /imza), drawn in the lessee
+// box. Spans, not divs: .tut-sign frames every nested div.
+export const SignedMark = ({ signature }) =>
+  signature ? (
+    <span className="cprint-signed">
+      <img className="cprint-signed__img" src={signature.src} alt="" />
+      <span className="cprint-signed__meta">
+        {signature.name} · {signature.at}
+      </span>
+    </span>
+  ) : null;

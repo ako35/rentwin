@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { constants } from "../../../../constants";
-import { CompanyHeader } from "./print-primitives";
+import { CompanyHeader, SignedMark } from "./print-primitives";
 
 const { website } = constants;
 
@@ -26,7 +26,7 @@ const Article = ({ title, body }) => (
   </section>
 );
 
-const GenelSozlesme = ({ data, p }) => {
+const GenelSozlesme = ({ data, p, signature }) => {
   const { t } = useTranslation("admin");
   const s = (key, opts) => t(`reservations.contract.print.sozlesme.${key}`, opts);
 
@@ -190,7 +190,8 @@ const GenelSozlesme = ({ data, p }) => {
         <div>
           <span>{s("signLessee")}</span>
           <span className="cprint-legal__sign-name">{data.customerName}</span>
-          <div className="cprint-sign__line" />
+          <SignedMark signature={signature} />
+          <div className={`cprint-sign__line${signature ? " cprint-sign__line--signed" : ""}`} />
           <span className="cprint-legal__sign-foot">{s("signStamp")}</span>
         </div>
       </section>

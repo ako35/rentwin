@@ -1,5 +1,6 @@
 import { constants } from "../../../../constants";
 import VehicleDiagram from "./VehicleDiagram";
+import { SignedMark } from "./print-primitives";
 
 const { website } = constants;
 
@@ -13,7 +14,7 @@ const Cell = ({ label, value }) => (
 // Araç Teslim/İade Tutanağı: a denser one-page layout with a delivery/return
 // state table, a blank damage diagram and an equipment checklist for staff to
 // fill in by hand at the counter.
-const Tutanak = ({ data, p }) => {
+const Tutanak = ({ data, p, signature }) => {
   const k = (key) => p(`tutanak.${key}`);
   const equipment = k("equipmentList").split("|");
 
@@ -126,6 +127,7 @@ const Tutanak = ({ data, p }) => {
         </div>
         <div>
           <span>{k("signReceive")}</span>
+          <SignedMark signature={signature} />
         </div>
       </div>
     </div>

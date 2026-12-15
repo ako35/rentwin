@@ -14,6 +14,7 @@ export default function SahaLayout() {
       <Stack.Screen name="contract/[id]" options={{ title: "Kontrat" }} />
       <Stack.Screen name="capture/[id]" options={{ title: "Fotoğraflar" }} />
       <Stack.Screen name="map" options={{ title: "Filo Haritası" }} />
+      <Stack.Screen name="sign/[id]" options={{ title: "Müşteri İmzası" }} />
     </Stack>
   );
 }

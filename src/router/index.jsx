@@ -59,6 +59,11 @@ const AdminRentalLocationsPage = lazy(() => import("../pages/admin/rental-locati
 const AdminContractsPage = lazy(() => import("../pages/admin/contracts/page"));
 const AdminContractDetailsPage = lazy(() => import("../pages/admin/contracts/details/page"));
 const AdminContractPrintPage = lazy(() => import("../pages/admin/contracts/print/page"));
+// Customer signing page (opened by the Saha app); needs the admin namespace
+// for the printed documents' texts.
+const ContractSignPage = lazy(() =>
+  Promise.all([import("../pages/sign/page"), loadAdminTranslations()]).then(([page]) => page)
+);
 const AdminReservationsPage = lazy(() => import("../pages/admin/reservations/page"));
 const AdminReservationFormPage = lazy(() => import("../pages/admin/reservations/form/page"));
 const AdminReviewsPage = lazy(() => import("../pages/admin/reviews/page"));
@@ -228,6 +233,8 @@ const router = createBrowserRouter([
       },
     ],
   },
+  // Customer signing page — standalone, no layout, token in the URL fragment.
+  { path: "/imza", element: lazyRoute(<ContractSignPage />) },
   // ERROR ROUTES
   { path: "/forbidden", element: <ErrorPage /> },
   { path: "*", element: <ErrorPage /> },

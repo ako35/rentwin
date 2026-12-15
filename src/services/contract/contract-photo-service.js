@@ -17,3 +17,10 @@ export const deleteContractPhoto = async (id) => {
   const response = await axios.delete(`${API_URL}/contracts/admin/photos/${id}/auth`, services.authHeader());
   return response.data;
 };
+
+// Digital signatures collected in the Saha app (signing page /imza): rows with
+// short-lived (5 min) documentUrl / signatureUrl.
+export const getContractSignatures = async (contractId) => {
+  const response = await axios.get(`${API_URL}/contracts/admin/${contractId}/signatures/auth`, services.authHeader());
+  return response.data;
+};

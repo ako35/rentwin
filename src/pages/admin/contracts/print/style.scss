@@ -187,6 +187,16 @@
 
   span { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.03em; color: #333; }
   &__line { margin-top: 14mm; border-top: 1px solid #000; }
+  &__line--signed { margin-top: 0; }
+}
+
+/* Digital signature (signing page /imza) in the lessee box */
+.cprint-signed {
+  display: block;
+  text-align: center;
+
+  &__img { display: block; height: 14mm; max-width: 100%; margin: 0 auto; object-fit: contain; }
+  .cprint-signed__meta { display: block; font-size: 7.5px; text-transform: none; letter-spacing: 0; color: #333; }
 }
 
 /* ---- Tutanak: single A4 page, compact ---- */

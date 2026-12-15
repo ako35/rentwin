@@ -66,3 +66,21 @@
     color: v.$color5_3;
   }
 }
+
+// Digitally signed documents (Saha app /imza) under the switch.
+.contract-page__sign-digital {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid v.$color3;
+
+  h4 { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; margin: 0 0 0.5rem; }
+  ul { list-style: none; margin: 0; padding: 0; }
+
+  li {
+    @include m.flexbox(row, space-between, center, 0.6rem);
+    padding: 0.4rem 0;
+
+    strong { display: block; font-size: 0.85rem; }
+    span { font-size: 0.78rem; color: #64748b; }
+  }
+}
