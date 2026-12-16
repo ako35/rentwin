@@ -105,6 +105,8 @@ const printContract = (c) => ({
   deposit: c.deposit,
   damageDeductible: c.damageDeductible,
   extensions: (c.extensions || []).map((e) => ({ previousDropOff: e.previousDropOff })),
+  // Latest mid-contract swap only: the documents start from its date.
+  vehicleChanges: (c.vehicleChanges || []).slice(0, 1).map((v) => ({ changeDate: v.changeDate })),
   drivers: (c.drivers || []).map((d) => ({
     firstName: d.firstName,
     lastName: d.lastName,
@@ -149,6 +151,7 @@ const getSignContract = asyncHandler(async (req, res) => {
       car: true,
       user: true,
       extensions: { orderBy: { createdAt: "desc" } },
+      vehicleChanges: { orderBy: { changeDate: "desc" }, take: 1, select: { changeDate: true } },
       drivers: { orderBy: { createdAt: "asc" } },
       signatures: { orderBy: { createdAt: "asc" } },
     },

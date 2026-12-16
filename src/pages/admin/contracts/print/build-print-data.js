@@ -25,19 +25,29 @@ export const buildPrintData = (c, p, tc) => {
   const car = c.car || {};
   const isMonthly = c.rentalType === "MONTHLY";
   const vatRate = c.vatRate ?? 20;
-  const extensions = c.extensions || [];
   const utcDay = (v) => moment.utc(v).format("YYYY-MM-DD");
+  // After a mid-contract vehicle swap the documents are the new car's
+  // contract: they start at the latest swap date, not the original pick-up.
+  const lastChange = (c.vehicleChanges || [])
+    .map((v) => v.changeDate)
+    .filter(Boolean)
+    .sort((a, b) => moment(b).diff(moment(a)))[0];
+  const start = lastChange || c.pickUpTime;
+  // Extensions made before the swap are already part of the new car's term.
+  const extensions = (c.extensions || []).filter(
+    (e) => !lastChange || moment(e.previousDropOff).isAfter(moment(lastChange))
+  );
   const rentalDays = Math.max(
     1,
-    Math.ceil(moment(c.dropOffTime).diff(moment(c.pickUpTime), "hours") / 24)
+    Math.ceil(moment(c.dropOffTime).diff(moment(start), "hours") / 24)
   );
   // Base rental window = pick-up -> drop-off before the first extension.
   const baseEnd = extensions.length
     ? extensions.map((e) => utcDay(e.previousDropOff)).sort()[0]
     : utcDay(c.dropOffTime);
-  const baseTerm = computeRentalTerm({ pickUpDate: utcDay(c.pickUpTime), dropOffDate: baseEnd });
+  const baseTerm = computeRentalTerm({ pickUpDate: utcDay(start), dropOffDate: baseEnd });
   const fullTermObj = computeRentalTerm({
-    pickUpDate: utcDay(c.pickUpTime),
+    pickUpDate: utcDay(start),
     dropOffDate: utcDay(c.dropOffTime),
   });
   const termLabel = (months, days, fallbackDays) =>
@@ -80,7 +90,7 @@ export const buildPrintData = (c, p, tc) => {
     color: car.color || "—",
     chassisNo: car.chassisNo || "—",
     bodyType: car.bodyType || "BINEK",
-    pickUp: fmtDateTime(c.pickUpTime),
+    pickUp: fmtDateTime(start),
     dropOff: fmtDateTime(c.dropOffTime),
     pickUpLocation: c.pickUpLocation || "—",
     dropOffLocation: c.dropOffLocation || "—",
@@ -89,8 +99,8 @@ export const buildPrintData = (c, p, tc) => {
     kbs: c.kbsNotifiedAt ? fmtDate(c.kbsNotifiedAt) : p("tutanak.kbsNotYet"),
     // Genel Sözleşme / Ek-1 — values pulled straight from the contract so the
     // legal clauses and the financial form always match what was agreed.
-    contractDate: fmtDate(c.pickUpTime),
-    pickUpDate: fmtDate(c.pickUpTime),
+    contractDate: fmtDate(start),
+    pickUpDate: fmtDate(start),
     dropOffDate: fmtDate(c.dropOffTime),
     lessorCompany: c.lessorCompany || null,
     rentalDays,
