@@ -33,19 +33,10 @@ export const buildPrintData = (c, p, tc) => {
     .filter(Boolean)
     .sort((a, b) => moment(b).diff(moment(a)))[0];
   const start = lastChange || c.pickUpTime;
-  // Extensions made before the swap are already part of the new car's term.
-  const extensions = (c.extensions || []).filter(
-    (e) => !lastChange || moment(e.previousDropOff).isAfter(moment(lastChange))
-  );
   const rentalDays = Math.max(
     1,
     Math.ceil(moment(c.dropOffTime).diff(moment(start), "hours") / 24)
   );
-  // Base rental window = pick-up -> drop-off before the first extension.
-  const baseEnd = extensions.length
-    ? extensions.map((e) => utcDay(e.previousDropOff)).sort()[0]
-    : utcDay(c.dropOffTime);
-  const baseTerm = computeRentalTerm({ pickUpDate: utcDay(start), dropOffDate: baseEnd });
   const fullTermObj = computeRentalTerm({
     pickUpDate: utcDay(start),
     dropOffDate: utcDay(c.dropOffTime),
@@ -58,13 +49,12 @@ export const buildPrintData = (c, p, tc) => {
   const fullTerm = isMonthly
     ? termLabel(fullTermObj.months, fullTermObj.days, rentalDays)
     : `${rentalDays} ${p("ek1.termDay")}`;
-  // Base rental figures for the Ek-1 rent line (monthly = net + VAT + gross).
+  // Ek-1 rent line: a monthly contract prints the agreed monthly rent
+  // (net + VAT + gross), whatever the term; a daily one prints the daily
+  // price times the days.
   const round2 = (n) => Math.round(n * 100) / 100;
   const baseNet = isMonthly
-    ? round2(
-        baseTerm.months * (c.monthlyPrice || 0) +
-          baseTerm.days * round2((c.monthlyPrice || 0) / 30)
-      )
+    ? round2(c.monthlyPrice || 0)
     : round2((c.dailyPrice || 0) * rentalDays);
   const baseVat = isMonthly ? round2(baseNet * (vatRate / 100)) : 0;
   const baseGross = round2(baseNet + baseVat);
