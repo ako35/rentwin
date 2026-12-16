@@ -97,6 +97,7 @@ export default function AdminLayout() {
         {/* Tab bar'da gizli ekranlar — buradaki her rota tanımlı olmalı, yoksa
             expo-router onu ayrı bir sekme olarak gösterir. */}
         <Tabs.Screen name="contracts/[id]" options={hidden("Kontrat Detayı")} />
+        <Tabs.Screen name="contracts/sign/[id]" options={hidden("Müşteri İmzası")} />
         <Tabs.Screen name="vehicles/[id]" options={hidden("Araç Detayı")} />
         <Tabs.Screen name="vehicles/new" options={hidden("Yeni Araç")} />
         <Tabs.Screen name="vehicles/edit/[id]" options={hidden("Aracı Düzenle")} />

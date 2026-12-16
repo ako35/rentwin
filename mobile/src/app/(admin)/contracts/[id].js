@@ -495,6 +495,15 @@ export default function ContractDetailScreen() {
         {c.status !== "CANCELLED" && (
           <SectionCard title="Kontroller">
             <CheckRow label="İmza" done={!!c.signedAt} doneText={wallDate(c.signedAt)} pendingText="İmza bekliyor" />
+            <Pressable
+              onPress={() => router.push(`/(admin)/contracts/sign/${c.id}`)}
+              style={styles.signButton}
+              accessibilityRole="button"
+            >
+              <Text style={styles.signButtonText}>
+                {c.signedAt ? "✍️  Müşteri imzası · belgeler / yeniden imzalat" : "✍️  Müşteriye sözleşmeleri imzalat"}
+              </Text>
+            </Pressable>
             <CheckRow
               label="KABİS"
               done={!!c.kbsNotifiedAt}
@@ -698,6 +707,16 @@ const styles = StyleSheet.create({
   checkLabel: { fontSize: 13, color: COLORS.muted },
   checkPill:  { borderRadius: 8, paddingHorizontal: 9, paddingVertical: 4 },
   checkText:  { fontSize: 12, fontWeight: "700" },
+  signButton: {
+    backgroundColor: COLORS.green,
+    borderRadius: 12,
+    paddingVertical: 12,
+    paddingHorizontal: 14,
+    alignItems: "center",
+    marginTop: 6,
+    marginBottom: 10,
+  },
+  signButtonText: { color: "#fff", fontSize: 14, fontWeight: "800" },
   checkNote:  { fontSize: 11, color: COLORS.subtle, marginTop: 6 },
 
   muted:    { color: COLORS.muted, fontSize: 13, fontStyle: "italic" },
