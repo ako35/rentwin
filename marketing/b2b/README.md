@@ -398,3 +398,4 @@ Gönderim kaydı:
 **Dosyalar (depoda değil):** `C:\temp\rentwin-genis\`: `plan.json`, `Izmir-OSB-Firmalar.xlsx`, `sablon.cjs`, `topla.cjs`, `temizle.cjs`, `siteden.cjs`, `plan.cjs`, `gonder-list.cjs`, `mark.cjs`, `dislama.json`, `elenenler.json`.
 
 Gönderim kaydı:
+- **17 Aralık (1. gün):** Sahibinin onayıyla 130 e-posta gönderildi; hepsi Çiğli, 70 büyük ve 60 KOBİ. Partiler: 14:52–14:57 43, 16:00–16:05 43, 17:09–17:14 44. Hepsi Gönderilenler'de doğrulandı, Taslaklar'a düşen olmadı. Aynı gün 7 geri dönüş (%5,4) oldu: 3 adres yok ya da reddedildi, 1 alan adı yok, 2 Microsoft 365 grubu dışarıdan posta almıyor, 1 posta kutusu dolu. Kara liste uyarısı yok. Gelen 1 otomatik yanıta cevap verilmedi. Kalan 650.
