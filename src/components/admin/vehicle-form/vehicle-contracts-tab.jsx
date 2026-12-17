@@ -41,8 +41,11 @@ const VehicleContractsTab = ({ vehicleId }) => {
     : rows;
 
   // Earnings of the visible rows (the selected month, or all). Cancelled
-  // contracts never earned anything, so they stay out of the total.
-  const earningRows = visibleRows.filter((r) => r.status !== "CANCELLED");
+  // contracts never earned anything, so they stay out of the total. Contracts
+  // this vehicle was swapped out of count for the car they moved to.
+  const earningRows = visibleRows.filter((r) => r.status !== "CANCELLED" && r.current !== false);
+  const hasSwapped = rows.some((r) => r.current === false);
+  const fmtDate = (v) => utils.functions.getDateUTC(v);
   const earnings = earningRows.reduce((sum, r) => sum + Number(r.totalPrice || 0), 0);
   const monthLabel = month
     ? new Date(`${month}-01T00:00:00`).toLocaleDateString(i18n.language, { month: "long", year: "numeric" })
@@ -110,11 +113,23 @@ const VehicleContractsTab = ({ vehicleId }) => {
               className="vehicle-records-panel__row--clickable"
               onClick={() => navigate(`${routes.adminContracts}/${r.id}`)}
             >
-              <td>{r.contractNo || "—"}</td>
+              <td>
+                {r.contractNo || "—"}
+                {(r.swappedOut || []).map((p, i) => (
+                  <div key={i} className="vehicle-records-panel__swap">
+                    <span className="vehicle-records-panel__badge vehicle-records-panel__badge--swapped">
+                      {c("swappedOut", { plate: p.newCarPlate || "—", date: fmtDate(p.to) })}
+                    </span>
+                    <small className="text-muted d-block">
+                      {c("swappedPeriod", { from: fmtDate(p.from), to: fmtDate(p.to) })}
+                    </small>
+                  </div>
+                ))}
+              </td>
               <td>{r.customerName || "—"}</td>
               <td>{utils.functions.getDateUTC(r.pickUpTime)}</td>
               <td>{utils.functions.getDateUTC(r.returnedAt || r.dropOffTime)}</td>
-              <td className="text-end">{money(r.totalPrice)}</td>
+              <td className={`text-end${r.current === false ? " text-muted" : ""}`}>{money(r.totalPrice)}</td>
               <td>
                 <span className={`vehicle-records-panel__badge vehicle-records-panel__badge--${(r.status || "").toLowerCase()}`}>
                   {tCommon(`options.contractStatus.${r.status}`)}
@@ -133,6 +148,13 @@ const VehicleContractsTab = ({ vehicleId }) => {
               <td className="text-end">{money(earnings)} TL</td>
               <td />
             </tr>
+            {hasSwapped && (
+              <tr>
+                <td colSpan={6} className="text-muted small">
+                  {c("swappedNote")}
+                </td>
+              </tr>
+            )}
           </tfoot>
         )}
       </Table>

@@ -322,6 +322,11 @@ $breakpointxl: 1200px;
     &--created { background: #d6e6fb; color: #1b5aa8; }
     &--done { background: #d6f2df; color: #1c7a3e; }
     &--cancelled { background: #f7d9d9; color: #a52626; }
+    &--swapped { background: #fdecc8; color: #8a5a00; font-weight: 600; }
+  }
+
+  &__swap {
+    margin-top: 0.2rem;
   }
 }
 

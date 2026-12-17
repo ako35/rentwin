@@ -214,7 +214,10 @@
       "emptyMonth": "No contracts for this vehicle in the selected month.",
       "total": "Total earnings",
       "monthTotal": "{{month}} earnings",
-      "contractCount": "{{n}} contracts (cancellations excluded)"
+      "contractCount": "{{n}} contracts (cancellations excluded)",
+      "swappedOut": "Vehicle changed → {{plate}}, {{date}}",
+      "swappedPeriod": "With this vehicle: {{from}} – {{to}}",
+      "swappedNote": "Contracts moved to another vehicle by a vehicle change are listed but not counted in earnings."
     },
     "documentsTab": {
       "title": "Vehicle Documents",

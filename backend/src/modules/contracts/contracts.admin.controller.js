@@ -23,6 +23,7 @@ const { loadModelImageMap } = require("../vehicles/vehicles.shared");
 const { readSettings } = require("../settings/settings.controller");
 const { kbsSwapPending } = require("./kbs");
 const { noteManualKm } = require("../telematics/telematics.sync");
+const { swappedOutPeriods } = require("./vehicle-usage");
 
 const RETURN_CHARGE_CATEGORIES = [
   "KM_EXCESS",
@@ -176,13 +177,20 @@ const getContractsByUser = asyncHandler(async (req, res) => {
 
 // Full rental history for one vehicle — every contract ever opened against
 // it, open or closed, newest first. Shown on the vehicle detail page.
+// Includes contracts this vehicle was swapped out of mid-rental (it appears as
+// previousCarId of a vehicle change); those rows carry `swappedOut` with the
+// stretch the vehicle covered. History only: the contract still belongs to its
+// current car for availability, earnings and km.
 const getContractsByVehicle = asyncHandler(async (req, res) => {
   const { vehicleId } = req.params;
   const contracts = await prisma.contract.findMany({
-    where: { carId: vehicleId },
+    where: {
+      OR: [{ carId: vehicleId }, { vehicleChanges: { some: { previousCarId: vehicleId } } }],
+    },
     orderBy: { pickUpTime: "desc" },
     select: {
       id: true,
+      carId: true,
       contractNo: true,
       status: true,
       pickUpTime: true,
@@ -191,6 +199,9 @@ const getContractsByVehicle = asyncHandler(async (req, res) => {
       totalPrice: true,
       user: { select: { firstName: true, lastName: true, companyTitle: true } },
       corporate: { select: { title: true } },
+      vehicleChanges: {
+        select: { changeDate: true, previousCarId: true, newCarId: true, newCarLabel: true },
+      },
     },
   });
   res.json(
@@ -202,6 +213,9 @@ const getContractsByVehicle = asyncHandler(async (req, res) => {
       dropOffTime: c.dropOffTime,
       returnedAt: c.returnedAt,
       totalPrice: c.totalPrice,
+      // Still on this car now (false = it was swapped to another car).
+      current: c.carId === vehicleId,
+      swappedOut: swappedOutPeriods(c, c.vehicleChanges, vehicleId),
       customerName:
         c.corporate?.title ||
         c.user?.companyTitle ||

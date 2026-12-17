@@ -214,7 +214,10 @@
       "emptyMonth": "Seçilen ayda bu araca ait kontrat yok.",
       "total": "Toplam kazanç",
       "monthTotal": "{{month}} kazancı",
-      "contractCount": "{{n}} kontrat (iptaller hariç)"
+      "contractCount": "{{n}} kontrat (iptaller hariç)",
+      "swappedOut": "Araç değişti → {{plate}}, {{date}}",
+      "swappedPeriod": "Bu araçla: {{from}} – {{to}}",
+      "swappedNote": "Araç değişikliğiyle başka araca geçen kontratlar listede görünür, kazanç toplamına dahil edilmez."
     },
     "documentsTab": {
       "title": "Araç Evrakları",
