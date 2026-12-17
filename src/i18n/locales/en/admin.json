@@ -17,7 +17,7 @@
       "generic": "Gemini couldn't read the document. Please try again.",
       "notDetected": "The uploaded file was not recognized as the expected document type. Select the correct document and a clear image.",
       "tooLarge": "The file is too large or unsupported. Upload a JPG, PNG, or PDF up to 4 MB.",
-      "config": "The Gemini API key or project access is not configured on the server.",
+      "config": "Gemini rejected the request: the API key is invalid or the Google project's billing account is inactive (AI Studio → Projects → Manage billing).",
       "billing": "The Gemini API project has no available credit. Check billing or credit settings.",
       "model": "The Gemini document model is unavailable. Check the server model setting.",
       "quota": "The Gemini API quota or rate limit was exceeded. Try again shortly.",

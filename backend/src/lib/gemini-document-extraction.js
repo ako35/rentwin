@@ -144,7 +144,11 @@ const createError = (code, message, upstreamStatus) => {
 const errorForStatus = (status) => {
   if (status === 400) return createError("AI_REQUEST", "Gemini belge okuma isteğini kabul etmedi.", status);
   if (status === 401 || status === 403) {
-    return createError("AI_CONFIG", "Gemini API anahtarı veya proje erişimi geçersiz.", status);
+    return createError(
+      "AI_CONFIG",
+      "Gemini API anahtarı reddedildi: anahtar geçersiz ya da Google projesinin faturalandırma hesabı kapalı (AI Studio → Projects → Manage billing).",
+      status
+    );
   }
   if (status === 402) return createError("AI_BILLING", "Gemini API projesinde kullanılabilir kredi yok.", status);
   if (status === 404) return createError("AI_MODEL", "Gemini belge modeli bulunamadı.", status);

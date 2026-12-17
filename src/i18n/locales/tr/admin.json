@@ -17,7 +17,7 @@
       "generic": "Belge Gemini ile okunamadı. Lütfen tekrar deneyin.",
       "notDetected": "Yüklenen dosya beklenen belge türü olarak tanınmadı. Lütfen doğru belgeyi ve net bir görüntüyü seçin.",
       "tooLarge": "Dosya çok büyük veya biçimi desteklenmiyor. En fazla 4 MB boyutunda JPG, PNG ya da PDF yükleyin.",
-      "config": "Gemini API anahtarı veya proje erişimi sunucuda yapılandırılmamış.",
+      "config": "Gemini isteği reddetti: API anahtarı geçersiz ya da Google projesinin faturalandırma hesabı kapalı (AI Studio → Projects → Manage billing).",
       "billing": "Gemini API projesinde kullanılabilir kredi yok. Faturalandırma/kredi ayarını kontrol edin.",
       "model": "Gemini belge okuma modeli kullanılamıyor. Sunucu model ayarını kontrol edin.",
       "quota": "Gemini API kullanım kotası veya hız sınırı aşıldı. Biraz sonra tekrar deneyin.",
