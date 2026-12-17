@@ -21,8 +21,9 @@ Yönetim: business.google.com/locations → Rentwin satırında "Yayın oluştur
 | # | Tarih | Tür | Konu | Görsel | Düğme | Durum |
 |---|---|---|---|---|---|---|
 | 1 | 12 Kas 2026 | Güncelleme | Tanıtım | `01-tanitim.png` | Rezervasyon yap → /vehicles | Yayında |
-| 2 | 21 Kas 2026 | Güncelleme | Skoda Octavia | `skoda-octavia-gece-cami.jpg` (gerçek çekim) | Daha fazla bilgi → /vehicles | İncelemede (Google onayladı; UTM eklenince yeniden incelemeye girdi) |
+| 2 | 21 Kas 2026 | Güncelleme | Skoda Octavia | `skoda-octavia-gece-cami.jpg` (gerçek çekim) | Daha fazla bilgi → /vehicles | Yayında (17 Ara'da yayın listesinde "Yayınlanma tarihi: 3 hafta önce") |
 | 3 | 13 Ara 2026 | Güncelleme | Ticari araç kiralama | `ticari-transit-cift-kabin-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /ticari-arac-kiralama | Yayında (yayın listesinde görünüyor, ret yok) |
+| 4 | 17 Ara 2026 | Güncelleme | Aylık (uzun dönem) kiralama | `uzun-donem-fiat-egea-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /uzun-donem-arac-kiralama | İncelemede ("Beklemede"; Google: "Yayın, inceleme için gönderildi") |
 
 ### 1. Tanıtım (Güncelleme) · `gorseller/01-tanitim.png`
 
@@ -74,12 +75,33 @@ Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/ticari-arac-kiralama?ut
 
 Yayından sonra Google'ın "Duyuruyu kopyala" önerisi (Kaya Temizlik, WebWheel) "Atla" ile geçildi.
 
+### 4. Aylık (uzun dönem) kiralama (Güncelleme) · `gorseller/uzun-donem-fiat-egea-gercek.jpg`
+
+Sahibinin 3 Aralık'ta gönderdiği Fiat Egea fotoğrafının (`gercek-2026-12-03/fiat-egea-on-capraz.jpg`, plaka bulanık) 1200×900 kırpımı; arka plandaki küçük yayalar ve binadaki başka bir firmanın tabelası kırpıldı. Bilgiler 17 Aralık'ta canlı /uzun-donem-arac-kiralama sayfasından doğrulandı (aylık başlangıç artık 40.000 TL + KDV, Fiorino). Teklif türü kullanılmadı: kampanyalar sayfasındaki Otomatik Egea kampanyasının tarih aralığı yok, MyVista indirimi yalnızca o firmalara özel. Sahibi metni ve görseli 17 Aralık'ta sohbette onayladı.
+
+```
+Aliağa'da aylık araç kiralama 🗓️
+
+Bir proje süresince, sezon boyunca ya da yeni aracınızı beklerken araç satın almak yerine aylık kiralayın. Fiat Egea gibi binek araçlardan Transit Çift Kabin kamyonete kadar araçlarımızı aylık 40.000 TL + KDV'den başlayan fiyatlarla kiralayabilirsiniz.
+
+• Peşinat ve ikinci el değer kaybı derdi yok
+• Periyodik bakım ve muayene takibi bizde
+• Depozito yok; kurumsal kiralamada şirket ünvanına fatura
+• Süre dolmadan haber vererek uzatma
+
+Aylık fiyatları karşılaştırmak için "Daha fazla bilgi" düğmesine dokunun.
+```
+
+Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/uzun-donem-arac-kiralama?utm_source=google&utm_medium=business_profile&utm_campaign=uzun-donem
+
+Yayından sonra Google'ın "Duyuruyu kopyala" önerisi (Kaya Temizlik, WebWheel) "Atla" ile geçildi.
+
 ## Sıradaki adaylar
 
 Facebook takvimindeki konular buraya uyarlanabilir (her biri için 1200×900 görsel gerekir):
 
 - ~~Ticari araç kiralama~~ (3. gönderi, 13 Ara)
-- Uzun dönem (aylık) kiralama → /uzun-donem-arac-kiralama
+- ~~Uzun dönem (aylık) kiralama~~ (4. gönderi, 17 Ara)
 - Havalimanı teslimi
 - Güncel kampanyalar (Teklif türünde, tarih aralığıyla) → /kampanyalar
 
@@ -141,7 +163,7 @@ Rakipler (Arama kutusu): **Aliağa Acar Araç kiralama - Rent a Car** 5,0 (8 yor
 | 3 | **Profil boşlukları:** ödeme seçenekleri, hizmet seçenekleri, "Online hizmet saatleri" (online rezervasyon 7/24), açılış tarihi. | Claude (onayla) | 17 Kas: "Kredi kartı kabul ediyor", "Gerçek mekanda hizmet sunuluyor" ve her gün 24 saat online hizmet saatleri eklendi (Google incelemesinde). Nakit/havale için ayrı seçenek yok. Açılış tarihi işletmeden bekleniyor. |
 | 4 | **Ürünler → Hizmetler:** 17 Kas'ta 10 model ürün olarak eklendi (`urunler/`), Google hepsini **"Taşıtlar" politikasıyla reddetti**: alışveriş kuralları motorlu taşıtların ürün olarak gösterilmesine izin vermiyor (kiralama dahil). İtiraz edilmedi. Aynı bilgi kurala uygun şekilde **Hizmetler**'e eklendi: "Binek araç kiralama" (6 model, günlük 2.500 / aylık 45.000 TL + KDV'den), "Minibüs ve yolcu vanı kiralama" (Jumpy SpaceTourer), "Kamyonet kiralama" (Transit Çift Kabin, Isuzu NPR3D). "Günlük kiralama"daki eski 2.750 TL, 2.500 TL'ye düzeltildi. | Claude (onayla) | Hizmetler yayında; reddedilen 10 ürün sahibinin onayıyla 17 Kas'ta panelden silindi (ürün listesi boş, görseller `urunler/` klasöründe duruyor) |
 | 5 | **Gerçek fotoğraflar:** ofis girişi ve tabela, ofis içi, araçlar (dış ve iç), teslim anı; en az 10, sonra her ay birkaç yeni fotoğraf. | İşletme çeker · Claude yükler | 3 Ara: 9 araç fotoğrafı yüklendi (Google incelemesinde). Tabela, ofis içi ve teslim anı hâlâ bekliyor. |
-| 6 | **Haftalık Google gönderisi** (her gönderi onayla). | Claude | 2 gönderi (12 ve 21 Kas). 22 Kas'ta zamanlanmış görev kuruldu (`rentwin-google-haftalik-gonderi`, her Perşembe 10:00): konu seçer, bilgileri canlı siteden doğrular, görseli hazırlar, taslağı sahibine gösterir; onaydan sonra yayınlayıp bu dosyaya yazar. |
+| 6 | **Haftalık Google gönderisi** (her gönderi onayla). | Claude | 4 gönderi (12 Kas, 21 Kas, 13 Ara, 17 Ara). 22 Kas'ta zamanlanmış görev kuruldu (`rentwin-google-haftalik-gonderi`, her Perşembe 10:00): konu seçer, bilgileri canlı siteden doğrular, görseli hazırlar, taslağı sahibine gösterir; onaydan sonra yayınlayıp bu dosyaya yazar. |
 | 7 | **Dizin kayıtları:** Bulurum.com ("Yer siteleri"nde çıkıyor), Yandex Business, Bing Places, Apple Business Connect, Foursquare. Ad, adres ve telefon her yerde birebir aynı. | Hesaplar: işletme · Doldurma: Claude | Önerildi |
 | 8 | **Çalışma saatleri:** gerçekten telefonla veya WhatsApp'tan hizmet veriliyorsa saatler uzatılabilir. Gerçek olmayan saat yazılmaz. | Karar: işletme | 22 Kas: sahibinin isteğiyle ("24 saat açık yaz") Google profilinde her gün 24 saat açık yapıldı (Google incelemesinde). Aynı gün sahibinin isteğiyle site de 24 saat açık yapıldı (b27e61d): footer, ana sayfa SSS, Aliağa lokasyon sayfası ve açıklaması, ticari sayfa, yapısal veri (her gün 00:00–23:59). |
 
