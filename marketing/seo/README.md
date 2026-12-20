@@ -436,4 +436,6 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 - "İlgili sayfalar": havalimanı blog rehberi, fiyatlar, uzun dönem, Aliağa ofisi (`detail.local.<slug>.related`).
 - Meta açıklaması iç/dış hatlar ve iade ile güncellendi; başlık değişmedi.
 
+**Search Console (20 Aralık, sahibinin onayıyla):** sayfa "URL Google'da mevcut"; yeni içerik için "Dizine eklenmesini iste" gönderildi, "Dizine eklenmesi istendi" onayı geldi.
+
 **Sıradaki:** blog yazısından bu sayfaya bağlantı (yazı admin panelinde; sahibinin onayıyla). Ölçüm 10 Ocak'ta, kurumsal sayfayla birlikte.
