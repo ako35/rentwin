@@ -910,10 +910,7 @@
         "swapNew": "Yeni araç {{plate}} bildirildi",
         "swapStamp": "{{name}} · {{date}}",
         "swapSaved": "KABİS durumu kaydedildi.",
-        "swapError": "KABİS durumu kaydedilemedi.",
-        "hintClosed": "Kontrat kapatılmış olsa da KABİS bildirimini buradan girebilirsiniz.",
-        "saveClosed": "KABİS bilgisini kaydet",
-        "discardClosed": "Vazgeç"
+        "swapError": "KABİS durumu kaydedilemedi."
       },
       "signature": {
         "title": "İmza Takibi",

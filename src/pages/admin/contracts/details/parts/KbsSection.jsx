@@ -22,13 +22,11 @@ const DATE_STORE = "YYYY-MM-DD";
 // Left card: KABİS (Kimlik Bildirme Sistemi) lifecycle for this rental —
 // filing (giriş) then release (çıkış). Filing/date/system edits are saved
 // with the contract on "Kaydet"; the acting admin's name is stamped
-// server-side on each transition. KABİS never blocks closing the contract
-// (see contract-helpers' kbsStatus), so the whole card stays editable even
-// once the contract is closed, `locked` is true, and "Kaydet" itself has
-// disappeared: a forgotten filing can be entered, a wrong date or portal
-// fixed, a release made or undone. While locked, changes collect on the form
-// and a "save" button inside this card (`onSaveLocked`) patches them straight
-// through; the release button patches immediately via `onReleaseLocked`.
+// server-side on each transition. A filed-but-not-released contract no
+// longer blocks closing the contract (see contract-helpers' kbsStatus) — so
+// the release action (and only that action) stays live even once the
+// contract is closed, `locked` is true, and "Kaydet" itself has disappeared;
+// `onReleaseLocked` patches the release straight through instead.
 // The operator manages an open-ended list of KABİS portals from Ayarlar
 // (see admin/settings/page.jsx) and picks which one a given rental was
 // actually filed under — stored as a name snapshot on the contract
@@ -44,13 +42,12 @@ const DATE_STORE = "YYYY-MM-DD";
 // the acting admin; open ones also list on the dashboard's KABİS tab.
 const plateOf = (label) => String(label || "").split(" — ").pop();
 
-const KbsSection = ({ formik, locked = false, onReleaseLocked, onSaveLocked, contractId, vehicleChanges = [] }) => {
+const KbsSection = ({ formik, locked = false, onReleaseLocked, contractId, vehicleChanges = [] }) => {
   const { t } = useTranslation("admin");
   const c = (key, opts) => t(`reservations.contract.kbs.${key}`, opts);
 
   const [systemNames, setSystemNames] = useState([]);
   const [releasing, setReleasing] = useState(false);
-  const [savingLocked, setSavingLocked] = useState(false);
   const [swaps, setSwaps] = useState(vehicleChanges);
   const [savingSwap, setSavingSwap] = useState(null);
 
@@ -91,28 +88,9 @@ const KbsSection = ({ formik, locked = false, onReleaseLocked, onSaveLocked, con
   const releasedAt = formik.values.kbsReleasedAt || "";
   const status = kbsStatus(formik.values);
   const released = status === "released";
-  // Filing/date/system are read-only once released (undo the release first);
-  // a closed contract no longer locks them — see the header comment.
-  const fieldsDisabled = released;
-
-  // Closed contract: KABİS edits wait here until saved with this card's own
-  // button, since the page's "Kaydet" is gone.
-  const KBS_FIELDS = ["kbsNotifiedAt", "kbsReleasedAt", "kbsSystem"];
-  const lockedDirty =
-    locked && KBS_FIELDS.some((f) => (formik.values[f] || "") !== (formik.initialValues[f] || ""));
-  const saveLocked = async () => {
-    setSavingLocked(true);
-    try {
-      await onSaveLocked();
-    } finally {
-      setSavingLocked(false);
-    }
-  };
-  const discardLocked = () => {
-    ["kbsNotifiedAt", "kbsNotifiedBy", "kbsReleasedAt", "kbsReleasedBy", "kbsSystem"].forEach((f) =>
-      formik.setFieldValue(f, formik.initialValues[f] || "")
-    );
-  };
+  // Filing/date/system stay read-only once the contract is closed — only the
+  // release button below is exempt from `locked`.
+  const fieldsDisabled = released || locked;
 
   // The date is typed by hand (GG.AA.YYYY) rather than picked from the native
   // <input type="date"> widget, whose click target for typing vs. opening the
@@ -226,7 +204,7 @@ const KbsSection = ({ formik, locked = false, onReleaseLocked, onSaveLocked, con
       </div>
 
       {status === "pending" ? (
-        <p className="contract-page__kbs-hint">{locked ? c("hintClosed") : c("hint")}</p>
+        <p className="contract-page__kbs-hint">{c("hint")}</p>
       ) : (
         <div className="contract-page__kbs-track">
           {locked && status === "reported" && (
@@ -289,7 +267,7 @@ const KbsSection = ({ formik, locked = false, onReleaseLocked, onSaveLocked, con
             <button
               type="button"
               className="contract-page__kbs-release"
-              disabled={releasing || savingLocked}
+              disabled={releasing}
               onClick={release}
             >
               <BsBoxArrowRight /> {c("releaseAction")}
@@ -304,23 +282,13 @@ const KbsSection = ({ formik, locked = false, onReleaseLocked, onSaveLocked, con
               <button
                 type="button"
                 className="contract-page__kbs-undo"
+                disabled={locked}
                 onClick={undoRelease}
               >
                 {c("releaseUndo")}
               </button>
             </div>
           )}
-        </div>
-      )}
-
-      {lockedDirty && (
-        <div className="contract-page__kbs-locked-save">
-          <button type="button" className="btn btn-primary btn-sm" disabled={savingLocked} onClick={saveLocked}>
-            {c("saveClosed")}
-          </button>
-          <button type="button" className="btn btn-link btn-sm" disabled={savingLocked} onClick={discardLocked}>
-            {c("discardClosed")}
-          </button>
         </div>
       )}
 
