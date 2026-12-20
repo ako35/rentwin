@@ -151,8 +151,99 @@
     ],
     "ctaTitle": "Uzun dönem ya da filo kiralama mı planlıyorsunuz?",
     "ctaText": "Kiralama süresini, araç tipini ve adedini iletin; size uygun aylık planı hazırlayıp hızlıca dönüş yapalım.",
-    "relatedLead": "Panelvan, minibüs veya kamyonet arıyorsanız:",
-    "relatedLabel": "Ticari Araç Kiralama"
+    "relatedLead": "Şirketiniz ya da ekibiniz için birden fazla araç mı lazım?",
+    "relatedLabel": "Kurumsal Araç Kiralama"
+  },
+  "corporate": {
+    "seoTitle": "Kurumsal Araç Kiralama İzmir ve Manisa | Şirketlere Filo – Rentwin",
+    "seoDescription": "İzmir, Aliağa ve Manisa'daki şirketlere kurumsal araç kiralama: binek ve ticari araç, aylık plan, şirkete fatura, ikame araç, depozito yok. Teklif isteyin.",
+    "serviceType": "Kurumsal araç kiralama",
+    "pageTitle": "Kurumsal Araç Kiralama",
+    "heading": "Kurumsal Araç Kiralama: İzmir, Aliağa ve Manisa",
+    "lead": "Şirketinizin binek ve ticari araç ihtiyacını araç satın almadan, aylık kiralamayla karşılayın. Aliağa ve Manisa'daki ofislerimizden İzmir ve Manisa'daki firmalara, tek araçtan ekip ve proje filolarına kadar şirket adına faturalı kiralama yapıyoruz.",
+    "fleetTitle": "Kurumsal Kiralamaya Uygun Araçlar",
+    "fleetIntro": "Fiyatlar KDV hariç aylık liste fiyatıdır. Birden fazla araç ve uzun süreli kiralamalarda fiyat; araç tipine, adedine ve süreye göre teklifle belirlenir.",
+    "typesTitle": "Hangi Şirketlere Uygun?",
+    "types": [
+      {
+        "icon": "building",
+        "title": "Sanayi Tesisleri ve OSB Firmaları",
+        "text": "Aliağa'daki rafineri, petrokimya ve liman tesislerinde, ALOSBİ'de ve Manisa ile İzmir'deki organize sanayi bölgelerinde çalışan firmaların yönetici, saha ve servis ekipleri için binek ve ticari araçlar."
+      },
+      {
+        "icon": "tools",
+        "title": "Proje, Şantiye ve Bakım Ekipleri",
+        "text": "Belirli süreli işlerde ekibi ve ekipmanı taşımak için çift kabin kamyonet, panelvan ve binek araç. Proje bitince araçları iade edersiniz; şirketinizde filo yükü kalmaz."
+      },
+      {
+        "icon": "workspace",
+        "title": "Satış, Servis ve Saha Personeli",
+        "text": "Bölgede sürekli yolda olan satış temsilcileri ve teknik servis ekipleri için aylık binek ve hafif ticari araç."
+      }
+    ],
+    "regionsTitle": "Hizmet Verdiğimiz Bölgeler",
+    "regions": [
+      {
+        "title": "Aliağa",
+        "text": "Merkez ofisimiz Aliağa'da, Atatürk Mahallesi 356. Sokak'ta. Aliağa'daki sanayi tesislerinde ve ALOSBİ'de çalışan firmalar araç teslimi, değişimi ve sözleşme işlemleri için İzmir'e gitmeden ofisimize gelebilir."
+      },
+      {
+        "title": "İzmir",
+        "text": "İzmir'deki firmalar araçlarını Aliağa ofisimizden ya da talep ederlerse İzmir Adnan Menderes Havalimanı'nda teslim alabilir. Havalimanında teslimi teklif ya da rezervasyon sırasında belirtmeniz yeterli."
+      },
+      {
+        "title": "Manisa",
+        "text": "Manisa ofisimiz Yunusemre'de, Muradiye Mahallesi'nde. Manisa Organize Sanayi Bölgesi ve çevresindeki firmalar için araçlar rezervasyona göre bu ofise getirilir; teslim Manisa'da yapılır."
+      }
+    ],
+    "whyTitle": "Kurumsal Kiralamada Neler Var?",
+    "why": [
+      "Fatura şirket ünvanınıza; depozito yok",
+      "Arıza, kaza ya da bakım durumunda ikame araç",
+      "Periyodik bakım ve muayene takibi bizde",
+      "İhtiyacınız değişirse kiralama süresince araç tipi ya da adedi değiştirilebilir",
+      "HGS geçişleri ve trafik cezaları dökümüyle şirketinize faturalanır",
+      "Aynı modelden birden fazla araç; ekiplere toplu kiralama",
+      "Kilometre limiti ve aşım ücreti sözleşmede açıkça yazılı"
+    ],
+    "howTitle": "Kurumsal Kiralama Nasıl İşler?",
+    "how": [
+      "Araç tipini, adedini, kiralama süresini ve aracın kullanılacağı bölgeyi telefon, WhatsApp ya da iletişim formuyla iletin.",
+      "Şirketinize özel aylık teklifi hazırlayıp size iletelim.",
+      "Şirket bilgileriyle sözleşmeyi imzalayın; araçları Aliağa ya da Manisa ofisimizden, talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim alın.",
+      "Kiralama süresince ikame araç ve araç değişimi taleplerinizi bize iletin; uzatmak için süre dolmadan haber verin."
+    ],
+    "faqTitle": "Kurumsal Araç Kiralama Hakkında Sık Sorulanlar",
+    "faq": [
+      {
+        "q": "Fatura kime düzenlenir?",
+        "a": "Fatura şirket ünvanınıza düzenlenir. Teklif ve sözleşme aşamasında vergi dairesi ve vergi numaranızı iletmeniz yeterli. Depozito istemiyoruz."
+      },
+      {
+        "q": "Araç arızalanırsa ya da kaza olursa ne oluyor?",
+        "a": "Arıza, kaza ya da bakım nedeniyle araç kullanılamadığında yerine ikame araç veriyoruz. Durumu bize bildirmeniz yeterli; değişimi birlikte planlarız."
+      },
+      {
+        "q": "Kiralama süresince araç sayısını değiştirebilir miyiz?",
+        "a": "Evet. İşiniz büyür ya da küçülürse araç adedini veya tipini değiştirebilirsiniz. Eklenen araç, ilgili tarihlerde filomuzda müsait olmasına bağlıdır."
+      },
+      {
+        "q": "HGS geçişleri ve trafik cezaları nasıl yansıtılıyor?",
+        "a": "Kiralama süresindeki HGS geçişleri ve trafik cezaları dökümüyle birlikte şirketinize faturalanır."
+      },
+      {
+        "q": "Kurumsal kiralama fiyatları nasıl belirleniyor?",
+        "a": "Her aracın KDV hariç aylık liste fiyatı bu sayfada ve aracın detay sayfasında yazar. Birden fazla araç ve uzun süreli kiralamalarda fiyat; araç tipine, adedine ve süreye göre teklifle belirlenir."
+      },
+      {
+        "q": "Manisa'daki şirketimiz için araç kiralayabilir miyiz?",
+        "a": "Evet. Manisa ofisimiz Yunusemre'de; araçlar rezervasyona göre bu ofise getirilir ve teslim burada yapılır. İhtiyacınızı birkaç gün önceden iletmeniz planlamayı kolaylaştırır."
+      }
+    ],
+    "ctaTitle": "Şirketinize özel teklif alın",
+    "ctaText": "Araç tipini, adedini, kiralama süresini ve aracın kullanılacağı bölgeyi iletin; size uygun aylık planı hazırlayıp dönüş yapalım.",
+    "relatedLead": "Tek araç ya da kısa süreli aylık ihtiyaçlar için:",
+    "relatedLabel": "Uzun Dönem Araç Kiralama"
   },
   "prices": {
     "seoTitle": "Aliağa Araç Kiralama Fiyatları | Günlük ve Aylık – Rentwin",

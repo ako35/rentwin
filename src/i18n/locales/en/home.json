@@ -112,7 +112,7 @@
     "desc": "Rent a car by the day or month from our Aliağa office, or request delivery and meet-and-greet at İzmir Adnan Menderes Airport. Explore maintained vehicles for personal, corporate, and long-term fleet needs.",
     "services": [
       { "id": 1, "title": "Individual Vehicle Rental" },
-      { "id": 2, "title": "Corporate Fleet Solutions" },
+      { "id": 2, "title": "Corporate Fleet Solutions", "route": "corporateRental" },
       { "id": 3, "title": "Extended Lease Programs", "route": "longTermRental" },
       { "id": 4, "title": "Minibus and Passenger Van Rental" },
       { "id": 5, "title": "Airport Delivery & Meet-and-Greet" },

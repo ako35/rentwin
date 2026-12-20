@@ -196,7 +196,7 @@ const itemListLd = ({ name, itemListElement }) => ({
 });
 
 // A service landing page — mirrors src/utils/seo.js serviceLd.
-const serviceLd = ({ name, serviceType, description, path, locale = "tr" }) => ({
+const serviceLd = ({ name, serviceType, description, path, locale = "tr", areaServed = ["Aliağa", "İzmir"] }) => ({
   "@context": "https://schema.org",
   "@type": "Service",
   name,
@@ -204,10 +204,7 @@ const serviceLd = ({ name, serviceType, description, path, locale = "tr" }) => (
   description,
   url: `${SITE_URL}${localizePath(path, locale)}`,
   provider: { "@type": "AutoRental", "@id": ORG_ID, name: business.businessName },
-  areaServed: [
-    { "@type": "City", name: "Aliağa" },
-    { "@type": "City", name: "İzmir" },
-  ],
+  areaServed: areaServed.map((city) => ({ "@type": "City", name: city })),
 });
 
 const vehicleLd = ({ name, brand, model, image, transmission, fuelType, modelYear, color, dailyPrice, path, locale = "tr" }) => ({
@@ -801,7 +798,10 @@ const VEHICLES_SEE_ALSO = Object.fromEntries(
   ["tr", "en"].map((locale) => {
     const nav = require(`../../../src/i18n/locales/${locale}/common.json`).nav;
     const lead = require(`../../../src/i18n/locales/${locale}/vehicles.json`).seoBody.seeAlso;
-    return [locale, { lead, commercial: nav.commercialRental, longTerm: nav.longTermRental, prices: nav.priceList }];
+    return [
+      locale,
+      { lead, commercial: nav.commercialRental, longTerm: nav.longTermRental, corporate: nav.corporateRental, prices: nav.priceList },
+    ];
   })
 );
 
@@ -820,6 +820,7 @@ const renderVehiclesListBody = (vehicles = [], locale = "tr") => {
     `<p>${htmlEsc(VEHICLES_SEE_ALSO[locale].lead)} ` +
     `<a href="${htmlEsc(SITE_URL + localizePath("/ticari-arac-kiralama", locale))}">${htmlEsc(VEHICLES_SEE_ALSO[locale].commercial)}</a> · ` +
     `<a href="${htmlEsc(SITE_URL + localizePath("/uzun-donem-arac-kiralama", locale))}">${htmlEsc(VEHICLES_SEE_ALSO[locale].longTerm)}</a> · ` +
+    `<a href="${htmlEsc(SITE_URL + localizePath("/kurumsal-arac-kiralama", locale))}">${htmlEsc(VEHICLES_SEE_ALSO[locale].corporate)}</a> · ` +
     `<a href="${htmlEsc(SITE_URL + localizePath("/arac-kiralama-fiyatlari", locale))}">${htmlEsc(VEHICLES_SEE_ALSO[locale].prices)}</a></p>` +
     "</main>"
   );
@@ -920,6 +921,7 @@ const HOME_LINK_PATHS = {
   priceList: "/arac-kiralama-fiyatlari",
   longTermRental: "/uzun-donem-arac-kiralama",
   commercialRental: "/ticari-arac-kiralama",
+  corporateRental: "/kurumsal-arac-kiralama",
 };
 
 // Mirrors src/pages/common/home/page.jsx. The bare Turkish "/" already ships
@@ -1038,7 +1040,8 @@ const renderReviewsBody = (reviewSummary, reviews = [], locale = "tr") => {
 };
 
 /* ------------------------------------------- service landing pages  */
-// /ticari-arac-kiralama and /uzun-donem-arac-kiralama (+ /en twins). Which
+// /ticari-arac-kiralama, /uzun-donem-arac-kiralama and /kurumsal-arac-kiralama
+// (+ /en twins). Which
 // fleet models each page lists — KEEP IN SYNC with
 // src/pages/common/landing/page.jsx VARIANTS.
 // Each page lists one entry per model (groupFleetByModel), cheapest first.
@@ -1058,7 +1061,14 @@ const LANDING_PAGES = {
   "/uzun-donem-arac-kiralama": {
     key: "longTerm",
     monthly: true,
-    relatedPath: "/ticari-arac-kiralama",
+    relatedPath: "/kurumsal-arac-kiralama",
+    select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
+  },
+  "/kurumsal-arac-kiralama": {
+    key: "corporate",
+    monthly: true,
+    relatedPath: "/uzun-donem-arac-kiralama",
+    areaServed: ["Aliağa", "İzmir", "Manisa"],
     select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
   },
   // The price list: the whole fleet as a table, one row per model with the
@@ -1146,6 +1156,11 @@ const renderLandingBody = ({ page, canonicalPath, vehicles, priceRows = [] }, lo
     `<section><h2>${htmlEsc(copy.typesTitle)}</h2>` +
     copy.types.map((t) => `<h3>${htmlEsc(t.title)}</h3><p>${htmlEsc(t.text)}</p>`).join("") +
     "</section>" +
+    (copy.regions && copy.regions.length
+      ? `<section><h2>${htmlEsc(copy.regionsTitle)}</h2>` +
+        copy.regions.map((r) => `<h3>${htmlEsc(r.title)}</h3><p>${htmlEsc(r.text)}</p>`).join("") +
+        "</section>"
+      : "") +
     `<section><h2>${htmlEsc(copy.whyTitle)}</h2><ul>${copy.why.map((w) => `<li>${htmlEsc(w)}</li>`).join("")}</ul></section>` +
     `<section><h2>${htmlEsc(copy.howTitle)}</h2><ol>${copy.how.map((h) => `<li>${htmlEsc(h)}</li>`).join("")}</ol></section>` +
     `<section><h2>${htmlEsc(copy.faqTitle)}</h2>` +
@@ -1176,6 +1191,7 @@ const buildLandingHead = ({ head, page, canonicalPath, fleet, locale }) => {
       description: copy.seoDescription,
       path: canonicalPath,
       locale,
+      areaServed: page.areaServed,
     }),
     faqLd(copy.faq),
   ];

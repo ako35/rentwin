@@ -151,8 +151,99 @@
     ],
     "ctaTitle": "Planning a long-term or fleet rental?",
     "ctaText": "Tell us the rental period, vehicle type and quantity; we will prepare a monthly plan that fits and get back to you quickly.",
-    "relatedLead": "Looking for a panel van, minibus or pickup?",
-    "relatedLabel": "Commercial Vehicle Rental"
+    "relatedLead": "Need several vehicles for your company or team?",
+    "relatedLabel": "Corporate Car Rental"
+  },
+  "corporate": {
+    "seoTitle": "Corporate Car Rental in İzmir & Manisa | Company Fleets – Rentwin",
+    "seoDescription": "Corporate car rental for companies in İzmir, Aliağa and Manisa: cars and commercial vehicles, monthly plans, company invoicing, replacement vehicles, no deposit.",
+    "serviceType": "Corporate car rental",
+    "pageTitle": "Corporate Car Rental",
+    "heading": "Corporate Car Rental: İzmir, Aliağa and Manisa",
+    "lead": "Cover your company's car and commercial vehicle needs with a monthly rental instead of buying. From our offices in Aliağa and Manisa we rent to companies in İzmir and Manisa, from a single car to team and project fleets, invoiced to your company.",
+    "fleetTitle": "Vehicles for Corporate Rental",
+    "fleetIntro": "Prices are monthly list prices excluding VAT. For several vehicles or longer rentals, the price is quoted based on vehicle type, number of vehicles and rental period.",
+    "typesTitle": "Which Companies Is It For?",
+    "types": [
+      {
+        "icon": "building",
+        "title": "Industrial Sites & Industrial Zones",
+        "text": "Cars and commercial vehicles for the managers, field crews and service teams of companies at Aliağa's refinery, petrochemical and port facilities, ALOSBİ, and the organised industrial zones of Manisa and İzmir."
+      },
+      {
+        "icon": "tools",
+        "title": "Project, Construction & Maintenance Crews",
+        "text": "Double-cab pickups, panel vans and cars to move a crew and its equipment for fixed-term work. Return the vehicles when the project ends, with no fleet left on your books."
+      },
+      {
+        "icon": "workspace",
+        "title": "Sales, Service & Field Staff",
+        "text": "Monthly cars and light commercial vehicles for sales reps and technical service teams who are always on the road in the region."
+      }
+    ],
+    "regionsTitle": "Areas We Serve",
+    "regions": [
+      {
+        "title": "Aliağa",
+        "text": "Our main office is in Aliağa, on 356. Sokak in Atatürk Mahallesi. Companies at Aliağa's industrial sites and ALOSBİ can come to our office for vehicle pick-up, swaps and contracts without travelling to İzmir."
+      },
+      {
+        "title": "İzmir",
+        "text": "Companies in İzmir can pick up their vehicles at our Aliağa office or, on request, at İzmir Adnan Menderes Airport. Just mention airport delivery when you ask for a quote or book."
+      },
+      {
+        "title": "Manisa",
+        "text": "Our Manisa office is in Yunusemre, in Muradiye Mahallesi. For companies in and around the Manisa Organised Industrial Zone, vehicles are brought to this office to match the booking, and hand-over takes place in Manisa."
+      }
+    ],
+    "whyTitle": "What Corporate Rental Includes",
+    "why": [
+      "Invoiced to your company; no deposit",
+      "A replacement vehicle in case of breakdown, accident or maintenance",
+      "We handle periodic maintenance and inspections",
+      "Change the vehicle type or number of vehicles during the rental if your needs change",
+      "HGS toll passes and traffic fines are invoiced to your company with an itemised statement",
+      "Several units of the same model, so whole teams can be equipped",
+      "Mileage limit and excess charge clearly stated in the contract"
+    ],
+    "howTitle": "How Corporate Rental Works",
+    "how": [
+      "Tell us the vehicle type, number of vehicles, rental period and where they will be used, by phone, WhatsApp or the contact form.",
+      "We prepare a monthly quote for your company and send it to you.",
+      "Sign the contract with your company details and pick up the vehicles at our Aliağa or Manisa office, or on request at İzmir Adnan Menderes Airport.",
+      "During the rental, let us know about replacement vehicles and swaps; to extend, tell us before the period ends."
+    ],
+    "faqTitle": "Corporate Car Rental FAQ",
+    "faq": [
+      {
+        "q": "Who is the invoice issued to?",
+        "a": "The invoice is issued in your company's name. Just send your tax office and tax number with the quote request or contract. We don't take a deposit."
+      },
+      {
+        "q": "What happens if a vehicle breaks down or has an accident?",
+        "a": "If a vehicle can't be used because of a breakdown, accident or maintenance, we provide a replacement vehicle. Just let us know and we'll plan the swap with you."
+      },
+      {
+        "q": "Can we change the number of vehicles during the rental?",
+        "a": "Yes. If your work grows or shrinks, you can change the number or type of vehicles. Added vehicles depend on fleet availability for those dates."
+      },
+      {
+        "q": "How are HGS toll passes and traffic fines handled?",
+        "a": "HGS toll passes and traffic fines incurred during the rental are invoiced to your company together with an itemised statement."
+      },
+      {
+        "q": "How are corporate rental prices set?",
+        "a": "Each vehicle's monthly list price (excluding VAT) is shown on this page and on the vehicle's detail page. For several vehicles or longer rentals, the price is quoted based on vehicle type, number of vehicles and rental period."
+      },
+      {
+        "q": "Can you rent vehicles to our company in Manisa?",
+        "a": "Yes. Our Manisa office is in Yunusemre; vehicles are brought to this office to match the booking and handed over there. Telling us a few days in advance makes planning easier."
+      }
+    ],
+    "ctaTitle": "Get a quote for your company",
+    "ctaText": "Tell us the vehicle type, number of vehicles, rental period and where they will be used; we'll prepare a monthly plan and get back to you.",
+    "relatedLead": "For a single vehicle or shorter monthly needs:",
+    "relatedLabel": "Long-Term Car Rental"
   },
   "prices": {
     "seoTitle": "Car Rental Prices in Aliağa | Daily & Monthly – Rentwin",

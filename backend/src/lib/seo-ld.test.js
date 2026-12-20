@@ -510,3 +510,32 @@ test("price list page renders one table row per model with its price range, in b
   assert.match(en.bodyHtml, /2\.500 – 3\.000 TL \+ VAT/);
   assert.match(en.bodyHtml, /Call for a price/);
 });
+
+test("corporate landing page: own copy, regions, Manisa in areaServed, both languages", () => {
+  const fleet = [
+    { id: "e1", brand: "FIAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 2500, monthlyPrice: 45000, createdAt: "2026-09-01" },
+    { id: "c1", brand: "FORD", model: "COURIER", bodyType: "PANELVAN_MINIBUS", dailyPrice: null, monthlyPrice: null, createdAt: "2026-09-02" },
+  ];
+  const head = buildHead({ path: "/kurumsal-arac-kiralama", fleet });
+  assert.equal(head.title, "Kurumsal Araç Kiralama İzmir ve Manisa | Şirketlere Filo – Rentwin");
+  assert.equal(head.canonical, `${SITE_URL}/kurumsal-arac-kiralama`);
+  assert.match(head.bodyHtml, /<h1>Kurumsal Araç Kiralama: İzmir, Aliağa ve Manisa<\/h1>/);
+  assert.match(head.bodyHtml, /<h2>Hizmet Verdiğimiz Bölgeler<\/h2><h3>Aliağa<\/h3>/);
+  assert.match(head.bodyHtml, /Aylık 45\.000 TL \+ KDV'den başlayan fiyatlar/);
+  assert.doesNotMatch(head.bodyHtml, /COURIER/); // no monthly price → not listed
+  assert.doesNotMatch(head.bodyHtml, /7\/24|24 saat/);
+  assert.match(head.bodyHtml, /href="https:\/\/rentwin\.com\.tr\/uzun-donem-arac-kiralama"/);
+  const service = head.jsonLd.find((ld) => ld["@type"] === "Service");
+  assert.deepEqual(service.areaServed.map((a) => a.name), ["Aliağa", "İzmir", "Manisa"]);
+  assert.ok(head.jsonLd.some((ld) => ld["@type"] === "FAQPage"));
+
+  // the long-term page now points to the corporate page; its areaServed is unchanged
+  const longTerm = buildHead({ path: "/uzun-donem-arac-kiralama", fleet });
+  assert.match(longTerm.bodyHtml, /href="https:\/\/rentwin\.com\.tr\/kurumsal-arac-kiralama">Kurumsal Araç Kiralama<\/a>/);
+  assert.deepEqual(longTerm.jsonLd.find((ld) => ld["@type"] === "Service").areaServed.map((a) => a.name), ["Aliağa", "İzmir"]);
+
+  const en = buildHead({ path: "/en/kurumsal-arac-kiralama", fleet });
+  assert.equal(en.htmlLang, "en");
+  assert.match(en.bodyHtml, /<h1>Corporate Car Rental: İzmir, Aliağa and Manisa<\/h1>/);
+  assert.match(en.bodyHtml, /<h2>Areas We Serve<\/h2>/);
+});

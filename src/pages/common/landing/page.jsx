@@ -45,8 +45,18 @@ const VARIANTS = {
   },
   longTerm: {
     path: routes.longTermRental,
-    relatedPath: routes.commercialRental,
+    relatedPath: routes.corporateRental,
     monthly: true,
+    select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
+  },
+  // /kurumsal-arac-kiralama: companies in İzmir, Aliağa and Manisa. Same
+  // monthly fleet as the long-term page; the copy (regions, services) is what
+  // sets it apart.
+  corporate: {
+    path: routes.corporateRental,
+    relatedPath: routes.longTermRental,
+    monthly: true,
+    areaServed: ["Aliağa", "İzmir", "Manisa"],
     select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
   },
   // /arac-kiralama-fiyatlari: the whole fleet as a price table (one row per
@@ -70,7 +80,8 @@ const formatRange = (range) =>
 const vehicleName = (v) => [v.brand, v.model].filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
 const asArray = (value) => (Array.isArray(value) ? value : []);
 
-// Service landing pages — /ticari-arac-kiralama, /uzun-donem-arac-kiralama and
+// Service landing pages — /ticari-arac-kiralama, /uzun-donem-arac-kiralama,
+// /kurumsal-arac-kiralama and
 // the /arac-kiralama-fiyatlari price list (and their /en twins). One component,
 // one copy block per variant (locales/*/landing.json, which the backend bot
 // prerender also reads directly) and one fleet filter per variant.
@@ -152,6 +163,7 @@ const LandingPage = ({ variant }) => {
           serviceType: copy.serviceType,
           description: copy.seoDescription,
           path: config.path,
+          areaServed: config.areaServed,
         })}
       />
       {faq.length > 0 && <JsonLd id="ld-faq" data={faqLd(faq)} />}
@@ -244,6 +256,23 @@ const LandingPage = ({ variant }) => {
             ))}
           </div>
         </section>
+
+        {asArray(copy.regions).length > 0 && (
+          <>
+            <Spacer />
+            <section className="landing__section">
+              <h2 className="landing__title">{copy.regionsTitle}</h2>
+              <div className="landing__types">
+                {asArray(copy.regions).map((region) => (
+                  <article key={region.title} className="landing__type">
+                    <h3>{region.title}</h3>
+                    <p>{region.text}</p>
+                  </article>
+                ))}
+              </div>
+            </section>
+          </>
+        )}
 
         <Spacer />
         <div className="landing__columns">

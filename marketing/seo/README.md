@@ -385,3 +385,40 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Haritalar'da 1. olmak için:** Dinç ve Ensar'ın 34–36 yorumu var, Rentwin'in 10. Kutuya girmemizi sağlayan da yorumlardı (30 Kasım'da 7 yorumla yoktuk, 1 Aralık'ta 10 yorumla 3. olduk). Admin → Sistem → "Google Yorumu İste" listesinde bekleyen müşterilere günde 8–10 mesaj gitmeli. Hedef: Aralık sonunda 25–30 yorum.
 
 **9 Aralık:** Bing Places kaydı açıldı. Sahibi kendi hesabıyla giriş yaptı ve Google izin penceresini kendisi onayladı; Rentwin bilgileri Google İşletme Profili'nden aktarıldı. Bing kaydı doğruladı, yayın 7–12 gün sürecek. Eşitleme haftada bir yapılıyor, yani Google profilinde değişen bilgi Bing'e de geçecek. İçe aktarma hesaptaki diğer iki profili de aldı: Kaya Temizlik Vidanjör ve WebWheel. **Dikkat:** WebWheel'in Google profilinde telefon 0507 350 31 35, web sitesi rentwin.com.tr yazıyor, adres ise Buca. Aynı telefon ve site başka adresteki ikinci bir işletmede görününce, Google ve Bing'in Rentwin'in ad-adres-telefon tutarlılığına verdiği güven azalır. WebWheel'in telefon ve sitesini düzeltmek sahibinin kararında. Sahibi Kaya Temizlik ve WebWheel'in Bing'de kalmasını istedi ("Kalsınlar").
+
+## 20 Aralık 2026: ölçüm ve kurumsal kiralama sayfası
+
+**Search Console, son 28 gün (20 Kasım – 17 Aralık):** 48 tıklama (+%37), 1.129 gösterim (önceki 28 günde 288), tıklama oranı %4,3, ortalama sıra 20,6. Gösterimdeki artışın çoğu, arka sıralarda çıktığımız havalimanı aramalarından geliyor: `/lokasyonlar/izmir-havalimani` 190 gösterim, 68. sıra; havalimanı blog yazısı 62 gösterim, 24. sıra.
+
+| Sorgu | Tıklama | Gösterim | Sıra |
+|---|---|---|---|
+| aliağa araç kiralama | 8 | 130 | 5,5 |
+| aliağa rent a car | 2 | 63 | 4,4 (TO %3,2) |
+| araç kiralama | 0 | 31 | 5,5 |
+| aliağa araba kiralama | 1 | 20 | 7,3 |
+| aliağa oto kiralama | 1 | 17 | 7,8 |
+| aliağa kiralık araç | 0 | 12 | 15,2 |
+
+- "aliağa" geçen aramalarda Aralık boyunca günlük sıra çoğunlukla 2 ile 8 arasında. Kasım'daki 2–60 arası dalgalanmaya göre daha istikrarlı.
+- **Manisa:** `/lokasyonlar/manisa` 22 gösterim, 7,2. sıra; "manisa araç kiralama" aramasında yalnızca 1 gösterim, 27. sıra. İngilizce sayfa yabancı aramalardan gösterim alıyor ("car rental manisa" 9 gösterim, 17,8. sıra). Manisa Google profili hâlâ doğrulanmadı.
+- **Uzun dönem ve kurumsal:** `/uzun-donem-arac-kiralama` 47 gösterim, 0 tıklama; gösterimler "aliağa" aramalarından. "Kurumsal", "filo", "İzmir/Manisa uzun dönem" aramalarında tek gösterim yok. Şirketlere yönelik bir sayfa yoktu.
+- **Dizin (URL denetimi API'si):** site haritasındaki 52 adresin 44'ü dizinde. Dizin dışı olanlar: `/contact` ve "araç kiralarken dikkat edilmesi gereken 10 nokta" yazısı "Bulundu, dizine eklenmedi"; "günlük mü uzun dönem mi" yazısı havalimanı yazısının, Ducato sayfası Isuzu sayfasının, `/en/lokasyonlar/izmir-havalimani` `/en/lokasyonlar/aliaga` sayfasının kopyası sayılmış. Bu kopya kararlarının hepsi Ekim'deki taramadan, yani 20 Kasım'daki robots.txt düzeltmesinden önce; bugün botlara giden HTML'de başlık ve canonical doğru. Yeniden taranmaları için Search Console'dan "Dizine eklenmesini iste" gerekiyor (yalnızca arayüzden yapılabiliyor).
+
+**Yapılan: `/kurumsal-arac-kiralama` (ve `/en/kurumsal-arac-kiralama`).** Sahibi bugün öncelik olarak kurumsal ve uzun dönem kiralamayı seçti.
+
+- Başlık "Kurumsal Araç Kiralama İzmir ve Manisa | Şirketlere Filo – Rentwin", H1 "Kurumsal Araç Kiralama: İzmir, Aliağa ve Manisa". Hedef aramalar: "kurumsal araç kiralama izmir/manisa", "şirketlere araç kiralama", "filo kiralama".
+- İçerik: hangi şirketlere uygun (sanayi tesisleri ve OSB'ler, proje ve şantiye ekipleri, satış ve saha personeli), hizmet bölgeleri (Aliağa, İzmir, Manisa ayrı ayrı), neler var, nasıl işler, 6 soruluk SSS. Altında aylık fiyatlı araçlar, uzun dönem sayfasıyla aynı liste.
+- **Sahibinin bugün teyit ettiği hizmetler:** ikame araç (arıza, kaza, bakım), kiralama süresince araç tipi ya da adedi değişimi, HGS ve trafik cezalarının dökümle şirkete faturalanması. **Firmanın tesisine teslim yapılmıyor**; sayfada yok. Sayfada "7/24" vaadi yok.
+- Yapısal veri: `Service` (areaServed: Aliağa, İzmir, Manisa), `FAQPage`, `BreadcrumbList`, `ItemList`. Botlara giden sürümde aynı metin (`seo-ld.js` `LANDING_PAGES`, metin `landing.json` `corporate` bloğundan okunuyor).
+- İç bağlantılar: alt bilgi, `/vehicles` sayfasındaki "ayrıca bakın" satırı, ana sayfa ve Hakkımızda'daki "Kurumsal Filo Çözümleri" hizmeti, uzun dönem sayfasının sonundaki bağlantı (önceden ticari sayfaya gidiyordu). `llms.txt` ve site haritasına eklendi.
+- Uzun dönem sayfasının başlığına ve açıklamasına dokunulmadı. İki sayfa aynı aramada yarışmasın diye uzun dönem sayfası "Aliağa aylık kiralama", kurumsal sayfa "İzmir/Manisa şirketler" hedefinde.
+
+**Sıradakiler:**
+
+| # | İş | Kim | Not |
+|---|---|---|---|
+| 1 | `/kurumsal-arac-kiralama`, iki blog yazısı, Ducato sayfası ve `/contact` için "Dizine eklenmesini iste" | Claude (Search Console oturumu açık Chrome'da) | Yayından sonra |
+| 2 | B2B e-postalarındaki bağlantıyı `/uzun-donem-arac-kiralama` yerine `/kurumsal-arac-kiralama` yapmak (UTM aynı kalır) | Karar: sahibi | Bundan sonraki gönderimler için |
+| 3 | "aliağa rent a car" tıklama oranı: ana sayfa başlığı ve açıklaması | Claude | 28 Aralık'tan sonra (başlık değişikliği yasağı bitince) |
+| 4 | Manisa Google profilinin doğrulanması | Sahibi | "manisa araç kiralama" için asıl kaldıraç |
+| 5 | Ölçüm | Claude | 10 Ocak: kurumsal sayfanın dizin durumu ve "kurumsal/filo" aramalarında gösterim |

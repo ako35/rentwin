@@ -112,7 +112,7 @@
     "desc": "Aliağa'daki ofisimizden günlük ve aylık araç kiralayın; İzmir Adnan Menderes Havalimanı'nda teslim ve karşılama talep edin. Bireysel, kurumsal ve uzun dönem filo ihtiyaçları için bakımlı araç seçeneklerimizi inceleyin.",
     "services": [
       { "id": 1, "title": "Bireysel Araç Kiralama" },
-      { "id": 2, "title": "Kurumsal Filo Çözümleri" },
+      { "id": 2, "title": "Kurumsal Filo Çözümleri", "route": "corporateRental" },
       { "id": 3, "title": "Uzun Dönem Kiralama Programları", "route": "longTermRental" },
       { "id": 4, "title": "Minibüs ve Yolcu Vanı Kiralama" },
       { "id": 5, "title": "Havalimanı Teslim & Karşılama" },

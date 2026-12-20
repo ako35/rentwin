@@ -42,6 +42,8 @@ const VehiclesPage = () => {
             {" · "}
             <AppLink to={constants.routes.longTermRental}>{tCommon("nav.longTermRental")}</AppLink>
             {" · "}
+            <AppLink to={constants.routes.corporateRental}>{tCommon("nav.corporateRental")}</AppLink>
+            {" · "}
             <AppLink to={constants.routes.priceList}>{tCommon("nav.priceList")}</AppLink>
           </p>
         </Container>

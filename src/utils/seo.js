@@ -150,7 +150,7 @@ export const itemListLd = ({ name, itemListElement }) => ({
 // pages don't render the full AutoRental block that owns the @id. `path` is
 // the plain/unprefixed form, localized like breadcrumbLd. Mirrors the bot
 // prerender's serviceLd (backend/src/lib/seo-ld.js).
-export const serviceLd = ({ name, serviceType, description, path }) => ({
+export const serviceLd = ({ name, serviceType, description, path, areaServed = ["Aliağa", "İzmir"] }) => ({
   "@context": "https://schema.org",
   "@type": "Service",
   name,
@@ -158,10 +158,7 @@ export const serviceLd = ({ name, serviceType, description, path }) => ({
   description,
   url: `${SITE_URL}${localizePath(path, currentLocale())}`,
   provider: { "@type": "AutoRental", "@id": `${SITE_URL}/#organization`, name: website.businessName },
-  areaServed: [
-    { "@type": "City", name: "Aliağa" },
-    { "@type": "City", name: "İzmir" },
-  ],
+  areaServed: areaServed.map((city) => ({ "@type": "City", name: city })),
 });
 
 // items: [{ name, path }] — the current page is the last item. `path` is
