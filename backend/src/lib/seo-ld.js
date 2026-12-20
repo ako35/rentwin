@@ -734,6 +734,11 @@ const renderLocationDetailBody = ({ locationName, slug, fleet }, locale = "tr") 
       ? `<h2>${htmlEsc(local.faqTitle)}</h2>` +
         local.faq.map((item) => `<h3>${htmlEsc(item.q)}</h3><p>${htmlEsc(item.a)}</p>`).join("")
       : "") +
+    (local?.related?.length
+      ? `<h2>${htmlEsc(local.relatedTitle)}</h2><ul>` +
+        local.related.map((item) => htmlLink(`${SITE_URL}${localizePath(item.path, locale)}`, item.label)).join("") +
+        "</ul>"
+      : "") +
     `<ul>${htmlLink(`${SITE_URL}${localizePath("/vehicles", locale)}`, locale === "en" ? "Browse available vehicles" : "Müsait araçları inceleyin")}` +
     `${htmlLink(`${SITE_URL}${localizePath("/contact", locale)}`, locale === "en" ? "Contact Rentwin" : "Rentwin ile iletişime geçin")}</ul>` +
     "</main>"

@@ -422,3 +422,18 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 | 3 | "aliağa rent a car" tıklama oranı: ana sayfa başlığı ve açıklaması | Claude | 28 Aralık'tan sonra (başlık değişikliği yasağı bitince) |
 | 4 | Manisa Google profilinin doğrulanması | Sahibi | "manisa araç kiralama" için asıl kaldıraç |
 | 5 | Ölçüm | Claude | 10 Ocak: kurumsal sayfanın dizin durumu ve "kurumsal/filo" aramalarında gösterim |
+
+## 20 Aralık 2026: havalimanı sayfası güçlendirildi
+
+**Neden:** `/lokasyonlar/izmir-havalimani` son 28 günde (20 Kas–17 Ara) 190 gösterim aldı, ortalama sıra 68, tıklama yok. Aramalar: "izmir havalimanı araç kiralama" 60 gösterim (sıra 59,7), "araba kiralama" 21 (52), "iç hatlar" 5 (81,8), "dış hatlar" 4 (69,3), "depozitosuz" 1 (42), "fiyatları" 4 (54,5). Havalimanı blog yazısı daha iyi sırada (62 gösterim, sıra 24), ama sayfa ile yazı birbirine bağlanmıyordu. Sayfada araç ve fiyat listesi yoktu, bot HTML'inde yalnızca 3 iç bağlantı vardı.
+
+**Sahibinin teyit ettiği bilgiler (20 Aralık):** teslim iç hatlar ve dış hatlar terminalinin ikisinde de yapılıyor; havalimanı teslimi ücretli (tutar sayfaya yazılmaz, rezervasyon teyidinde bildirilir); araç müsaitse aynı gün teslim olur; dönüşte araç havalimanında iade edilebilir.
+
+**Yapılanlar (TR + EN, sayfa ve bot HTML'i aynı):**
+- Araçlar ve en düşük günlük fiyatları listesi (Manisa'daki bölüm; `fleetTitle` ile açılıyor, veri araç kayıtlarından geliyor).
+- "Neden Rentwin" maddeleri: iç/dış hatlar, havalimanında iade, aynı gün teslim.
+- 5 yeni SSS (toplam 11): hangi terminal, havalimanında iade, aynı gün, teslim ücreti, depozitosuz.
+- "İlgili sayfalar": havalimanı blog rehberi, fiyatlar, uzun dönem, Aliağa ofisi (`detail.local.<slug>.related`).
+- Meta açıklaması iç/dış hatlar ve iade ile güncellendi; başlık değişmedi.
+
+**Sıradaki:** blog yazısından bu sayfaya bağlantı (yazı admin panelinde; sahibinin onayıyla). Ölçüm 10 Ocak'ta, kurumsal sayfayla birlikte.

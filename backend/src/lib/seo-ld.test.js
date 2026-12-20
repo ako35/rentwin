@@ -72,6 +72,20 @@ for (const [path, locale] of [
   });
 }
 
+test("crawler airport page: fleet with prices, terminals, airport return and related links", () => {
+  const fleet = [{ id: "egea-1", brand: "FIAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 2500, createdAt: new Date("2026-01-01T00:00:00Z") }];
+  const tr = buildHead({ path: "/lokasyonlar/izmir-havalimani", locationName: "İzmir Havalimanı", slug: "izmir-havalimani", fleet });
+  assert.match(tr.bodyHtml, /\/vehicles\/egea-1">Fiat Egea<\/a> günlük 2\.500 TL/);
+  assert.ok(tr.bodyHtml.includes("dış hatlar"));
+  assert.match(tr.bodyHtml, /<h2>İlgili sayfalar<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/blog\/izmir-adnan-menderes-havalimani-nda-arac-kiralama-rehberi">/);
+  const faq = tr.jsonLd.find((node) => node["@type"] === "FAQPage");
+  assert.equal(faq.mainEntity.length, 11);
+
+  const en = buildHead({ path: "/en/lokasyonlar/izmir-havalimani", locationName: "İzmir Havalimanı", slug: "izmir-havalimani", fleet }).bodyHtml;
+  assert.ok(en.includes("Cars you can collect at İzmir Airport, with prices"));
+  assert.match(en, /<h2>Related pages<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/en\/blog\/izmir-adnan-menderes/);
+});
+
 test("crawler location body for Bursa explains address delivery in both languages", () => {
   const tr = buildHead({
     path: "/lokasyonlar/bursa",

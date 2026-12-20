@@ -14,7 +14,7 @@
       },
       "izmir-havalimani": {
         "seoTitle": "İzmir Airport Car Rental | Adnan Menderes Delivery – Rentwin",
-        "seoDescription": "Car delivery and meet-and-greet at İzmir Adnan Menderes Airport, ready when you land. No deposit, daily and monthly rental, clear prices excluding VAT.",
+        "seoDescription": "Car delivery at İzmir Adnan Menderes Airport's domestic and international terminals; return the car at the airport. No deposit, daily and monthly rental, clear prices excluding VAT.",
         "heading": "İzmir Airport Car Rental"
       },
       "manisa": {
@@ -106,10 +106,13 @@
       "izmir-havalimani": {
         "title": "Car delivery at Adnan Menderes Airport",
         "lead": "Flying into İzmir? Collect your car at İzmir Adnan Menderes Airport. You request airport delivery and meet-and-greet when you book, and after landing you drive straight to Aliağa, central İzmir or your holiday spot.",
+        "fleetTitle": "Cars you can collect at İzmir Airport, with prices",
+        "fleetIntro": "Our İzmir Airport car rental prices depend on the vehicle. We bring any car on this list to the airport to match your booking. Prices are daily list prices excluding VAT; the airport delivery fee is quoted separately, and monthly prices are on the price list.",
         "why": [
-          "Vehicle delivery and meet-and-greet at the airport are requested when you book",
+          "Vehicle delivery and meet-and-greet at the domestic and international terminals",
+          "Return the car at the airport before your flight home",
+          "Same-day airport delivery when a car is available",
           "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
-          "Roomy vehicles for groups and trips with lots of luggage",
           "Daily and monthly rental, with every vehicle's price shown up front (excluding VAT)",
           "Drive straight from the airport to Aliağa, Foça, Çandarlı and central İzmir"
         ],
@@ -120,6 +123,7 @@
         ],
         "paragraphs": [
           "Rentwin's office is in Aliağa, and we deliver cars with meet-and-greet to İzmir Adnan Menderes Airport by reservation. The airport is about 85 km from Aliağa, roughly an hour's drive depending on traffic.",
+          "We hand over your car at the domestic or the international terminal, depending on your flight, and on the way back you can leave the car at the airport and go straight to your plane. Airport delivery carries a fee, which is quoted in your booking confirmation.",
           "Visitors working at STAR Refinery, Petkim or the Aliağa port, and holidaymakers heading to Foça and Çandarlı, can collect their car at the airport and set off straight away. If you will be working in the area for weeks, a monthly rental is considerably cheaper than the daily rate."
         ],
         "faqTitle": "İzmir Airport car rental: frequently asked questions",
@@ -129,8 +133,28 @@
             "a": "Yes. We offer vehicle delivery and meet-and-greet at the airport. Select airport meet-and-greet when booking and send us your flight details; handover details are confirmed in your booking confirmation."
           },
           {
+            "q": "Domestic or international: which terminal do I collect the car at?",
+            "a": "Both. We hand over your car at İzmir Adnan Menderes Airport's domestic or international terminal, depending on your flight. Just send us your flight details when you book."
+          },
+          {
+            "q": "Can I return the car at the airport?",
+            "a": "Yes. We collect the car at the airport before your flight home. Give the return time to match your flight when you book."
+          },
+          {
+            "q": "Can I rent a car at the airport on the same day?",
+            "a": "Yes, we can deliver to the airport on the same day when a car is available. For same-day requests call 0507 350 31 35 or 0552 961 50 50, or message us on WhatsApp."
+          },
+          {
+            "q": "Is there a fee for airport delivery?",
+            "a": "Yes, airport delivery carries a fee on top of the rental. The fee is quoted in your booking confirmation."
+          },
+          {
             "q": "What documents do I need to rent a car at the airport?",
             "a": "Bring your valid driving licence, your Turkish ID card (passport for foreign nationals) and a credit card in your own name to the handover at the airport. You need to be at least 25 with a licence held for at least 3 years; no deposit is taken."
+          },
+          {
+            "q": "Do you rent cars at İzmir Airport without a deposit?",
+            "a": "Yes. We take no deposit; your ID, your driving licence and a credit card in your own name are enough."
           },
           {
             "q": "How long does it take to get from the airport to Aliağa?",
@@ -147,6 +171,25 @@
           {
             "q": "Can I rent a car monthly from the airport?",
             "a": "Yes. If you will be working in the area for weeks or months, a monthly rental is considerably cheaper than renting the same car at the daily rate. Monthly prices exclude VAT."
+          }
+        ],
+        "relatedTitle": "Related pages",
+        "related": [
+          {
+            "label": "Guide to renting a car at İzmir Adnan Menderes Airport",
+            "path": "/blog/izmir-adnan-menderes-havalimani-nda-arac-kiralama-rehberi"
+          },
+          {
+            "label": "Car Rental Prices",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Long-Term Car Rental",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Rentwin Aliağa Office",
+            "path": "/lokasyonlar/aliaga"
           }
         ]
       },

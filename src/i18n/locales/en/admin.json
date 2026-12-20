@@ -910,7 +910,10 @@
         "swapNew": "New car {{plate}} filed",
         "swapStamp": "{{name}} · {{date}}",
         "swapSaved": "KABİS status saved.",
-        "swapError": "Couldn't save the KABİS status."
+        "swapError": "Couldn't save the KABİS status.",
+        "hintClosed": "The contract is closed, but you can still enter the KABİS filing here.",
+        "saveClosed": "Save KABİS details",
+        "discardClosed": "Discard"
       },
       "signature": {
         "title": "Signature Tracking",

@@ -259,6 +259,21 @@ const LocationDetailPage = () => {
           </>
         )}
 
+        {/* Related pages (airport → blog guide, prices, ...). Mirrored in seo-ld.js. */}
+        {Array.isArray(local?.related) && local.related.length > 0 && (
+          <>
+            <Spacer />
+            <h2 className="location-detail__subtitle">{local.relatedTitle}</h2>
+            <ul className="location-detail__related">
+              {local.related.map((item) => (
+                <li key={item.path}>
+                  <AppLink to={item.path}>{item.label}</AppLink>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+
         <Spacer />
         <h2 className="location-detail__subtitle">
           <BsGeoAltFill /> {t("detail.mapTitle", { name })}

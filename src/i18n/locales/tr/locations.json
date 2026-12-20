@@ -14,7 +14,7 @@
       },
       "izmir-havalimani": {
         "seoTitle": "İzmir Havalimanı Araç Kiralama | Adnan Menderes Teslim – Rentwin",
-        "seoDescription": "İzmir Adnan Menderes Havalimanı'nda araç teslimi ve karşılama; inişten sonra aracınız hazır. Depozito yok, günlük ve aylık kiralama, KDV hariç açık fiyatlar.",
+        "seoDescription": "İzmir Adnan Menderes Havalimanı'nda iç ve dış hatlarda araç teslimi; dönüşte aracı havalimanında bırakın. Depozito yok, günlük ve aylık kiralama, KDV hariç açık fiyatlar.",
         "heading": "İzmir Havalimanı Araç Kiralama"
       },
       "manisa": {
@@ -106,10 +106,13 @@
       "izmir-havalimani": {
         "title": "Adnan Menderes Havalimanı'nda araç teslimi",
         "lead": "İzmir'e uçakla geliyorsanız aracınızı İzmir Adnan Menderes Havalimanı'nda teslim alın. Havalimanı teslimini ve karşılamayı rezervasyon sırasında talep edersiniz; inişten sonra aracınızla doğrudan Aliağa'ya, İzmir merkezine ya da tatil yerinize yola çıkarsınız.",
+        "fleetTitle": "İzmir Havalimanı'nda teslim alabileceğiniz araçlar ve fiyatlar",
+        "fleetIntro": "İzmir Havalimanı araç kiralama fiyatlarımız araca göre değişir. Listedeki her aracı rezervasyonunuza göre havalimanına getiriyoruz. Fiyatlar KDV hariç günlük liste fiyatıdır; havalimanı teslim ücreti ayrıca bildirilir, aylık kiralama fiyatları fiyat listesindedir.",
         "why": [
-          "Havalimanında araç teslimi ve karşılama, rezervasyon sırasında talep edilir",
+          "İç hatlar ve dış hatlar terminalinde araç teslimi ve karşılama",
+          "Dönüş uçuşunuzdan önce aracı havalimanında bırakabilirsiniz",
+          "Araç müsaitse aynı gün havalimanı teslimi",
           "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
-          "Kalabalık gruplar ve bol bagajlı yolculuklar için geniş araç seçenekleri",
           "Günlük ve aylık kiralama; her aracın fiyatı açıkça yazılı (KDV hariç)",
           "Havalimanından Aliağa, Foça, Çandarlı ve İzmir merkezine doğrudan yolculuk"
         ],
@@ -120,6 +123,7 @@
         ],
         "paragraphs": [
           "Rentwin'in ofisi Aliağa'dadır; İzmir Adnan Menderes Havalimanı'na araç teslimi ve karşılama hizmetini rezervasyonla veriyoruz. Havalimanı ile Aliağa arası yaklaşık 85 km'dir ve trafiğe bağlı olarak araçla 1 saat civarı sürer.",
+          "Aracınızı uçuşunuza göre iç hatlar ya da dış hatlar terminalinde teslim ediyoruz; dönüşte de aracı havalimanında bırakıp uçağınıza geçebilirsiniz. Havalimanı teslimi ücretlidir, ücret rezervasyon teyidinde bildirilir.",
           "STAR Rafineri, Petkim ya da Aliağa limanındaki işler için gelenler, Foça ve Çandarlı'ya tatile gidenler aracını havalimanında teslim alıp doğrudan yola çıkabilir. Bölgede haftalarca çalışacaksanız aylık kiralama, günlük tarifeye göre belirgin şekilde daha avantajlıdır."
         ],
         "faqTitle": "İzmir Havalimanı araç kiralama: sık sorulan sorular",
@@ -129,8 +133,28 @@
             "a": "Evet. Havalimanında araç teslimi ve karşılama hizmeti veriyoruz. Rezervasyon sırasında havalimanı karşılamayı seçip uçuş bilgilerinizi iletmeniz yeterli; teslim ayrıntıları rezervasyon teyidinde netleşir."
           },
           {
+            "q": "İç hatlar mı, dış hatlar mı? Aracı hangi terminalde teslim alırım?",
+            "a": "İkisinde de. Aracınızı uçuşunuza göre İzmir Adnan Menderes Havalimanı'nın iç hatlar ya da dış hatlar terminalinde teslim ediyoruz. Rezervasyonda uçuş bilgilerinizi iletmeniz yeterli."
+          },
+          {
+            "q": "Aracı dönüşte havalimanında bırakabilir miyim?",
+            "a": "Evet. Dönüş uçuşunuzdan önce aracı havalimanında teslim alıyoruz. İade saatini uçuşunuza göre rezervasyonda belirtin."
+          },
+          {
+            "q": "Havalimanında aynı gün araç kiralayabilir miyim?",
+            "a": "Evet, araç müsaitse aynı gün havalimanı teslimi yapabiliyoruz. Aynı gün için 0507 350 31 35 ya da 0552 961 50 50 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."
+          },
+          {
+            "q": "Havalimanı teslimi ücretli mi?",
+            "a": "Evet, havalimanında teslim için araç kirasına ek olarak bir teslim ücreti alınır. Ücret rezervasyon teyidinde bildirilir."
+          },
+          {
             "q": "Havalimanında araç kiralamak için hangi belgeler gerekli?",
             "a": "Havalimanında teslim alırken geçerli sürücü belgenizi, T.C. kimlik kartınızı (yabancı uyruklular için pasaport) ve kendi adınıza kredi kartınızı yanınızda bulundurun. Kiralama için en az 25 yaş ve en az 3 yıllık ehliyet şartı aranır; depozito alınmaz."
+          },
+          {
+            "q": "İzmir Havalimanı'nda depozitosuz araç kiralama yapıyor musunuz?",
+            "a": "Evet. Depozito talep etmiyoruz; kimliğiniz, ehliyetiniz ve kendi adınıza kredi kartınız yeterli."
           },
           {
             "q": "Havalimanından Aliağa'ya ne kadar sürede ulaşırım?",
@@ -147,6 +171,25 @@
           {
             "q": "Havalimanından aylık araç kiralayabilir miyim?",
             "a": "Evet. Bölgede haftalarca ya da aylarca çalışacaksanız aylık kiralama, aynı aracı günlük tarifeyle kiralamaya göre belirgin şekilde daha avantajlıdır. Aylık fiyatlar KDV hariçtir."
+          }
+        ],
+        "relatedTitle": "İlgili sayfalar",
+        "related": [
+          {
+            "label": "İzmir Adnan Menderes Havalimanı'nda araç kiralama rehberi",
+            "path": "/blog/izmir-adnan-menderes-havalimani-nda-arac-kiralama-rehberi"
+          },
+          {
+            "label": "Araç Kiralama Fiyatları",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Uzun Dönem Araç Kiralama",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Rentwin Aliağa Ofisi",
+            "path": "/lokasyonlar/aliaga"
           }
         ]
       },
