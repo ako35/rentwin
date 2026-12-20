@@ -417,7 +417,7 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 | # | İş | Kim | Not |
 |---|---|---|---|
-| 1 | `/kurumsal-arac-kiralama`, iki blog yazısı, Ducato sayfası ve `/contact` için "Dizine eklenmesini iste" | Claude (Search Console oturumu açık Chrome'da) | Yayından sonra |
+| 1 | ~~`/kurumsal-arac-kiralama`, iki blog yazısı, Ducato sayfası ve `/contact` için "Dizine eklenmesini iste"~~ | Yapıldı (20 Aralık, sahibinin onayıyla) | Beşinde de "Dizine eklenmesi istendi" çıktı. Kurumsal sayfa o an "URL Google'da yok" durumundaydı. |
 | 2 | B2B e-postalarındaki bağlantıyı `/uzun-donem-arac-kiralama` yerine `/kurumsal-arac-kiralama` yapmak (UTM aynı kalır) | Karar: sahibi | Bundan sonraki gönderimler için |
 | 3 | "aliağa rent a car" tıklama oranı: ana sayfa başlığı ve açıklaması | Claude | 28 Aralık'tan sonra (başlık değişikliği yasağı bitince) |
 | 4 | Manisa Google profilinin doğrulanması | Sahibi | "manisa araç kiralama" için asıl kaldıraç |
