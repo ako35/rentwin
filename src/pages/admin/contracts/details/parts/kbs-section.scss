@@ -154,6 +154,12 @@
     &:hover { background-color: rgba(v.$color1, 0.16); }
   }
 
+  // Closed contract: the card saves its own edits (page "Kaydet" is hidden).
+  &__kbs-locked-save {
+    @include m.flexbox(row, flex-start, center, 0.5rem);
+    margin-top: 0.9rem;
+  }
+
   &__kbs-released {
     margin-top: 0.75rem;
     padding-top: 0.65rem;

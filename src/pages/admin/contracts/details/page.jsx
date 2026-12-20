@@ -201,13 +201,15 @@ const ContractDetail = () => {
     services.contract.reopenContract, "reopenConfirmTitle", "reopenConfirmText", "reopenedSuccess"
   );
 
-  // A closed contract hides "Kaydet" (see ContractActions), so releasing a
-  // still-filed KABİS record after close can't ride the normal form-save —
-  // it patches straight through, same as cancel/reopen/return above.
-  const handleKbsReleaseLocked = async () => {
+  // A closed contract hides "Kaydet" (see ContractActions), so KABİS edits
+  // made after close (a filing that was forgotten, a wrong date or portal, the
+  // release) can't ride the normal form-save — they patch straight through,
+  // same as cancel/reopen/return above. Everything else on the form is locked,
+  // so the rest of the DTO is just the saved contract echoed back.
+  const handleKbsSaveLocked = async (overrides = {}) => {
     setUpdating(true);
     try {
-      const dto = buildContractDto({ ...formik.values, kbsReleasedAt: moment().toISOString() });
+      const dto = buildContractDto({ ...formik.values, ...overrides });
       await services.contract.updateContract(formik.values.carId, contractId, dto);
       utils.functions.swalToast(t("reservations.toasts.updateSuccess"), "success");
       loadData();
@@ -350,15 +352,16 @@ const ContractDetail = () => {
                 extensions={extensions}
               />
             </fieldset>
-            {/* KABİS release stays usable after the contract closes — a
-                still-filed rental can be released days later — so this card
-                sits outside the fieldset that locks the rest of the form;
-                `locked` still keeps its own filing fields read-only. */}
+            {/* KABİS stays editable after the contract closes — a forgotten
+                filing can be entered, and a still-filed rental released, days
+                later — so this card sits outside the fieldset that locks the
+                rest of the form and saves itself (onSaveLocked) while closed. */}
             {!isCreate && (
               <KbsSection
                 formik={formik}
                 locked={locked}
-                onReleaseLocked={handleKbsReleaseLocked}
+                onReleaseLocked={() => handleKbsSaveLocked({ kbsReleasedAt: moment().toISOString() })}
+                onSaveLocked={() => handleKbsSaveLocked()}
                 contractId={contractId}
                 vehicleChanges={vehicleChanges}
               />
