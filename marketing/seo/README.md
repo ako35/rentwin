@@ -441,3 +441,17 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **21 Aralık:** sahibinin onayıyla havalimanı blog rehberinin giriş paragrafındaki "havalimanına araç teslimi ve karşılama hizmeti" ifadesi `/lokasyonlar/izmir-havalimani` sayfasına bağlandı (admin → Blog, Quill bağlantı aracı). Quill kaydederken yazıdaki tüm bağlantılara `target="_blank"` ekledi; SEO açısından sorun değil.
 
 **Sıradaki:** Ölçüm 10 Ocak'ta, kurumsal sayfayla birlikte.
+
+## 21 Aralık 2026: Manisa sayfası güçlendirildi
+
+**Search Console (20 Kas–17 Ara):** `/lokasyonlar/manisa` 22 gösterim, 1 tıklama, sıra 7,2; `/en/lokasyonlar/manisa` 29 gösterim, sıra 29,6. Aramaların çoğu yabancı dilde: "car rental manisa" 9 (sıra 17,8), "location voiture manisa" 6, "autovermietung manisa" 5. "manisa araç kiralama" 1 gösterim, sıra 27. Sayfada araç ve fiyat listesi, ofis şeması ve 4 soru zaten vardı; eksik olan ilgili sayfalar ve ilçe/kurumsal soruları.
+
+**Sahibinin teyidi (21 Aralık):** Manisa'da teslim yalnızca Muradiye'deki ofiste (ilçelere ya da adrese teslim yok). Aracın ofise getirilme süresi sayfaya yazılmayacak.
+
+**Yapılanlar (TR + EN, sayfa ve bot HTML'i aynı):**
+- 4 yeni SSS (toplam 8): Turgutlu/Akhisar/Salihli/Saruhanlı'dan gelenler aracı nereden alır (ofisten), aylık kiralama, şirketler için birden fazla araç (ikame araç, araç değişimi, HGS/ceza dökümü; teslim ofiste), belgeler ve depozito.
+- "İlgili sayfalar": kurumsal, ticari, uzun dönem, fiyatlar.
+- Kurumsal sayfanın "Hizmet Verdiğimiz Bölgeler" kartları artık Aliağa ofisi, İzmir Havalimanı ve Manisa ofisi sayfalarına bağlanıyor (`regions[].path`).
+- Başlık değişmedi.
+
+**Asıl kaldıraç hâlâ sitenin dışında:** Manisa Google İşletme Profili doğrulaması (sahibi, dükkânda video) ve ardından ilk yorumlar.

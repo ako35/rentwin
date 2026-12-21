@@ -185,15 +185,21 @@
     "regions": [
       {
         "title": "Aliağa",
-        "text": "Merkez ofisimiz Aliağa'da, Atatürk Mahallesi 356. Sokak'ta. Aliağa'daki sanayi tesislerinde ve ALOSBİ'de çalışan firmalar araç teslimi, değişimi ve sözleşme işlemleri için İzmir'e gitmeden ofisimize gelebilir."
+        "text": "Merkez ofisimiz Aliağa'da, Atatürk Mahallesi 356. Sokak'ta. Aliağa'daki sanayi tesislerinde ve ALOSBİ'de çalışan firmalar araç teslimi, değişimi ve sözleşme işlemleri için İzmir'e gitmeden ofisimize gelebilir.",
+        "path": "/lokasyonlar/aliaga",
+        "linkLabel": "Aliağa ofisi"
       },
       {
         "title": "İzmir",
-        "text": "İzmir'deki firmalar araçlarını Aliağa ofisimizden ya da talep ederlerse İzmir Adnan Menderes Havalimanı'nda teslim alabilir. Havalimanında teslimi teklif ya da rezervasyon sırasında belirtmeniz yeterli."
+        "text": "İzmir'deki firmalar araçlarını Aliağa ofisimizden ya da talep ederlerse İzmir Adnan Menderes Havalimanı'nda teslim alabilir. Havalimanında teslimi teklif ya da rezervasyon sırasında belirtmeniz yeterli.",
+        "path": "/lokasyonlar/izmir-havalimani",
+        "linkLabel": "İzmir Havalimanı teslimi"
       },
       {
         "title": "Manisa",
-        "text": "Manisa ofisimiz Yunusemre'de, Muradiye Mahallesi'nde. Manisa Organize Sanayi Bölgesi ve çevresindeki firmalar için araçlar rezervasyona göre bu ofise getirilir; teslim Manisa'da yapılır."
+        "text": "Manisa ofisimiz Yunusemre'de, Muradiye Mahallesi'nde. Manisa Organize Sanayi Bölgesi ve çevresindeki firmalar için araçlar rezervasyona göre bu ofise getirilir; teslim Manisa'da yapılır.",
+        "path": "/lokasyonlar/manisa",
+        "linkLabel": "Manisa ofisi"
       }
     ],
     "whyTitle": "Kurumsal Kiralamada Neler Var?",

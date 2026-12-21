@@ -240,16 +240,51 @@
             "a": "Aracınızı Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa adresindeki ofisimizden teslim alabilirsiniz. Ofisimiz haftanın 7 günü, 24 saat açıktır."
           },
           {
+            "q": "Turgutlu, Akhisar, Salihli ya da Saruhanlı'dan geliyorum; aracı nereden alırım?",
+            "a": "Manisa'daki teslim noktamız Muradiye'deki ofisimizdir; ilçelerden gelen müşterilerimiz de aracını Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, Yunusemre adresindeki ofisten teslim alır."
+          },
+          {
             "q": "Manisa'da aynı gün araç kiralayabilir miyim?",
             "a": "Araçlar çoğunlukla rezervasyona göre Manisa ofisine getirildiği için önceden rezervasyon yapmanızı öneririz. Aynı gün araç için 0507 350 31 35 ya da 0552 961 50 50 numarasını arayın veya WhatsApp'tan yazın; müsaitliğe göre yardımcı oluruz."
+          },
+          {
+            "q": "Manisa'da aylık araç kiralama yapıyor musunuz?",
+            "a": "Evet. Günlük kiralamanın yanında aylık kiralama da yapıyoruz; haftalarca sürecek işlerde aylık kiralama günlük tarifeye göre daha avantajlıdır. Fiyatlarımız KDV hariçtir; tüm araçların aylık fiyatları Araç Kiralama Fiyatları sayfasındadır."
           },
           {
             "q": "Manisa OSB'deki bir iş için araç kiralayabilir miyim?",
             "a": "Evet. Manisa Organize Sanayi Bölgesi'ndeki işler için binek araçların yanında hafif ticari, panelvan ve çift kabin seçeneklerimiz var. Haftalarca sürecek işlerde aylık kiralama, günlük tarifeye göre daha avantajlıdır."
           },
           {
+            "q": "Şirketimiz için Manisa'da birden fazla araç kiralayabilir miyim?",
+            "a": "Evet. Manisa OSB ve çevresindeki şirketlere günlük, aylık ve uzun dönem kiralama yapıyoruz. Arıza ya da bakımda ikame araç veriyor, ihtiyacınız değişince aracı değiştiriyor, HGS ve trafik cezalarının dökümünü toplu olarak iletiyoruz. Araçlar Manisa ofisimizde teslim edilir."
+          },
+          {
             "q": "Aracı Manisa dışında bırakabilir miyim?",
             "a": "Evet. Aracı Manisa'da teslim alıp farklı bir noktada, örneğin Aliağa ofisimizde ya da İzmir Adnan Menderes Havalimanı'nda bırakmak mümkündür; bu durumda sözleşmeye tek yön ücreti eklenir. Bırakmak istediğiniz yeri rezervasyonda belirtin."
+          },
+          {
+            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+          }
+        ],
+        "relatedTitle": "İlgili sayfalar",
+        "related": [
+          {
+            "label": "Kurumsal Araç Kiralama: İzmir, Aliağa ve Manisa",
+            "path": "/kurumsal-arac-kiralama"
+          },
+          {
+            "label": "Ticari Araç Kiralama",
+            "path": "/ticari-arac-kiralama"
+          },
+          {
+            "label": "Uzun Dönem Araç Kiralama",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Araç Kiralama Fiyatları",
+            "path": "/arac-kiralama-fiyatlari"
           }
         ]
       }

@@ -248,6 +248,19 @@ $tint-border: rgba(62, 184, 70, 0.22);
     }
   }
 
+  &__region-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: v.$color1;
+    text-decoration: none;
+
+    &:hover { color: v.$color2; }
+  }
+
   &__type-icon {
     @include m.flexbox(row, center, center);
     width: 46px;

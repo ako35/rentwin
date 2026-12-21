@@ -267,6 +267,11 @@ const LandingPage = ({ variant }) => {
                   <article key={region.title} className="landing__type">
                     <h3>{region.title}</h3>
                     <p>{region.text}</p>
+                    {region.path && (
+                      <AppLink to={region.path} className="landing__region-link">
+                        {region.linkLabel} <BsArrowRight aria-hidden="true" />
+                      </AppLink>
+                    )}
                   </article>
                 ))}
               </div>

@@ -86,6 +86,20 @@ test("crawler airport page: fleet with prices, terminals, airport return and rel
   assert.match(en, /<h2>Related pages<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/en\/blog\/izmir-adnan-menderes/);
 });
 
+test("Manisa page: district pick-up FAQ, related links; corporate regions link to the office pages", () => {
+  const tr = buildHead({ path: "/lokasyonlar/manisa", locationName: "Manisa", slug: "manisa" });
+  assert.ok(tr.bodyHtml.includes("Turgutlu, Akhisar, Salihli"));
+  assert.match(tr.bodyHtml, /<h2>İlgili sayfalar<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/kurumsal-arac-kiralama">/);
+  assert.equal(tr.jsonLd.find((node) => node["@type"] === "FAQPage").mainEntity.length, 8);
+  const en = buildHead({ path: "/en/lokasyonlar/manisa", locationName: "Manisa", slug: "manisa" }).bodyHtml;
+  assert.match(en, /\/en\/kurumsal-arac-kiralama">Corporate Car Rental/);
+
+  const corp = buildHead({ path: "/kurumsal-arac-kiralama", fleet: [] }).bodyHtml;
+  assert.match(corp, /<a href="https:\/\/rentwin\.com\.tr\/lokasyonlar\/manisa">Manisa ofisi<\/a>/);
+  const corpEn = buildHead({ path: "/en/kurumsal-arac-kiralama", fleet: [] }).bodyHtml;
+  assert.match(corpEn, /\/en\/lokasyonlar\/manisa">Manisa office<\/a>/);
+});
+
 test("crawler location body for Bursa explains address delivery in both languages", () => {
   const tr = buildHead({
     path: "/lokasyonlar/bursa",

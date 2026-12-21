@@ -240,16 +240,51 @@
             "a": "You can pick up your car at our office at Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa. The office is open 24 hours a day, 7 days a week."
           },
           {
+            "q": "I'm coming from Turgutlu, Akhisar, Salihli or Saruhanlı; where do I collect the car?",
+            "a": "Our pick-up point in Manisa is our office in Muradiye; customers coming from the districts also collect their car at the office at Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, Yunusemre."
+          },
+          {
             "q": "Can I rent a car in Manisa on the same day?",
             "a": "Cars are mostly brought to the Manisa office per booking, so we recommend booking ahead. For a same-day car, call 0507 350 31 35 or 0552 961 50 50, or message us on WhatsApp and we will help depending on availability."
+          },
+          {
+            "q": "Do you offer monthly car rental in Manisa?",
+            "a": "Yes. Alongside daily rental we offer monthly rental; for work that lasts weeks, a monthly rental is cheaper than the daily rate. Our prices exclude VAT; monthly prices for every vehicle are on the Car Rental Prices page."
           },
           {
             "q": "Can I rent a car for work at Manisa OSB?",
             "a": "Yes. For work in the Manisa Organised Industrial Zone we offer light commercial vans, panel vans and double-cab pickups as well as cars. For jobs that last weeks, monthly rental works out better than the daily rate."
           },
           {
+            "q": "Can my company rent several cars in Manisa?",
+            "a": "Yes. We provide daily, monthly and long-term rental to companies in and around Manisa OSB. We supply a replacement car during breakdowns or servicing, swap the car when your needs change, and send a combined statement of motorway tolls (HGS) and traffic fines. Cars are handed over at our Manisa office."
+          },
+          {
             "q": "Can I return the car outside Manisa?",
             "a": "Yes. You can pick up the car in Manisa and return it elsewhere, for example at our Aliağa office or İzmir Adnan Menderes Airport; a one-way fee is then added to the contract. Tell us where you want to return it when you book."
+          },
+          {
+            "q": "What do I need to rent a car, and do you take a deposit?",
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+          }
+        ],
+        "relatedTitle": "Related pages",
+        "related": [
+          {
+            "label": "Corporate Car Rental: İzmir, Aliağa and Manisa",
+            "path": "/kurumsal-arac-kiralama"
+          },
+          {
+            "label": "Commercial Vehicle Rental",
+            "path": "/ticari-arac-kiralama"
+          },
+          {
+            "label": "Long-Term Car Rental",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Car Rental Prices",
+            "path": "/arac-kiralama-fiyatlari"
           }
         ]
       }

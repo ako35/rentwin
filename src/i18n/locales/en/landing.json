@@ -185,15 +185,21 @@
     "regions": [
       {
         "title": "Aliağa",
-        "text": "Our main office is in Aliağa, on 356. Sokak in Atatürk Mahallesi. Companies at Aliağa's industrial sites and ALOSBİ can come to our office for vehicle pick-up, swaps and contracts without travelling to İzmir."
+        "text": "Our main office is in Aliağa, on 356. Sokak in Atatürk Mahallesi. Companies at Aliağa's industrial sites and ALOSBİ can come to our office for vehicle pick-up, swaps and contracts without travelling to İzmir.",
+        "path": "/lokasyonlar/aliaga",
+        "linkLabel": "Aliağa office"
       },
       {
         "title": "İzmir",
-        "text": "Companies in İzmir can pick up their vehicles at our Aliağa office or, on request, at İzmir Adnan Menderes Airport. Just mention airport delivery when you ask for a quote or book."
+        "text": "Companies in İzmir can pick up their vehicles at our Aliağa office or, on request, at İzmir Adnan Menderes Airport. Just mention airport delivery when you ask for a quote or book.",
+        "path": "/lokasyonlar/izmir-havalimani",
+        "linkLabel": "İzmir Airport delivery"
       },
       {
         "title": "Manisa",
-        "text": "Our Manisa office is in Yunusemre, in Muradiye Mahallesi. For companies in and around the Manisa Organised Industrial Zone, vehicles are brought to this office to match the booking, and hand-over takes place in Manisa."
+        "text": "Our Manisa office is in Yunusemre, in Muradiye Mahallesi. For companies in and around the Manisa Organised Industrial Zone, vehicles are brought to this office to match the booking, and hand-over takes place in Manisa.",
+        "path": "/lokasyonlar/manisa",
+        "linkLabel": "Manisa office"
       }
     ],
     "whyTitle": "What Corporate Rental Includes",

@@ -1163,7 +1163,13 @@ const renderLandingBody = ({ page, canonicalPath, vehicles, priceRows = [] }, lo
     "</section>" +
     (copy.regions && copy.regions.length
       ? `<section><h2>${htmlEsc(copy.regionsTitle)}</h2>` +
-        copy.regions.map((r) => `<h3>${htmlEsc(r.title)}</h3><p>${htmlEsc(r.text)}</p>`).join("") +
+        copy.regions
+          .map(
+            (r) =>
+              `<h3>${htmlEsc(r.title)}</h3><p>${htmlEsc(r.text)}</p>` +
+              (r.path ? `<p><a href="${htmlEsc(`${SITE_URL}${localizePath(r.path, locale)}`)}">${htmlEsc(r.linkLabel)}</a></p>` : "")
+          )
+          .join("") +
         "</section>"
       : "") +
     `<section><h2>${htmlEsc(copy.whyTitle)}</h2><ul>${copy.why.map((w) => `<li>${htmlEsc(w)}</li>`).join("")}</ul></section>` +
