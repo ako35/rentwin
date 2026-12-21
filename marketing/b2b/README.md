@@ -332,6 +332,8 @@ Zamanlanmış görev `rentwin-manisa-hatirlatma` her gün 09:30'da listeyi ve ik
 
 Gönderim kaydı:
 
+- **Tamamlandı (21 Aralık 2026):** 122 firmadan 120'sine hatırlatma gitti, 2 firma atlandı. Webmail oturumu sık sık kapandığı için gönderim takvimin gerisinde kaldı. Kalanlar sahibinin onayıyla 20 Aralık'ta (44) ve 21 Aralık'ta (76) gönderildi. 20 Aralık'ta paralel bir oturum bir firmaya aynı hatırlatmayı iki kez gönderdi. Her parti Gönderilenler'den doğrulandı.
+
 ## Yeni firma listesi (14 Aralık 2026; hepsi 15 Aralık'ta gönderildi)
 
 **Neden:** Sahibi 14 Aralık'ta Aliağa ve Manisa'da daha önce ulaşılmamış firmalara da yazılmasını istedi.
