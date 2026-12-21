@@ -97,7 +97,7 @@ const Tutanak = ({ data, p, signature }) => {
 
       <section className="tut-diagram">
         <h3>{k("damageTitle")}</h3>
-        <VehicleDiagram bodyType={data.bodyType} />
+        <VehicleDiagram family={data.diagramFamily} />
       </section>
 
       <section className="tut-equip">

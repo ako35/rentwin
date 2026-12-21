@@ -1,5 +1,6 @@
 import moment from "moment/moment";
 import { computeRentalTerm } from "../details/contract-helpers";
+import { diagramFamily } from "./vehicle-views";
 
 // Contract pick-up / drop-off are stored as wall-clock instants (the operator's
 // "09.09 21:00" is persisted as 2026-09-09T21:00:00Z), and the rental-term maths
@@ -79,7 +80,7 @@ export const buildPrintData = (c, p, tc) => {
     fuelType: car.fuelType ? tc(`options.fuelTypes.${car.fuelType}`) : "—",
     color: car.color || "—",
     chassisNo: car.chassisNo || "—",
-    bodyType: car.bodyType || "BINEK",
+    diagramFamily: diagramFamily(car),
     pickUp: fmtDateTime(start),
     dropOff: fmtDateTime(c.dropOffTime),
     pickUpLocation: c.pickUpLocation || "—",
