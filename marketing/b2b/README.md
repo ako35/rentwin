@@ -399,5 +399,7 @@ Gönderim kaydı:
 
 Gönderim kaydı:
 - **17 Aralık (1. gün):** Sahibinin onayıyla 130 e-posta gönderildi; hepsi Çiğli, 70 büyük ve 60 KOBİ. Partiler: 14:52–14:57 43, 16:00–16:05 43, 17:09–17:14 44. Hepsi Gönderilenler'de doğrulandı, Taslaklar'a düşen olmadı. Aynı gün 7 geri dönüş (%5,4) oldu: 3 adres yok ya da reddedildi, 1 alan adı yok, 2 Microsoft 365 grubu dışarıdan posta almıyor, 1 posta kutusu dolu. Kara liste uyarısı yok. Gelen 1 otomatik yanıta cevap verilmedi. Kalan 650.
+- **18–19 Aralık:** Gönderim yapılmadı (onay gelmedi / webmail oturumu kapalıydı). 17 Aralık'tan geç gelen 4 geri dönüş daha plana işlendi (17 Aralık toplamı 11, %8,5).
+- **20 Aralık (Pazar):** Sahibinin o günkü onayıyla 18 Aralık'tan kalan 130'un 86'sı gönderildi: 19:17–19:22 43, 21:49–21:53 43. Hepsi Gönderilenler'de doğrulandı. Webmail oturumu ~30–45 dakikada kapandığı için 3. parti (44) gönderilemedi. Aynı akşam 9 geri dönüş (%10,5): adres yok / reddedildi 5, posta kutusu dolu 2, alan adı yok 2. Kara liste uyarısı yok, yanıt yok. Kalan 564.
 
 **Bağlantı değişikliği (20 Aralık 2026):** Sahibinin kararıyla bekleyen B2B e-postalarındaki bağlantı `/uzun-donem-arac-kiralama` yerine yeni `/kurumsal-arac-kiralama` sayfasına gidiyor; satır etiketi "Kurumsal araç kiralama:" oldu. İzmir OSB'de bekleyen 607 e-posta ve Manisa'da bekleyen 54 hatırlatma (büyük tesis şablonu) güncellendi; KOBİ hatırlatmaları araçlar sayfasına gitmeye devam ediyor. UTM etiketleri aynı. Eski planlar `*.before-kurumsal.*` olarak saklandı.
