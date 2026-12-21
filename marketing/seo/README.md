@@ -455,3 +455,5 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 - Başlık değişmedi.
 
 **Asıl kaldıraç hâlâ sitenin dışında:** Manisa Google İşletme Profili doğrulaması (sahibi, dükkânda video) ve ardından ilk yorumlar.
+
+**Search Console (21 Aralık, sahibinin onayıyla):** `/lokasyonlar/manisa`, `/en/lokasyonlar/manisa` ve `/kurumsal-arac-kiralama` için "Dizine eklenmesini iste" gönderildi; üçü de "Dizine eklenmesi istendi" onayını verdi. Üçü de "URL Google'da mevcut" durumunda. **Kurumsal sayfa bir gün içinde dizine girdi** (20 Aralık'ta "URL Google'da yok" idi).
