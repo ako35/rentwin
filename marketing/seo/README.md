@@ -438,4 +438,6 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 **Search Console (20 Aralık, sahibinin onayıyla):** sayfa "URL Google'da mevcut"; yeni içerik için "Dizine eklenmesini iste" gönderildi, "Dizine eklenmesi istendi" onayı geldi.
 
-**Sıradaki:** blog yazısından bu sayfaya bağlantı (yazı admin panelinde; sahibinin onayıyla). Ölçüm 10 Ocak'ta, kurumsal sayfayla birlikte.
+**21 Aralık:** sahibinin onayıyla havalimanı blog rehberinin giriş paragrafındaki "havalimanına araç teslimi ve karşılama hizmeti" ifadesi `/lokasyonlar/izmir-havalimani` sayfasına bağlandı (admin → Blog, Quill bağlantı aracı). Quill kaydederken yazıdaki tüm bağlantılara `target="_blank"` ekledi; SEO açısından sorun değil.
+
+**Sıradaki:** Ölçüm 10 Ocak'ta, kurumsal sayfayla birlikte.
