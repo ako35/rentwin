@@ -889,6 +889,35 @@ Yükleme notu (13 Ara): Claude in Chrome bağlıyken Business Suite Reels oluşt
 
 *Hazırlık:* "Aracınız size gelmeden önce: yıkanır, kontrol edilir, teslime hazırlanır ✅ Depozitosuz kiralama, bakımlı ve sigortalı filo. Aliağa ve Manisa'da online rezervasyon: rentwin.com.tr · 📞 0507 350 31 35 #araçkiralama #aliağa #manisa #rentacar #kiralıkaraç"
 
+### Sonuçlar ve plan güncellemesi (23 Aralık 2026)
+
+İki Reels de planlanan saatte çıktı (19:31). 16 Aralık'tan sonra yeni Reels yok, planlanmış gönderi de yok: 18 ve 21 Aralık için çekim gelmedi, 23 Aralık için de gelmedi (`C:\temp\rentwin-cekimler\` içinde 13 Aralık'tan sonra klasör yok).
+
+| Reels | Instagram (görüntüleme / erişim / beğeni / yorum) | Facebook (görüntüleme / görüntüleyen / beğeni) | YouTube Shorts (izlenme / yorum) |
+|---|---|---|---|
+| Online rezervasyon (14 Ara) | 106 / 81 / 3 / 0, ort. izlenme 3 sn | 11 / 7 / 2 | 65 / 0 |
+| Hazırlık (16 Ara) | 501 / 444 / 3 / 0, ort. izlenme 4 sn | 19 / 14 / 2 | 1.243 / 0 |
+| Karşılaştırma: Octavia depozitosuz (9 Ara) | 1.696 / 1.418 (11 Ara'da 1.548) | 3 (11 Ara) | 1.224 / 0 |
+
+Takipçi: Instagram **862** (11 Ara 833), takip 2.172 (11 Ara 2.101; +71, Claude yapmadı). Facebook **58** (2 Ara 55). YouTube 1 abone.
+
+Okuma: gerçek araç görüntüsü (hazırlık) ekran kaydından 5 kat fazla izlendi; Octavia hâlâ en iyisi. Facebook Reels'leri neredeyse hiç dağıtılmıyor; YouTube Shorts gerçek görüntüde Instagram kadar izleniyor. Ortalama izlenme 3–4 sn: ilk saniye daha güçlü olmalı (insan, soru).
+
+**Çelişki:** §15 tablosu 18/21/23 Aralık için Manisa ofisi / geldiğin gibi / hangi araç diyordu; `cekim-listesi-18-23-aralik.md` aynı günlere depozito / teslim alırken 4 yer / Transit turu koymuştu. Format 6 ayrıca filodan çıkan Opel Combo'yu içeriyordu. **Tek plan (23 Aralık'tan itibaren, Pzt/Çar/Cum 19:30), sahibinin onayını bekliyor:**
+
+| Tarih | Video | Çekim |
+|---|---|---|
+| Cum 25 Ara | "Depozito alıyor musunuz?" (format 3) | 15 sn, sahibi kameraya |
+| Pzt 28 Ara | "Kiralık aracı teslim alırken bu 4 yere bakın" (format 2'nin yerine) | 4 sahne + ses |
+| Çar 30 Ara | Ford Transit Çift Kabin turu | 4–5 sahne + ses |
+| Cum 1 Oca | Kış kontrolü (format 8) | lastik + kaput altı |
+| Pzt 4 Oca | Geldiğin gibi / gittiğin gibi (format 4) | aynı araç, yıkama öncesi/sonrası |
+| Çar 6 Oca | Manisa ofisi (format 1) | dükkân yürüyüşü + tabela |
+| Cum 8 Oca | Hangi iş için hangi araç: Egea / Doblo / Transit (format 6, Combo yok) | 3 araç × 5 sn |
+| sonra | POV teslim (format 5) | gerçek teslim, izinle |
+
+Format karşılaştırması (10 Ocak) şimdilik yalnızca 3 gerçek Reels'e dayanır; en az 6 Reels birikince yapılması önerilir (~24 Ocak 2027).
+
 ## İkinci telefon numarası (14 Aralık 2026)
 
 Sahibinin isteğiyle 0552 961 50 50 ikinci numara olarak eklendi. İkisi de arama ve WhatsApp hattı; birincil numara 0507 350 31 35 olarak kaldı. Sitedeki WhatsApp düğmeleri 0507'yi açar.
