@@ -500,3 +500,5 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Bilinmesi gereken:** sunucu online rezervasyonu 90 günle sınırlıyor; sayfa bu yüzden "3 aya kadar online, daha uzunu teklifle" diyor.
 
 **Ölçüm:** 10 Ocak, diğer sayfalarla birlikte.
+
+**Search Console (23 Aralık, sahibinin onayıyla):** `/uzun-donem-arac-kiralama` ve `/en/uzun-donem-arac-kiralama` için "Dizine eklenmesini iste" gönderildi; ikisi de "Dizine eklenmesi istendi" onayını verdi ve "URL Google'da mevcut" durumunda.
