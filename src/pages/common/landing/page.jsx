@@ -47,6 +47,7 @@ const VARIANTS = {
     path: routes.longTermRental,
     relatedPath: routes.corporateRental,
     monthly: true,
+    areaServed: ["Aliağa", "İzmir", "Manisa", "Bursa"],
     select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
   },
   // /kurumsal-arac-kiralama: companies in İzmir, Aliağa and Manisa. Same
@@ -262,7 +263,7 @@ const LandingPage = ({ variant }) => {
             <Spacer />
             <section className="landing__section">
               <h2 className="landing__title">{copy.regionsTitle}</h2>
-              <div className="landing__types">
+              <div className={`landing__types${copy.regions.length === 4 ? " landing__types--pairs" : ""}`}>
                 {asArray(copy.regions).map((region) => (
                   <article key={region.title} className="landing__type">
                     <h3>{region.title}</h3>

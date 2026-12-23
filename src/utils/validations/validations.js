@@ -121,7 +121,7 @@ export const reservationSearchValidationSchema = Yup.object({
     }),
     months: Yup.number().when("rentalType", {
         is: "MONTHLY",
-        then: (s) => s.min(1, tSearch("monthsMin")).max(36, tSearch("monthsMax")).required(tSearch("monthsRequired")),
+        then: (s) => s.min(1, tSearch("monthsMin")).max(24, tSearch("monthsMax")).required(tSearch("monthsRequired")),
         otherwise: (s) => s.notRequired(),
     }),
 });

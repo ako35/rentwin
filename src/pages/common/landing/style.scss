@@ -222,8 +222,16 @@ $tint-border: rgba(62, 184, 70, 0.22);
     gap: 1rem;
     margin-top: 1.25rem;
 
+    // Four cards: 2 × 2 instead of one left alone on a second row.
+    &--pairs {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
     @media (max-width: 900px) {
-      grid-template-columns: 1fr;
+      &,
+      &--pairs {
+        grid-template-columns: 1fr;
+      }
     }
   }
 

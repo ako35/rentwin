@@ -484,3 +484,19 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Rezervasyon (sahibinin onayıyla):** Bursa artık yalnızca aylık kiralamada seçiliyor. Ana sayfada sadece "Aylık" sekmesinde çıkıyor; araç sayfasında ve sunucuda en az 28 gün şartı var. Yönetim panelinden girilen rezervasyonlar etkilenmiyor.
 
 **Search Console (23 Aralık, sahibinin onayıyla):** `/lokasyonlar/bursa`, `/en/lokasyonlar/bursa` ve `/blog/hangi-ticari-arac-isinize-uygun` için "Dizine eklenmesini iste" gönderildi; üçü de "Dizine eklenmesi istendi" onayını verdi. Üçü de "URL Google'da mevcut" durumunda.
+
+## 23 Aralık 2026: uzun dönem kiralama sayfası güçlendirildi
+
+**Başlangıç:** `/uzun-donem-arac-kiralama` 28 günde 40 gösterim, 0 tıklama, ortalama sıra 16,2.
+
+**Sahibinin teyidi:** en fazla 24 ay; kilometre sınırı rakamla yazılmaz; ikame araç bireysel ve kurumsal herkese; birkaç aylık ve daha uzun kiralamada fiyat süreye göre teklifle.
+
+**Yapılanlar (TR + EN, sayfa ve bot HTML'i aynı):**
+- "Aracı Nerede Teslim Alırsınız?" bölümü: Aliağa, Manisa, İzmir Havalimanı, Bursa (ilgili sayfalara bağlantılı). Eski metin yalnızca Aliağa ofisini söylüyordu.
+- SSS 4'ten 9'a çıktı: süre, fiyatın belirlenmesi, ikame araç, teslim yeri, gerekli belgeler.
+- Giriş metni ve meta açıklaması yenilendi. Başlıklar değişmedi (28 Aralık kuralı).
+- Arama formundaki süre sınırı 36 aydan 24 aya indi.
+
+**Bilinmesi gereken:** sunucu online rezervasyonu 90 günle sınırlıyor; sayfa bu yüzden "3 aya kadar online, daha uzunu teklifle" diyor.
+
+**Ölçüm:** 10 Ocak, diğer sayfalarla birlikte.

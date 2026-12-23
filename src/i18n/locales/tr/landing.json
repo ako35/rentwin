@@ -90,13 +90,13 @@
   },
   "longTerm": {
     "seoTitle": "Aylık ve Uzun Dönem Araç Kiralama Aliağa | Rentwin",
-    "seoDescription": "Aliağa ve İzmir'de aylık ve uzun dönem araç kiralama: binek ve ticari araçlar, KDV hariç aylık liste fiyatlarıyla. Depozito yok, şirket adına fatura.",
+    "seoDescription": "Aliağa, İzmir, Manisa ve Bursa'da 1–24 ay uzun dönem araç kiralama: binek ve ticari araçlar, KDV hariç aylık fiyatlar, ikame araç, depozito yok, fatura.",
     "serviceType": "Uzun dönem araç kiralama",
     "pageTitle": "Uzun Dönem Kiralama",
     "heading": "Aliağa Aylık ve Uzun Dönem Araç Kiralama",
-    "lead": "Bir proje süresince, sezon boyunca ya da yeni aracınızı beklerken araç ihtiyacınızı aylık kiralamayla karşılayın. Binek araçtan çift kabin kamyonete kadar araçlarımızı aylık kiralayabilir, aylık fiyatları aşağıda karşılaştırabilirsiniz.",
+    "lead": "Bir proje süresince, sezon boyunca ya da yeni aracınızı beklerken araç ihtiyacınızı 1 aydan 24 aya kadar uzun dönem kiralamayla karşılayın. Binek araçtan çift kabin kamyonete kadar araçlarımızı Aliağa ve Manisa ofislerimizden, İzmir Havalimanı'ndan ya da Bursa'da adresinizde teslim alın; aylık fiyatları aşağıda karşılaştırın.",
     "fleetTitle": "Aylık Kiralık Araçlar",
-    "fleetIntro": "Fiyatlar KDV hariç aylık liste fiyatıdır. Aracın detay sayfasından uygunluğu kontrol edebilir, birden fazla araç için teklif isteyebilirsiniz.",
+    "fleetIntro": "Fiyatlar KDV hariç aylık liste fiyatıdır. Birkaç aylık ve daha uzun kiralamalarda fiyat, süreye göre teklifle belirlenir.",
     "typesTitle": "Kimler İçin Uygun?",
     "types": [
       {
@@ -115,23 +115,60 @@
         "text": "Kendi aracınız bakımda ya da onarımdayken veya yeni aracınızı beklerken uzun süreli geçici araç."
       }
     ],
+    "regionsTitle": "Aracı Nerede Teslim Alırsınız?",
+    "regions": [
+      {
+        "title": "Aliağa",
+        "text": "Merkez ofisimiz Atatürk Mahallesi 356. Sokak'ta. Sözleşme, teslim ve araç değişimi işlemlerini burada yapabilirsiniz.",
+        "path": "/lokasyonlar/aliaga",
+        "linkLabel": "Aliağa ofisi"
+      },
+      {
+        "title": "Manisa",
+        "text": "Manisa ofisimiz Yunusemre'de, Muradiye Mahallesi'nde. Araç, rezervasyonunuza göre bu ofise getirilir.",
+        "path": "/lokasyonlar/manisa",
+        "linkLabel": "Manisa ofisi"
+      },
+      {
+        "title": "İzmir",
+        "text": "Talep ederseniz aracı İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz. Teslim ücretini teklif ya da rezervasyon sırasında bildiririz.",
+        "path": "/lokasyonlar/izmir-havalimani",
+        "linkLabel": "İzmir Havalimanı teslimi"
+      },
+      {
+        "title": "Bursa",
+        "text": "Aylık ve uzun dönem kiralamalarda araç, Bursa'da sizinle belirlenen adrese teslim edilir.",
+        "path": "/lokasyonlar/bursa",
+        "linkLabel": "Bursa'da aylık kiralama"
+      }
+    ],
     "whyTitle": "Uzun Dönem Kiralamanın Avantajları",
     "why": [
       "Aylık tarife, aynı aracı günlük fiyatla kiralamaya göre belirgin şekilde daha uygun",
+      "1 aydan 24 aya kadar kiralama; süre uzadıkça süreye göre teklif",
+      "Arıza, kaza ya da bakım durumunda ikame araç",
       "Araç satın almadan; peşinat ve ikinci el değer kaybı derdi olmadan araç kullanımı",
       "Periyodik bakım ve muayene takibi bizde",
       "Süre dolmadan haber vererek kiralamayı uzatabilme",
-      "Depozito yok; kurumsal kiralamalarda şirket ünvanına fatura",
-      "Binek ve ticari araç seçenekleri tek noktada"
+      "Depozito yok; kurumsal kiralamalarda şirket ünvanına fatura"
     ],
     "howTitle": "Nasıl Kiralanır?",
     "how": [
       "Aylık fiyatları karşılaştırıp ihtiyacınıza uygun aracı seçin.",
-      "Kiralama süresini ve araç sayısını iletin; online rezervasyon yapın ya da teklif isteyin.",
-      "Sözleşmeyi imzalayıp aracı Aliağa ofisimizden teslim alın; uzatmak isterseniz süre dolmadan bize haber verin."
+      "3 aya kadar kiralamalar için online rezervasyon yapın; daha uzun süre ya da birden fazla araç için süreyi ve adedi iletip teklif isteyin.",
+      "Sözleşmeyi imzalayıp aracı Aliağa ya da Manisa ofisimizden, talep ederseniz İzmir Havalimanı'nda veya Bursa'daki adresinizde teslim alın.",
+      "Uzatmak isterseniz süre dolmadan bize haber verin."
     ],
     "faqTitle": "Uzun Dönem Kiralama Hakkında Sık Sorulanlar",
     "faq": [
+      {
+        "q": "Uzun dönem araç kiralama en az ve en çok ne kadar sürer?",
+        "a": "Aylık kiralama 1 aydan başlar, uzun dönemde 24 aya kadar kiralayabilirsiniz. 3 aya kadar olan kiralamaları online rezerve edebilir, daha uzun süreler için bizden teklif isteyebilirsiniz."
+      },
+      {
+        "q": "Uzun dönem araç kiralama fiyatları nasıl belirleniyor?",
+        "a": "Her aracın KDV hariç aylık liste fiyatı bu sayfada ve aracın detay sayfasında yazar. Birkaç aylık ve daha uzun kiralamalarda fiyat, araca ve süreye göre teklifle belirlenir."
+      },
       {
         "q": "Aylık kiralama günlük kiralamadan ne kadar avantajlı?",
         "a": "Araca göre değişmekle birlikte aylık liste fiyatı, aynı aracı 30 gün boyunca günlük tarifeyle kiralamaya göre belirgin şekilde düşüktür. Her aracın günlük ve aylık fiyatı detay sayfasında yan yana yer alır."
@@ -147,6 +184,18 @@
       {
         "q": "Şirket adına uzun dönem kiralama yapılabilir mi?",
         "a": "Evet. Kurumsal kiralamalarda fatura şirket ünvanınıza düzenlenir. Birden fazla araç ya da farklı araç tipleri için ihtiyacınızı iletin, size uygun planı hazırlayalım."
+      },
+      {
+        "q": "Araç arızalanırsa ya da bakıma girerse ne oluyor?",
+        "a": "Arıza, kaza ya da bakım nedeniyle aracı kullanamadığınızda yerine ikame araç veriyoruz. Bu, hem bireysel hem kurumsal uzun dönem kiralamalar için geçerlidir. Durumu bize bildirmeniz yeterli."
+      },
+      {
+        "q": "Aracı nereden teslim alabilirim?",
+        "a": "Aliağa ve Manisa ofislerimizden, talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz. Bursa'da ise araç sizinle belirlenen adrese getirilir."
+      },
+      {
+        "q": "Uzun dönem kiralama için neler gerekiyor?",
+        "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
       }
     ],
     "ctaTitle": "Uzun dönem ya da filo kiralama mı planlıyorsunuz?",

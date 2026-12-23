@@ -90,13 +90,13 @@
   },
   "longTerm": {
     "seoTitle": "Monthly & Long-Term Car Rental in Aliağa | Rentwin",
-    "seoDescription": "Monthly and long-term car rental in Aliağa and İzmir: cars and commercial vehicles at monthly list prices (excl. VAT). No deposit, company invoicing.",
+    "seoDescription": "Long-term car rental for 1 to 24 months in Aliağa, İzmir, Manisa and Bursa: cars and vans at monthly prices excl. VAT, replacement car, no deposit.",
     "serviceType": "Long-term car rental",
     "pageTitle": "Long-Term Rental",
     "heading": "Monthly & Long-Term Car Rental in Aliağa",
-    "lead": "Cover your vehicle needs with a monthly rental for the length of a project, for the season, or while you wait for your new car. Rent anything from a car to a double-cab pickup by the month and compare monthly prices below.",
+    "lead": "Cover your vehicle needs with a long-term rental of 1 to 24 months: for the length of a project, for the season, or while you wait for your new car. Collect anything from a car to a double-cab pickup at our Aliağa and Manisa offices, at İzmir Airport or at your address in Bursa, and compare monthly prices below.",
     "fleetTitle": "Vehicles for Monthly Rental",
-    "fleetIntro": "Prices are monthly list prices excluding VAT. Check availability on each vehicle's detail page, or request a quote for several vehicles.",
+    "fleetIntro": "Prices are monthly list prices excluding VAT. For rentals of several months or longer, we quote a price based on the rental period.",
     "typesTitle": "Who Is It For?",
     "types": [
       {
@@ -115,23 +115,60 @@
         "text": "A longer-term temporary vehicle while your own car is being serviced or repaired, or while you wait for a new one."
       }
     ],
+    "regionsTitle": "Where Do You Collect the Vehicle?",
+    "regions": [
+      {
+        "title": "Aliağa",
+        "text": "Our main office is on 356. Sokak in Atatürk Mahallesi. You can sign the contract, collect the vehicle and swap it here.",
+        "path": "/lokasyonlar/aliaga",
+        "linkLabel": "Aliağa office"
+      },
+      {
+        "title": "Manisa",
+        "text": "Our Manisa office is in Yunusemre, in Muradiye Mahallesi. The vehicle is brought to this office to match your booking.",
+        "path": "/lokasyonlar/manisa",
+        "linkLabel": "Manisa office"
+      },
+      {
+        "title": "İzmir",
+        "text": "On request you can collect the vehicle at İzmir Adnan Menderes Airport. We tell you the delivery fee when you ask for a quote or book.",
+        "path": "/lokasyonlar/izmir-havalimani",
+        "linkLabel": "İzmir Airport delivery"
+      },
+      {
+        "title": "Bursa",
+        "text": "On monthly and long-term rentals the vehicle is delivered to an address in Bursa agreed with you.",
+        "path": "/lokasyonlar/bursa",
+        "linkLabel": "Monthly rental in Bursa"
+      }
+    ],
     "whyTitle": "Benefits of Long-Term Rental",
     "why": [
       "The monthly rate is clearly lower than renting the same vehicle at the daily price",
+      "Rent for 1 to 24 months; longer rentals are quoted by rental period",
+      "A replacement vehicle in case of breakdown, accident or maintenance",
       "Use a vehicle without buying one — no down payment, no resale depreciation",
       "We keep track of periodic maintenance and inspections",
       "Extend your rental by letting us know before it ends",
-      "No deposit; corporate rentals invoiced to your company",
-      "Cars and commercial vehicles in one place"
+      "No deposit; corporate rentals invoiced to your company"
     ],
     "howTitle": "How to Rent",
     "how": [
       "Compare monthly prices and pick the vehicle that suits you.",
-      "Tell us the rental period and the number of vehicles; book online or request a quote.",
-      "Sign the contract and collect the vehicle at our Aliağa office; to extend, let us know before the rental ends."
+      "Book online for rentals of up to 3 months; for longer periods or several vehicles, tell us the period and quantity and request a quote.",
+      "Sign the contract and collect the vehicle at our Aliağa or Manisa office or, on request, at İzmir Airport or your address in Bursa.",
+      "To extend, let us know before the rental ends."
     ],
     "faqTitle": "Long-Term Rental FAQ",
     "faq": [
+      {
+        "q": "What are the shortest and longest rental periods?",
+        "a": "Monthly rentals start at 1 month and long-term rentals go up to 24 months. You can book up to 3 months online and ask us for a quote for longer periods."
+      },
+      {
+        "q": "How are long-term rental prices set?",
+        "a": "Each vehicle's monthly list price, excluding VAT, is shown on this page and on its detail page. For rentals of several months or longer, we quote a price based on the vehicle and the rental period."
+      },
       {
         "q": "How much cheaper is a monthly rental than a daily one?",
         "a": "It depends on the vehicle, but the monthly list price is clearly lower than renting the same vehicle for 30 days at the daily rate. Each vehicle's daily and monthly prices are shown side by side on its detail page."
@@ -147,6 +184,18 @@
       {
         "q": "Can a company rent long-term?",
         "a": "Yes. Corporate rentals are invoiced to your company. Tell us what you need — several vehicles or different vehicle types — and we will put together a plan that fits."
+      },
+      {
+        "q": "What happens if the car breaks down or needs maintenance?",
+        "a": "If you cannot use the vehicle because of a breakdown, accident or maintenance, we give you a replacement vehicle. This applies to both personal and corporate long-term rentals. Just let us know."
+      },
+      {
+        "q": "Where can I collect the vehicle?",
+        "a": "At our Aliağa and Manisa offices or, on request, at İzmir Adnan Menderes Airport. In Bursa the vehicle is brought to an address agreed with you."
+      },
+      {
+        "q": "What do I need for a long-term rental?",
+        "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
       }
     ],
     "ctaTitle": "Planning a long-term or fleet rental?",

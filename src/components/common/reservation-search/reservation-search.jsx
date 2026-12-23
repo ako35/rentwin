@@ -157,7 +157,7 @@ const ReservationSearch = () => {
             ? field("months", "monthsLabel", <BsCalendarEvent className="reservation-search__icon" />, {
                 type: "number",
                 min: 1,
-                max: 36,
+                max: 24,
                 step: 1,
               })
             : (

@@ -1071,6 +1071,7 @@ const LANDING_PAGES = {
     key: "longTerm",
     monthly: true,
     relatedPath: "/kurumsal-arac-kiralama",
+    areaServed: ["Aliağa", "İzmir", "Manisa", "Bursa"],
     select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
   },
   "/kurumsal-arac-kiralama": {

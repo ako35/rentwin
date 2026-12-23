@@ -572,10 +572,14 @@ test("corporate landing page: own copy, regions, Manisa in areaServed, both lang
   assert.deepEqual(service.areaServed.map((a) => a.name), ["Aliağa", "İzmir", "Manisa"]);
   assert.ok(head.jsonLd.some((ld) => ld["@type"] === "FAQPage"));
 
-  // the long-term page now points to the corporate page; its areaServed is unchanged
+  // the long-term page points to the corporate page and lists its four hand-over places
   const longTerm = buildHead({ path: "/uzun-donem-arac-kiralama", fleet });
   assert.match(longTerm.bodyHtml, /href="https:\/\/rentwin\.com\.tr\/kurumsal-arac-kiralama">Kurumsal Araç Kiralama<\/a>/);
-  assert.deepEqual(longTerm.jsonLd.find((ld) => ld["@type"] === "Service").areaServed.map((a) => a.name), ["Aliağa", "İzmir"]);
+  assert.deepEqual(longTerm.jsonLd.find((ld) => ld["@type"] === "Service").areaServed.map((a) => a.name), ["Aliağa", "İzmir", "Manisa", "Bursa"]);
+  assert.match(longTerm.bodyHtml, /<h2>Aracı Nerede Teslim Alırsınız\?<\/h2>/);
+  assert.match(longTerm.bodyHtml, /href="https:\/\/rentwin\.com\.tr\/lokasyonlar\/bursa"/);
+  assert.match(longTerm.bodyHtml, /24 aya kadar/);
+  assert.match(longTerm.bodyHtml, /ikame araç/);
 
   const en = buildHead({ path: "/en/kurumsal-arac-kiralama", fleet });
   assert.equal(en.htmlLang, "en");
