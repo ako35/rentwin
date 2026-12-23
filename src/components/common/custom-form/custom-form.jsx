@@ -150,6 +150,9 @@ const CustomForm = (props) => {
                             </option>
                         ))}
                     </Form.Select>
+                    <Form.Control.Feedback type="invalid">
+                        {formik.errors[name]}
+                    </Form.Control.Feedback>
                 </Form.Group>
             );
         case "searchable-select":

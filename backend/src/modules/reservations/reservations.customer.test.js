@@ -228,7 +228,7 @@ test("serializeCustomerReservation keeps reservation fields, trims the car", () 
 // the booking-window limits keep passing whatever day the tests run on.
 const formDate = (days, time = "10:00:00") => `${dayjs().add(days, "day").format("MM/DD/YYYY")} ${time}`;
 
-const book = (user, pickUpDays, dropOffDays, query = { carId: CAR.id }) =>
+const book = (user, pickUpDays, dropOffDays, query = { carId: CAR.id }, places = {}) =>
   call(customer.createReservation, {
     user,
     query,
@@ -237,6 +237,7 @@ const book = (user, pickUpDays, dropOffDays, query = { carId: CAR.id }) =>
       dropOffTime: formDate(dropOffDays),
       pickUpLocation: "İzmir Havalimanı",
       dropOffLocation: "İzmir Havalimanı",
+      ...places,
     },
   });
 
@@ -265,6 +266,14 @@ test("POST /reservations/add refuses past, far-off and months-long requests", as
   await rejectsWithCode(book(CUSTOMER, 5, 6, {}), 400);
   // The longest allowed request still goes through.
   assert.equal((await book(CUSTOMER, 5, 5 + 90)).status, 201);
+});
+
+test("POST /reservations/add takes Bursa only for monthly rentals", async () => {
+  resetDb();
+  const code = "RESERVATION_LOCATION_MONTHLY_ONLY";
+  await rejectsWithCode(book(CUSTOMER, 5, 8, undefined, { pickUpLocation: "Bursa" }), 400, code);
+  await rejectsWithCode(book(CUSTOMER, 5, 8, undefined, { dropOffLocation: " BURSA " }), 400, code);
+  assert.equal((await book(CUSTOMER, 5, 5 + 28, undefined, { pickUpLocation: "Bursa" })).status, 201);
 });
 
 test("POST /reservations/add caps a customer's upcoming pending requests at 3", async () => {

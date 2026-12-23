@@ -98,7 +98,8 @@
     "pastDateError": "The pick-up date cannot be in the past.",
     "tooFarError": "Reservations can be made up to 1 year ahead.",
     "tooLongError": "Online reservations can be at most 90 days. Please call us for longer rentals.",
-    "pendingLimitError": "You can have at most 3 reservations awaiting confirmation. Please wait for them to be confirmed or call us."
+    "pendingLimitError": "You can have at most 3 reservations awaiting confirmation. Please wait for them to be confirmed or call us.",
+    "monthlyOnlyError": "Bursa is available only for monthly and longer rentals (at least 28 days)."
   },
   "sort": {
     "label": "Sort by",

@@ -16,8 +16,14 @@ const MAX_PENDING_PER_CUSTOMER = 3;
 const MAX_RENTAL_DAYS = 90;
 const MAX_DAYS_AHEAD = 365;
 const DAY_MS = 24 * 60 * 60 * 1000;
+// No office here: cars go to Bursa only on monthly / long-term rentals (owner,
+// 23 Dec 2026). KEEP IN SYNC with constants.monthlyOnly (src/constants/index.js).
+const MONTHLY_ONLY_LOCATIONS = ["bursa"];
+const MONTHLY_ONLY_MIN_DAYS = 28;
+const isMonthlyOnlyLocation = (name) =>
+  MONTHLY_ONLY_LOCATIONS.includes(String(name || "").trim().toLocaleLowerCase("tr"));
 
-const assertCustomerRequestAllowed = async (userId, pickUp, dropOff) => {
+const assertCustomerRequestAllowed = async (userId, pickUp, dropOff, locations = []) => {
   if (!pickUp || !dropOff || dropOff <= pickUp) {
     throw new HttpError(400, "Geçersiz alış/bırakış tarihi.", "RESERVATION_INVALID_DATES");
   }
@@ -30,6 +36,13 @@ const assertCustomerRequestAllowed = async (userId, pickUp, dropOff) => {
   }
   if (dropOff - pickUp > MAX_RENTAL_DAYS * DAY_MS) {
     throw new HttpError(400, "Online rezervasyon en fazla 90 gün olabilir.", "RESERVATION_TOO_LONG");
+  }
+  if (locations.some(isMonthlyOnlyLocation) && Math.ceil((dropOff - pickUp) / DAY_MS) < MONTHLY_ONLY_MIN_DAYS) {
+    throw new HttpError(
+      400,
+      "Bursa yalnızca aylık ve daha uzun kiralamalarda seçilebilir.",
+      "RESERVATION_LOCATION_MONTHLY_ONLY"
+    );
   }
   // Only upcoming requests count, so an old one nobody answered doesn't block
   // the customer forever.
@@ -54,7 +67,7 @@ const createReservation = asyncHandler(async (req, res) => {
   const parsedPickUp = parseFrontendDateTime(pickUpTime);
   const parsedDropOff = parseFrontendDateTime(dropOffTime);
 
-  await assertCustomerRequestAllowed(req.user.id, parsedPickUp, parsedDropOff);
+  await assertCustomerRequestAllowed(req.user.id, parsedPickUp, parsedDropOff, [pickUpLocation, dropOffLocation]);
 
   const { available } = await checkAvailability(carId, parsedPickUp, parsedDropOff);
   if (!available) {

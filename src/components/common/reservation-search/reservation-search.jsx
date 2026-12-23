@@ -12,7 +12,7 @@ import { setSearchCriteria } from "../../../store";
 import { useLocalizedNavigate } from "../../../hooks/use-localized-navigate";
 import "./reservation-search.scss";
 
-const { routes } = constants;
+const { routes, monthlyOnly } = constants;
 
 const ReservationSearch = () => {
   const { t } = useTranslation("home");
@@ -91,7 +91,7 @@ const ReservationSearch = () => {
           className={invalid(name)}
         >
           <option value="">{t(`reservationSearch.${placeholderKey}`)}</option>
-          {locations.map((l) => (
+          {offeredLocations.map((l) => (
             <option key={l.id} value={l.name}>{l.name}</option>
           ))}
         </select>
@@ -100,7 +100,18 @@ const ReservationSearch = () => {
   );
 
   const isMonthly = formik.values.rentalType === "MONTHLY";
-  const selectTab = (rentalType) => () => formik.setFieldValue("rentalType", rentalType);
+  // Bursa & co. are offered on the monthly tab only.
+  const isOffered = (name, rentalType) => rentalType === "MONTHLY" || !monthlyOnly.locations.includes(name);
+  const offeredLocations = locations.filter((l) => isOffered(l.name, formik.values.rentalType));
+  const selectTab = (rentalType) => () => {
+    const keep = (name) => (isOffered(name, rentalType) ? name : "");
+    formik.setValues({
+      ...formik.values,
+      rentalType,
+      pickUpLocation: keep(formik.values.pickUpLocation),
+      dropOffLocation: keep(formik.values.dropOffLocation),
+    });
+  };
 
   return (
     <div className="reservation-search-wrap">

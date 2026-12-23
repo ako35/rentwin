@@ -481,4 +481,4 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 **Beklenti:** "car rental bursa" aramaları çoğunlukla günlük turist kiralaması; bu sayfa artık onları hedeflemiyor. İzlenecek olan aylık/kurumsal aramalar.
 
-**Açık konu (sahibi karar verecek):** rezervasyon formunda Bursa günlük kiralama için de seçilebiliyor.
+**Rezervasyon (sahibinin onayıyla):** Bursa artık yalnızca aylık kiralamada seçiliyor. Ana sayfada sadece "Aylık" sekmesinde çıkıyor; araç sayfasında ve sunucuda en az 28 gün şartı var. Yönetim panelinden girilen rezervasyonlar etkilenmiyor.

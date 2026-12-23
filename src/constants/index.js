@@ -156,6 +156,10 @@ const routes = {
 // website.legalAddress below and the business's actual Google Business
 // Profile location, contributing to that profile being suspended for an
 // address-verification issue.
+// Locations without an office where cars are delivered only on monthly and
+// longer rentals. KEEP IN SYNC with reservations.controller.js (backend).
+const monthlyOnly = { locations: ["Bursa"], minDays: 28 };
+
 const rentwinAddress = "ATATÜRK MAH. 356 SK. NO: 16/31 ALİAĞA / İZMİR";
 
 // Geocoded from the confirmed Atatürk Mah. 356 Sk. No: 16/31 address.
@@ -292,6 +296,7 @@ const vehicleBodyTypes = [
 export const constants = {
   fuelTypes,
   errors,
+  monthlyOnly,
   inspectionResults,
   inspectionTypes,
   insuranceTypes,

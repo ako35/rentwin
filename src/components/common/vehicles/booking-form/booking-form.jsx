@@ -19,6 +19,7 @@ const LIMIT_ERROR_KEYS = {
   RESERVATION_TOO_FAR: "booking.tooFarError",
   RESERVATION_TOO_LONG: "booking.tooLongError",
   RESERVATION_PENDING_LIMIT: "booking.pendingLimitError",
+  RESERVATION_LOCATION_MONTHLY_ONLY: "booking.monthlyOnlyError",
 };
 
 // Public vehicle-detail booking. The visitor came here from an availability-

@@ -85,7 +85,8 @@
     "expiryDateRequired": "Please enter expiry date",
     "cvvType": "CVV must be a number",
     "cvvRequired": "Please enter CVV",
-    "termsRequired": "Please accept terms and conditions"
+    "termsRequired": "Please accept terms and conditions",
+    "monthlyOnly": "Bursa is available only for monthly and longer rentals (at least 28 days)."
   },
   "userProfile": {
     "firstNameMin": "First name must be at least 2 characters",

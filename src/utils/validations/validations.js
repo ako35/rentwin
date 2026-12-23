@@ -1,5 +1,6 @@
 import * as Yup from 'yup';
 import i18n from '../../i18n';
+import { constants } from '../../constants';
 
 const t = (key) => () => i18n.t(key, { ns: 'validation' });
 
@@ -126,9 +127,20 @@ export const reservationSearchValidationSchema = Yup.object({
 });
 
 // BOOKING FORM
+// Bursa & co. need a rental of at least a month (also enforced by the backend).
+const DAY_MS = 24 * 60 * 60 * 1000;
+const longEnoughForLocation = function (name) {
+    const { locations, minDays } = constants.monthlyOnly;
+    const { pickUpDate, dropOffDate } = this.parent;
+    if (!locations.includes(name) || !pickUpDate || !dropOffDate) return true;
+    return Math.round((new Date(dropOffDate) - new Date(pickUpDate)) / DAY_MS) >= minDays;
+};
+
 export const bookingFormValidationSchema = Yup.object({
-    pickUpLocation: Yup.string().required(t("booking.pickUpLocationRequired")),
-    dropOffLocation: Yup.string().required(t("booking.dropOffLocationRequired")),
+    pickUpLocation: Yup.string().required(t("booking.pickUpLocationRequired"))
+        .test("monthly-only", t("booking.monthlyOnly"), longEnoughForLocation),
+    dropOffLocation: Yup.string().required(t("booking.dropOffLocationRequired"))
+        .test("monthly-only", t("booking.monthlyOnly"), longEnoughForLocation),
     pickUpDate: Yup.date().required(t("booking.pickUpDateRequired")),
     pickUpTime: Yup.string().required(t("booking.pickUpTimeRequired")),
     dropOffDate: Yup.date().required(t("booking.dropOffDateRequired")),
