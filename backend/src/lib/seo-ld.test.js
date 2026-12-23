@@ -112,8 +112,9 @@ test("crawler location body for Bursa explains address delivery in both language
     slug: "bursa",
   }).bodyHtml;
 
-  assert.match(tr, /müşteriyle belirlenen adrese teslim edilir/);
-  assert.match(en, /delivered to an address agreed with the customer/);
+  // Only monthly / long-term rentals are delivered to Bursa (owner, 23 Dec 2026).
+  assert.match(tr, /yalnızca aylık ve uzun dönem kiralamalar içindir/);
+  assert.match(en, /only for monthly and long-term rentals/);
   assert.doesNotMatch(en, /Fast pick-up and drop-off at Bursa/);
 });
 
@@ -162,8 +163,22 @@ test("crawler Manisa page lists cars and commercial vehicles with their lowest d
   assert.match(en, /\/en\/vehicles\/egea-1">Fiat Egea<\/a> from 2\.500 TL \+ VAT a day/);
 
   // Locations without the fleet copy stay as they were.
-  const bursa = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa", fleet }).bodyHtml;
-  assert.ok(!bursa.includes("Binek araçlar"));
+  const urla = buildHead({ path: "/lokasyonlar/urla", locationName: "Urla", slug: "urla", fleet }).bodyHtml;
+  assert.ok(!urla.includes("Binek araçlar"));
+});
+
+test("crawler Bursa page lists monthly prices, never daily ones", () => {
+  const at = new Date("2026-01-01T00:00:00Z");
+  const fleet = [
+    { id: "egea-1", brand: "FIAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 2500, monthlyPrice: 47500, createdAt: at },
+    { id: "clio-1", brand: "RENAULT", model: "CLIO", bodyType: "BINEK", dailyPrice: 3000, monthlyPrice: null, createdAt: at },
+  ];
+  const tr = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa", fleet }).bodyHtml;
+  assert.match(tr, /vehicles\/egea-1">Fiat Egea<\/a> aylık 47\.500 TL \+ KDV/);
+  assert.ok(!/günlük [\d.]+ TL/.test(tr));
+  assert.ok(!tr.includes("clio-1"));
+  const en = buildHead({ path: "/en/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa", fleet }).bodyHtml;
+  assert.match(en, /Fiat Egea<\/a> from 47\.500 TL \+ VAT a month/);
 });
 
 test("only office locations get an office node", () => {
@@ -257,11 +272,11 @@ test("Aliağa location page no longer competes with the homepage title", () => {
 });
 
 test("locations without an override keep the templated title and H1", () => {
-  const tr = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa" });
-  const en = buildHead({ path: "/en/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa" });
-  assert.equal(tr.title, "Bursa Araç Kiralama | Rentwin");
-  assert.equal(en.title, "Bursa Car Rental | Rentwin");
-  assert.ok(tr.bodyHtml.includes("<h1>Bursa Araç Kiralama</h1>"));
+  const tr = buildHead({ path: "/lokasyonlar/urla", locationName: "Urla", slug: "urla" });
+  const en = buildHead({ path: "/en/lokasyonlar/urla", locationName: "Urla", slug: "urla" });
+  assert.equal(tr.title, "Urla Araç Kiralama | Rentwin");
+  assert.equal(en.title, "Urla Car Rental | Rentwin");
+  assert.ok(tr.bodyHtml.includes("<h1>Urla Araç Kiralama</h1>"));
 });
 
 const samplePost = {

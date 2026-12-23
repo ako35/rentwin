@@ -21,6 +21,11 @@
         "seoTitle": "Manisa Car Rental | Rentwin Yunusemre Office",
         "seoDescription": "Rentwin's Manisa office is at Muradiye Mah. 89 Sk. No: 27A, Yunusemre/Manisa, open 24/7. No deposit; daily and monthly car rental.",
         "heading": "Car Rental in Manisa"
+      },
+      "bursa": {
+        "seoTitle": "Bursa Car Rental | Rentwin",
+        "seoDescription": "Monthly and long-term car rental in Bursa, delivered to an address agreed with you. No deposit, company invoices and clear monthly prices excluding VAT.",
+        "heading": "Bursa Car Rental"
       }
     },
     "seoTitle": "{{name}} Car Rental | Rentwin",
@@ -54,7 +59,8 @@
     "fleet": {
       "cars": "Cars",
       "commercial": "Commercial vehicles",
-      "from": "from {{price}} TL + VAT a day"
+      "from": "from {{price}} TL + VAT a day",
+      "fromMonthly": "from {{price}} TL + VAT a month"
     },
     "local": {
       "aliaga": {
@@ -194,22 +200,68 @@
         ]
       },
       "bursa": {
-        "title": "Car delivery to your address in Bursa",
-        "lead": "In Bursa we deliver your car to an address agreed with you. Just include the delivery address and time in your booking request.",
+        "title": "Monthly and long-term car rental in Bursa",
+        "lead": "We rent cars in Bursa by the month and long term, delivered to an address agreed with you. For shorter rentals you can collect a car at our Aliağa and Manisa offices or at İzmir Adnan Menderes Airport.",
+        "fleetPeriod": "monthly",
+        "fleetTitle": "Cars you can rent monthly in Bursa, with prices",
+        "fleetIntro": "Our monthly car rental prices in Bursa depend on the vehicle. Prices are monthly list prices excluding VAT; please confirm with our team that the car is available on your dates.",
         "why": [
-          "The car is delivered to an address in Bursa agreed with you",
-          "You set the delivery address and time in your booking request",
-          "Options from compact cars for the city to panel vans for business",
-          "Short- and long-term rental options"
+          "On monthly and long-term rentals the car is delivered to an address in Bursa agreed with you",
+          "From cars to panel vans and double-cab pickups",
+          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "Company invoices and rentals of several vehicles at once",
+          "Every vehicle's monthly price is shown up front (excluding VAT)"
         ],
         "how": [
-          "Choose your pick-up and drop-off dates and times to list the available cars.",
-          "Add your delivery address in Bursa and preferred time to the booking request.",
-          "When the car arrives at the agreed address, collect it with your ID, licence, and card — no deposit required."
+          "Decide how many months and what type of vehicle you need, and check the monthly prices below.",
+          "Send us your dates and your delivery address in Bursa by phone, WhatsApp or the contact form; we will confirm availability and the handover details with you.",
+          "When the car arrives at the agreed address, collect it with your ID, licence and card — no deposit required."
         ],
         "paragraphs": [
-          "For Rentwin car rentals in Bursa, the vehicle is delivered to an address agreed with the customer. Include your preferred delivery address and time with your booking request.",
-          "Before your trip, confirm vehicle availability and delivery details with the Rentwin team. Browse the fleet to choose a vehicle for your time in Bursa."
+          "Rentwin has no office in Bursa; our offices are in Aliağa and in Yunusemre, Manisa. For monthly and long-term rentals in Bursa we bring the car to you: we agree the delivery address and time in advance.",
+          "Companies running projects or field work in Bursa can rent several vehicles at once. For work that lasts weeks, a monthly rental is considerably cheaper than renting the same car at the daily rate."
+        ],
+        "faqTitle": "Car rental in Bursa: frequently asked questions",
+        "faq": [
+          {
+            "q": "Where do I collect the car in Bursa?",
+            "a": "On monthly and long-term rentals the car is delivered to an address in Bursa agreed with you. We settle the delivery address and time together when you book."
+          },
+          {
+            "q": "Can I rent a car by the day in Bursa?",
+            "a": "Delivery to an address in Bursa is only for monthly and long-term rentals. For daily rentals you can collect your car at our Aliağa or Manisa office, or at İzmir Adnan Menderes Airport."
+          },
+          {
+            "q": "How much does a monthly car rental in Bursa cost?",
+            "a": "Prices depend on the vehicle and exclude VAT. The list on this page shows the monthly price of each model; you can compare all prices on our Car Rental Prices page."
+          },
+          {
+            "q": "Can my company rent several cars in Bursa?",
+            "a": "Yes. Tell us the type and number of vehicles, how long you need them and where they will be used; we will check availability and prepare a quote. The invoice is issued to your company."
+          },
+          {
+            "q": "What do I need to rent a car, and do you take a deposit?",
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+          }
+        ],
+        "relatedTitle": "Related pages",
+        "related": [
+          {
+            "label": "Long-Term Car Rental",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Corporate Car Rental",
+            "path": "/kurumsal-arac-kiralama"
+          },
+          {
+            "label": "İzmir Airport Car Rental",
+            "path": "/lokasyonlar/izmir-havalimani"
+          },
+          {
+            "label": "Car Rental in Manisa",
+            "path": "/lokasyonlar/manisa"
+          }
         ]
       },
       "manisa": {

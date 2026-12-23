@@ -470,3 +470,15 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Eski bilgiler de aynı gün düzeltildi (sahibinin onayıyla):** proje ekipleri yazısı (Jumpy çıkarıldı; aylık Fiorino 40.000, Clio 47.500, Transit Çift Kabin 80.000 TL'den), gezilecek yerler yazısı (Jumpy çıkarıldı), ana sayfa (Opel Combo yerine Ford Courier), ana sayfa + araç listesi + bot metni + `llms.txt` ("yolcu vanı" çıkarıldı). **Araç filodan çıkınca ya da fiyat değişince bu metinler kendiliğinden güncellenmez;** elle kontrol edilmeli.
 
 **Sıradaki:** Bursa sayfası (teslim şartları sahibinden teyit edilecek), uzun dönem sayfası. Ölçüm 10 Ocak.
+
+## 23 Aralık 2026: Bursa sayfası yeniden yazıldı
+
+**Sahibinin teyidi:** Bursa'ya araç teslimi **yalnızca aylık ve uzun dönem kiralamalarda** yapılıyor. Teslim ücreti, ön süre ve iade yeri sayfaya yazılmayacak. Eski metin her kiralamada adrese teslim vaat ediyordu.
+
+**Yapılanlar (TR + EN, sayfa ve bot HTML'i aynı):**
+- Metin aylık/uzun döneme göre yeniden yazıldı; günlük isteyenler Aliağa ve Manisa ofislerine ya da İzmir Havalimanı'na yönlendiriliyor.
+- **Aylık** fiyat listesi (`detail.local.<slug>.fleetPeriod: "monthly"`), 5 soruluk SSS, "İlgili sayfalar", yeni meta açıklaması. Başlık değişmedi.
+
+**Beklenti:** "car rental bursa" aramaları çoğunlukla günlük turist kiralaması; bu sayfa artık onları hedeflemiyor. İzlenecek olan aylık/kurumsal aramalar.
+
+**Açık konu (sahibi karar verecek):** rezervasyon formunda Bursa günlük kiralama için de seçilebiliyor.

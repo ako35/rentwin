@@ -689,9 +689,13 @@ const LOCATION_META_OVERRIDES = Object.fromEntries(
 // on by detail.local.<slug>.fleetTitle. Mirrors the client page.
 const renderLocationFleet = (local, fleet, locale) => {
   if (!local?.fleetTitle || !fleet?.length) return "";
-  const groups = Object.entries(splitFleetByUse(fleet)).filter(([, rows]) => rows.length > 0);
+  const period = local.fleetPeriod || "daily";
+  const groups = Object.entries(splitFleetByUse(fleet))
+    .map(([group, rows]) => [group, rows.filter((row) => row[period])])
+    .filter(([, rows]) => rows.length > 0);
   if (!groups.length) return "";
   const labels = LOCATIONS_JSON[locale].fleet;
+  const priceLabel = period === "monthly" ? labels.fromMonthly : labels.from;
   return (
     `<h2>${htmlEsc(local.fleetTitle)}</h2>` +
     (local.fleetIntro ? `<p>${htmlEsc(local.fleetIntro)}</p>` : "") +
@@ -703,7 +707,7 @@ const renderLocationFleet = (local, fleet, locale) => {
             .map(
               (row) =>
                 `<li><a href="${htmlEsc(`${SITE_URL}${localizePath(`/vehicles/${row.id}`, locale)}`)}">${htmlEsc(prettyModelName(row.name, ""))}</a> ` +
-                `${htmlEsc(labels.from.replace("{{price}}", Number(row.daily.min).toLocaleString("tr-TR")))}</li>`
+                `${htmlEsc(priceLabel.replace("{{price}}", Number(row[period].min).toLocaleString("tr-TR")))}</li>`
             )
             .join("") +
           "</ul>"

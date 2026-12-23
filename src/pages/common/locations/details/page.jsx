@@ -50,6 +50,9 @@ const LocationDetailPage = () => {
   // their lowest daily price; detail.local.<slug>.fleetTitle switches it on.
   // Mirrored in backend/src/lib/seo-ld.js renderLocationDetailBody.
   const fleetTitle = t(`detail.local.${slug}.fleetTitle`, { defaultValue: "" });
+  // fleetPeriod "monthly" (Bursa): only monthly rentals are delivered there,
+  // so the list shows monthly prices instead of daily ones.
+  const fleetPeriod = t(`detail.local.${slug}.fleetPeriod`, { defaultValue: "daily" });
   const [fleet, setFleet] = useState([]);
   useEffect(() => {
     if (!fleetTitle) return undefined;
@@ -63,8 +66,11 @@ const LocationDetailPage = () => {
     };
   }, [fleetTitle]);
   const fleetGroups = useMemo(
-    () => Object.entries(splitFleetByUse(fleet)).filter(([, rows]) => rows.length > 0),
-    [fleet]
+    () =>
+      Object.entries(splitFleetByUse(fleet))
+        .map(([group, rows]) => [group, rows.filter((row) => row[fleetPeriod])])
+        .filter(([, rows]) => rows.length > 0),
+    [fleet, fleetPeriod]
   );
   // Only a successfully loaded list that just doesn't contain this slug means
   // the location is actually gone — a failed fetch (which also leaves
@@ -221,7 +227,11 @@ const LocationDetailPage = () => {
                     {rows.map((row) => (
                       <li key={row.id}>
                         <AppLink to={`${routes.vehicles}/${row.id}`}>{prettyModelName(row.name, "")}</AppLink>
-                        <span>{t("detail.fleet.from", { price: row.daily.min.toLocaleString("tr-TR") })}</span>
+                        <span>
+                          {t(fleetPeriod === "monthly" ? "detail.fleet.fromMonthly" : "detail.fleet.from", {
+                            price: row[fleetPeriod].min.toLocaleString("tr-TR"),
+                          })}
+                        </span>
                       </li>
                     ))}
                   </ul>
