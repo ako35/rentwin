@@ -1,5 +1,7 @@
 # Blog taslakları (3 Aralık 2026)
 
+> **Yayınlandı: 23 Aralık 2026**, sahibinin onayıyla. Opel Combo artık sitedeki filoda olmadığı için "filomuzda Combo var" cümleleri çıkarıldı. Aşağıdaki metin 3 Aralık taslağıdır, son hali sitede.
+
 ## Neden yeni yazı değil, ekleme
 
 Search Console'un son 90 gününde (2 Eylül – 30 Kasım) ticari araçlarla ilgili bilgi aramalarının hepsi aynı yazıya geliyor: `/blog/hangi-ticari-arac-isinize-uygun`.

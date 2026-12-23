@@ -457,3 +457,19 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Asıl kaldıraç hâlâ sitenin dışında:** Manisa Google İşletme Profili doğrulaması (sahibi, dükkânda video) ve ardından ilk yorumlar.
 
 **Search Console (21 Aralık, sahibinin onayıyla):** `/lokasyonlar/manisa`, `/en/lokasyonlar/manisa` ve `/kurumsal-arac-kiralama` için "Dizine eklenmesini iste" gönderildi; üçü de "Dizine eklenmesi istendi" onayını verdi. Üçü de "URL Google'da mevcut" durumunda. **Kurumsal sayfa bir gün içinde dizine girdi** (20 Aralık'ta "URL Google'da yok" idi).
+
+## 23 Aralık 2026: ticari araç yazısına ekleme
+
+**Search Console (23 Kas–20 Ara):** 1.160 gösterim (önceki 28 günde 370), 42 tıklama (değişmedi), ortalama sıra 20,4. `/blog/hangi-ticari-arac-isinize-uygun` 76 gösterim, 5 tıklama, sıra 15,2. Bursa: `/en/lokasyonlar/bursa` 53 gösterim, sıra 33,9 ("car rental bursa" 32, "car hire bursa" 10). `/uzun-donem-arac-kiralama` 40 gösterim, 0 tıklama, sıra 16,2. "aliağa rent a car" 62 gösterim, 2 tıklama, sıra 3,4.
+
+**Yapılanlar (admin → Blog, sahibinin onayıyla):**
+- Yeni bölümler: "Hafif ticari araç nedir?", "Panelvan ne demek?" ve 5 soruluk "Sık sorulanlar". Başlık ve adres değişmedi.
+- Aylık fiyatlar fiyat listesine göre düzeltildi: Fiorino 40.000, Ducato 84.000, Transit Çift Kabin 80.000'den başlayan.
+- Citroen Jumpy bölümü kaldırıldı (araç listede yok). Başlıkta hâlâ "Yolcu Vanı" geçiyor; 28 Aralık'tan sonra ana sayfa başlığıyla birlikte ele alınacak.
+
+**Eski bilgi kalan yerler (düzeltilmedi):**
+- `/blog/aliagaya-gelen-proje-ekipleri-icin-arac-planlama`: Jumpy önerisi, Fiorino aylık 55.000, Transit Çift Kabin aylık 85.000.
+- `/blog/aliagadan-kiralik-aracla-gezilecek-yerler`: Jumpy önerisi.
+- `src/i18n/locales/{tr,en}/home.json` (Opel Combo) ve `public/llms.txt` (Jumpy).
+
+**Sıradaki:** yukarıdaki düzeltmeler, Bursa sayfası (teslim şartları sahibinden teyit edilecek), uzun dönem sayfası. Ölçüm 10 Ocak.
