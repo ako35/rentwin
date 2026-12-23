@@ -782,7 +782,7 @@ const VEHICLES_LIST_COPY = {
     intro: "Aliağa'da günlük ve aylık araç kiralama; İzmir Adnan Menderes Havalimanı'nda teslim ve karşılama talebi. Bakımlı filo ve şeffaf kiralama koşulları.",
     aboutTitle: "Rentwin ile Araç Kiralama",
     aboutParagraphs: [
-      "Rentwin filosunda binek araçlar, panelvanlar, çift kabin kamyonet ve yolcu vanı bulunur. Marka, vites ve yakıt tipine göre filtreleyerek günlük veya aylık kiralama için uygun aracı seçebilirsiniz.",
+      "Rentwin filosunda binek araçlar, panelvanlar ve çift kabin kamyonet bulunur. Marka, vites ve yakıt tipine göre filtreleyerek günlük veya aylık kiralama için uygun aracı seçebilirsiniz.",
       "Araç teslim noktası Aliağa ofisimiz veya talep üzerine İzmir Adnan Menderes Havalimanı olabilir. Havalimanı teslimi ve karşılama isteğinizi rezervasyon sırasında belirtin; farklı noktada iade seçeneklerini ekibimizle netleştirin.",
       "Kurumsal ve uzun dönem filo ihtiyacınız için bizimle iletişime geçebilirsiniz. Kiralama koşulları, kilometre ve yakıt politikası sözleşmede açıklanır; rezervasyon öncesinde araç detaylarını ve uygunluk durumunu kontrol edin.",
     ],
@@ -792,7 +792,7 @@ const VEHICLES_LIST_COPY = {
     intro: "Daily and monthly car rental in Aliağa, with airport delivery and meet-and-greet available on request at İzmir Adnan Menderes Airport.",
     aboutTitle: "Renting a Car with Rentwin",
     aboutParagraphs: [
-      "Rentwin's fleet includes cars, panel vans, a double-cab pickup and a passenger van. Filter by make, transmission, and fuel type to choose a vehicle for a daily or monthly rental.",
+      "Rentwin's fleet includes cars, panel vans and a double-cab pickup. Filter by make, transmission, and fuel type to choose a vehicle for a daily or monthly rental.",
       "Pick-up can be arranged at our Aliağa office or, on request, at İzmir Adnan Menderes Airport. Mention airport delivery and meet-and-greet when booking; confirm any different return location with our team.",
       "Contact us about corporate and long-term fleet needs. Rental terms, mileage, and fuel policies are explained in the contract; check vehicle details and availability before booking.",
     ],

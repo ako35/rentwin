@@ -467,9 +467,6 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 - Aylık fiyatlar fiyat listesine göre düzeltildi: Fiorino 40.000, Ducato 84.000, Transit Çift Kabin 80.000'den başlayan.
 - Citroen Jumpy bölümü kaldırıldı (araç listede yok). Başlıkta hâlâ "Yolcu Vanı" geçiyor; 28 Aralık'tan sonra ana sayfa başlığıyla birlikte ele alınacak.
 
-**Eski bilgi kalan yerler (düzeltilmedi):**
-- `/blog/aliagaya-gelen-proje-ekipleri-icin-arac-planlama`: Jumpy önerisi, Fiorino aylık 55.000, Transit Çift Kabin aylık 85.000.
-- `/blog/aliagadan-kiralik-aracla-gezilecek-yerler`: Jumpy önerisi.
-- `src/i18n/locales/{tr,en}/home.json` (Opel Combo) ve `public/llms.txt` (Jumpy).
+**Eski bilgiler de aynı gün düzeltildi (sahibinin onayıyla):** proje ekipleri yazısı (Jumpy çıkarıldı; aylık Fiorino 40.000, Clio 47.500, Transit Çift Kabin 80.000 TL'den), gezilecek yerler yazısı (Jumpy çıkarıldı), ana sayfa (Opel Combo yerine Ford Courier), ana sayfa + araç listesi + bot metni + `llms.txt` ("yolcu vanı" çıkarıldı). **Araç filodan çıkınca ya da fiyat değişince bu metinler kendiliğinden güncellenmez;** elle kontrol edilmeli.
 
-**Sıradaki:** yukarıdaki düzeltmeler, Bursa sayfası (teslim şartları sahibinden teyit edilecek), uzun dönem sayfası. Ölçüm 10 Ocak.
+**Sıradaki:** Bursa sayfası (teslim şartları sahibinden teyit edilecek), uzun dönem sayfası. Ölçüm 10 Ocak.
