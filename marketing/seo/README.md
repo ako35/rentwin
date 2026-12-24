@@ -519,7 +519,7 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 **24 Aralık, iç bağlantılar:** Aliağa sayfasına (TR + EN) "İlgili sayfalar" bölümü eklendi; "Gezilecek yerler" yazısına Foça ve Çandarlı sayfalarının bağlantısı kondu (yönetim panelinden). Havalimanı rehberindeki adrese teslim cümlesine "en az 1 aylık kiralamalarda" şartı yazıldı.
 
-## 28 Aralık için başlık önerileri (24 Aralık'ta hazırlandı, henüz UYGULANMADI)
+## 28 Aralık için başlık önerileri (sahibi 24 Aralık'ta onayladı; 28 Aralık'ta uygulanacak)
 
 **Veri (23 Kas–20 Ara, yalnızca ana sayfa):** "aliağa araç kiralama" 95 gösterim, 5 tıklama, sıra 5,5; "aliağa rent a car" 59 gösterim, 1 tıklama, sıra 4,1. Sayılar küçük; Haritalar kutusu ve reklamlar organik sonuçların üstünde olduğu için düşük tıklamanın tek nedeni başlık değil.
 
@@ -531,4 +531,4 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 Ana sayfa açıklaması (TR): "Aliağa rent a car: Egea, Clio, Octavia, Fiorino ve çift kabin Transit. Depozito yok, günlük ve aylık fiyatlar açık. İzmir Havalimanı teslimi, online rezervasyon."
 
-Yazının adresi (slug) değişmez. TR ana sayfa başlığı iki yerde: `src/i18n/locales/tr/home.json` ve `backend/src/lib/seo-ld.js`. Değişiklikten sonra dört hafta başlıklara dokunulmaz; ölçüm 25 Ocak.
+Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları iki yerde: `src/i18n/locales/{tr,en}/home.json` ve `backend/src/lib/seo-ld.js`. EN açıklama değişmez. Yazının başlığı yönetim panelinden değişir (`/admin/blog`). Değişiklikten sonra dört hafta başlıklara dokunulmaz; ölçüm 25 Ocak.
