@@ -86,7 +86,7 @@
     "cvvType": "CVV bir sayı olmalıdır",
     "cvvRequired": "Lütfen CVV girin",
     "termsRequired": "Lütfen şartları ve koşulları kabul edin",
-    "monthlyOnly": "Bursa yalnızca aylık ve daha uzun kiralamalarda seçilebilir (en az 28 gün)."
+    "monthlyOnly": "Bu konum yalnızca aylık ve daha uzun kiralamalarda seçilebilir (en az 28 gün)."
   },
   "userProfile": {
     "firstNameMin": "Ad en az 2 karakter olmalıdır",

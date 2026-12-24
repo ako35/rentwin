@@ -181,6 +181,19 @@ test("crawler Bursa page lists monthly prices, never daily ones", () => {
   assert.match(en, /Fiat Egea<\/a> from 47\.500 TL \+ VAT a month/);
 });
 
+test("crawler Foça and Çandarlı pages: own copy, one-month minimum, both languages", () => {
+  for (const [slug, name] of [["foca", "Foça"], ["candarli", "Çandarlı"]]) {
+    assert.equal(require("./site").slugify(name), slug); // a capital Ç must not be dropped
+    const tr = buildHead({ path: `/lokasyonlar/${slug}`, locationName: name, slug });
+    const en = buildHead({ path: `/en/lokasyonlar/${slug}`, locationName: name, slug });
+    assert.equal(tr.title, `${name} Araç Kiralama | Rentwin`);
+    assert.match(tr.bodyHtml, /en az 1 aylık kiralamalar içindir/);
+    assert.match(en.bodyHtml, /is for rentals of at least 1 month/);
+    assert.doesNotMatch(tr.bodyHtml + en.bodyHtml, /7\/24|24\/7|24 saat/);
+    assert.ok(tr.jsonLd.some((ld) => ld["@type"] === "FAQPage"));
+  }
+});
+
 test("only office locations get an office node", () => {
   assert.equal(officeLd("bursa"), null);
   const head = buildHead({ path: "/lokasyonlar/bursa", locationName: "Bursa", slug: "bursa" });

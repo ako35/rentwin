@@ -26,6 +26,16 @@
         "seoTitle": "Bursa Car Rental | Rentwin",
         "seoDescription": "Monthly and long-term car rental in Bursa, delivered to an address agreed with you. No deposit, company invoices and clear monthly prices excluding VAT.",
         "heading": "Bursa Car Rental"
+      },
+      "foca": {
+        "seoTitle": "Foça Car Rental | Rentwin",
+        "seoDescription": "Monthly car rental in Foça: delivered to your address in Eski Foça or Yeni Foça and returned in Foça. At least 1 month, no deposit, clear monthly prices.",
+        "heading": "Foça Car Rental"
+      },
+      "candarli": {
+        "seoTitle": "Çandarlı Car Rental | Rentwin",
+        "seoDescription": "Monthly car rental in Çandarlı: we bring the car to your address and collect it in Çandarlı at the end. At least 1 month, no deposit, clear monthly prices.",
+        "heading": "Çandarlı Car Rental"
       }
     },
     "seoTitle": "{{name}} Car Rental | Rentwin",
@@ -85,7 +95,7 @@
         "faq": [
           {
             "q": "Where do I pick up my car in Aliağa?",
-            "a": "You can collect your car from our office at Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa/İzmir during office hours. To have it delivered to an address you choose, contact us."
+            "a": "You can collect your car from our office at Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa/İzmir during office hours. On rentals of at least 1 month, contact us to have it delivered to your address."
           },
           {
             "q": "Can I rent a car for work at STAR Refinery, Petkim or the port area?",
@@ -337,6 +347,137 @@
           {
             "label": "Car Rental Prices",
             "path": "/arac-kiralama-fiyatlari"
+          }
+        ]
+      },
+      "foca": {
+        "title": "Monthly and long-term car rental in Foça",
+        "lead": "On rentals of at least 1 month we bring your car to your address in Eski Foça or Yeni Foça and collect it in Foça when the rental ends. For shorter rentals you can collect a car at our Aliağa office.",
+        "fleetPeriod": "monthly",
+        "fleetTitle": "Cars you can rent monthly in Foça, with prices",
+        "fleetIntro": "Prices are monthly list prices excluding VAT. Please confirm with our team that the car is available on your dates.",
+        "why": [
+          "On rentals of at least 1 month the car is brought to your address in Foça",
+          "You hand the car back in Foça at the end of the rental",
+          "Monthly prices for long summer stays and for people who live in Foça and work in Aliağa",
+          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "A replacement car in case of breakdown, accident or maintenance"
+        ],
+        "how": [
+          "Check the monthly prices below and choose your car.",
+          "Send us your dates and your address in Foça by phone, WhatsApp or the contact form; we will confirm availability and the delivery time with you.",
+          "Collect the car at your address with your ID, licence and card, and hand it back in Foça when the rental ends."
+        ],
+        "paragraphs": [
+          "We have no office in Foça; our nearest one is in Aliağa, in Atatürk Mahallesi. On monthly rentals you don't need to come to the office: we bring the car to your address in Eski Foça or Yeni Foça.",
+          "If you spend the summer in Foça, work on a project in the area or commute to Aliağa every day, a monthly rental is considerably cheaper than renting the same car at the daily rate."
+        ],
+        "faqTitle": "Car rental in Foça: frequently asked questions",
+        "faq": [
+          {
+            "q": "Do you deliver cars to an address in Foça?",
+            "a": "Yes, on rentals of at least 1 month. We bring the car to the address you choose in Foça and settle the address and time together when you book."
+          },
+          {
+            "q": "Can I rent a car by the day in Foça?",
+            "a": "Delivery to your address is for rentals of at least 1 month. For daily and weekly rentals you can collect your car at our Aliağa office or, on request, at İzmir Adnan Menderes Airport and drive to Foça."
+          },
+          {
+            "q": "Where do I return the car?",
+            "a": "If you collected the car in Foça, you can also hand it back in Foça at the end of the rental."
+          },
+          {
+            "q": "Can I extend my rental?",
+            "a": "Yes. Let us know before it ends and we will extend it, subject to the car being available. Rentals can run for up to 24 months in total."
+          },
+          {
+            "q": "What do I need to rent a car, and do you take a deposit?",
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+          }
+        ],
+        "relatedTitle": "Related pages",
+        "related": [
+          {
+            "label": "Long-Term Car Rental",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Aliağa Car Rental Office",
+            "path": "/lokasyonlar/aliaga"
+          },
+          {
+            "label": "Car Rental Prices",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Çandarlı Car Rental",
+            "path": "/lokasyonlar/candarli"
+          }
+        ]
+      },
+      "candarli": {
+        "title": "Monthly and long-term car rental in Çandarlı",
+        "lead": "On rentals of at least 1 month we bring your car to your address in Çandarlı and collect it there when the rental ends. For shorter rentals you can collect a car at our Aliağa office.",
+        "fleetPeriod": "monthly",
+        "fleetTitle": "Cars you can rent monthly in Çandarlı, with prices",
+        "fleetIntro": "Prices are monthly list prices excluding VAT. Please confirm with our team that the car is available on your dates.",
+        "why": [
+          "On rentals of at least 1 month the car is brought to your address in Çandarlı",
+          "You hand the car back in Çandarlı at the end of the rental",
+          "Monthly prices for people staying in Çandarlı for the season or in a summer house",
+          "Travel towards Dikili, Bergama and Aliağa on your own schedule",
+          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "A replacement car in case of breakdown, accident or maintenance"
+        ],
+        "how": [
+          "Check the monthly prices below and choose your car.",
+          "Send us your dates and your address in Çandarlı by phone, WhatsApp or the contact form; we will confirm availability and the delivery time with you.",
+          "Collect the car at your address with your ID, licence and card, and hand it back in Çandarlı when the rental ends."
+        ],
+        "paragraphs": [
+          "Çandarlı is a seaside town in the Dikili district. We have no office here; on monthly rentals we bring the car from Aliağa to your address in Çandarlı.",
+          "If you are staying in your summer house for a few months or coming to Çandarlı without your own car, a monthly rental suits you: drive to Dikili and Bergama when you like and leave the car in Çandarlı when you go."
+        ],
+        "faqTitle": "Car rental in Çandarlı: frequently asked questions",
+        "faq": [
+          {
+            "q": "Do you deliver cars to an address in Çandarlı?",
+            "a": "Yes, on rentals of at least 1 month. We bring the car to the address you choose in Çandarlı and settle the address and time together when you book."
+          },
+          {
+            "q": "Can I rent a car by the day in Çandarlı?",
+            "a": "Delivery to your address is for rentals of at least 1 month. For daily and weekly rentals you can collect your car at our Aliağa office or, on request, at İzmir Adnan Menderes Airport and drive to Çandarlı."
+          },
+          {
+            "q": "Where do I return the car?",
+            "a": "If you collected the car in Çandarlı, you can also hand it back in Çandarlı at the end of the rental."
+          },
+          {
+            "q": "Can I extend my rental?",
+            "a": "Yes. Let us know before it ends and we will extend it, subject to the car being available. Rentals can run for up to 24 months in total."
+          },
+          {
+            "q": "What do I need to rent a car, and do you take a deposit?",
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+          }
+        ],
+        "relatedTitle": "Related pages",
+        "related": [
+          {
+            "label": "Long-Term Car Rental",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Aliağa Car Rental Office",
+            "path": "/lokasyonlar/aliaga"
+          },
+          {
+            "label": "Car Rental Prices",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Foça Car Rental",
+            "path": "/lokasyonlar/foca"
           }
         ]
       }

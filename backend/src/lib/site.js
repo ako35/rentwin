@@ -74,11 +74,11 @@ const offices = {
 // slugify (and the copy in modules/sitemap) so location landing-page URLs match
 // what the SPA links to. Turkish letters are folded to ASCII.
 const slugify = (value = "") => {
-  const map = { ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", İ: "i", I: "i" };
+  const map = { ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", İ: "i", I: "i", Ç: "c", Ğ: "g", Ö: "o", Ş: "s", Ü: "u" };
   return value
     .toString()
     .trim()
-    .replace(/[çğıöşüİI]/g, (c) => map[c] ?? c)
+    .replace(/[çğıöşüİIÇĞÖŞÜ]/g, (c) => map[c] ?? c)
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");

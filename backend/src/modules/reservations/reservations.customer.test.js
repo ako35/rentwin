@@ -268,11 +268,13 @@ test("POST /reservations/add refuses past, far-off and months-long requests", as
   assert.equal((await book(CUSTOMER, 5, 5 + 90)).status, 201);
 });
 
-test("POST /reservations/add takes Bursa only for monthly rentals", async () => {
+test("POST /reservations/add takes Bursa, Foça and Çandarlı only for monthly rentals", async () => {
   resetDb();
   const code = "RESERVATION_LOCATION_MONTHLY_ONLY";
   await rejectsWithCode(book(CUSTOMER, 5, 8, undefined, { pickUpLocation: "Bursa" }), 400, code);
   await rejectsWithCode(book(CUSTOMER, 5, 8, undefined, { dropOffLocation: " BURSA " }), 400, code);
+  await rejectsWithCode(book(CUSTOMER, 5, 8, undefined, { pickUpLocation: "Foça" }), 400, code);
+  await rejectsWithCode(book(CUSTOMER, 5, 8, undefined, { dropOffLocation: "Çandarlı" }), 400, code);
   assert.equal((await book(CUSTOMER, 5, 5 + 28, undefined, { pickUpLocation: "Bursa" })).status, 201);
 });
 

@@ -94,7 +94,7 @@
     "serviceType": "Uzun dönem araç kiralama",
     "pageTitle": "Uzun Dönem Kiralama",
     "heading": "Aliağa Aylık ve Uzun Dönem Araç Kiralama",
-    "lead": "Bir proje süresince, sezon boyunca ya da yeni aracınızı beklerken araç ihtiyacınızı 1 aydan 24 aya kadar uzun dönem kiralamayla karşılayın. Binek araçtan çift kabin kamyonete kadar araçlarımızı Aliağa ve Manisa ofislerimizden, İzmir Havalimanı'ndan ya da Bursa'da adresinizde teslim alın; aylık fiyatları aşağıda karşılaştırın.",
+    "lead": "Bir proje süresince, sezon boyunca ya da yeni aracınızı beklerken araç ihtiyacınızı 1 aydan 24 aya kadar uzun dönem kiralamayla karşılayın. Binek araçtan çift kabin kamyonete kadar araçlarımızı Aliağa ve Manisa ofislerimizden, İzmir Havalimanı'ndan ya da Bursa, Foça ve Çandarlı'da adresinizde teslim alın; aylık fiyatları aşağıda karşılaştırın.",
     "fleetTitle": "Aylık Kiralık Araçlar",
     "fleetIntro": "Fiyatlar KDV hariç aylık liste fiyatıdır. Birkaç aylık ve daha uzun kiralamalarda fiyat, süreye göre teklifle belirlenir.",
     "typesTitle": "Kimler İçin Uygun?",
@@ -140,6 +140,18 @@
         "text": "Aylık ve uzun dönem kiralamalarda araç, Bursa'da sizinle belirlenen adrese teslim edilir.",
         "path": "/lokasyonlar/bursa",
         "linkLabel": "Bursa'da aylık kiralama"
+      },
+      {
+        "title": "Foça",
+        "text": "En az 1 aylık kiralamalarda araç, Eski Foça ya da Yeni Foça'daki adresinize getirilir; iade de Foça'da yapılır.",
+        "path": "/lokasyonlar/foca",
+        "linkLabel": "Foça'da aylık kiralama"
+      },
+      {
+        "title": "Çandarlı",
+        "text": "En az 1 aylık kiralamalarda araç, Çandarlı'daki adresinize getirilir; iade de Çandarlı'da yapılır.",
+        "path": "/lokasyonlar/candarli",
+        "linkLabel": "Çandarlı'da aylık kiralama"
       }
     ],
     "whyTitle": "Uzun Dönem Kiralamanın Avantajları",
@@ -156,7 +168,7 @@
     "how": [
       "Aylık fiyatları karşılaştırıp ihtiyacınıza uygun aracı seçin.",
       "3 aya kadar kiralamalar için online rezervasyon yapın; daha uzun süre ya da birden fazla araç için süreyi ve adedi iletip teklif isteyin.",
-      "Sözleşmeyi imzalayıp aracı Aliağa ya da Manisa ofisimizden, talep ederseniz İzmir Havalimanı'nda veya Bursa'daki adresinizde teslim alın.",
+      "Sözleşmeyi imzalayıp aracı Aliağa ya da Manisa ofisimizden, talep ederseniz İzmir Havalimanı'nda veya Bursa, Foça ya da Çandarlı'daki adresinizde teslim alın.",
       "Uzatmak isterseniz süre dolmadan bize haber verin."
     ],
     "faqTitle": "Uzun Dönem Kiralama Hakkında Sık Sorulanlar",
@@ -191,7 +203,7 @@
       },
       {
         "q": "Aracı nereden teslim alabilirim?",
-        "a": "Aliağa ve Manisa ofislerimizden, talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz. Bursa'da ise araç sizinle belirlenen adrese getirilir."
+        "a": "Aliağa ve Manisa ofislerimizden, talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz. Bursa, Foça ve Çandarlı'da ise araç sizinle belirlenen adrese getirilir."
       },
       {
         "q": "Uzun dönem kiralama için neler gerekiyor?",

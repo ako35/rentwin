@@ -94,7 +94,7 @@
     "serviceType": "Long-term car rental",
     "pageTitle": "Long-Term Rental",
     "heading": "Monthly & Long-Term Car Rental in Aliağa",
-    "lead": "Cover your vehicle needs with a long-term rental of 1 to 24 months: for the length of a project, for the season, or while you wait for your new car. Collect anything from a car to a double-cab pickup at our Aliağa and Manisa offices, at İzmir Airport or at your address in Bursa, and compare monthly prices below.",
+    "lead": "Cover your vehicle needs with a long-term rental of 1 to 24 months: for the length of a project, for the season, or while you wait for your new car. Collect anything from a car to a double-cab pickup at our Aliağa and Manisa offices, at İzmir Airport or at your address in Bursa, Foça or Çandarlı, and compare monthly prices below.",
     "fleetTitle": "Vehicles for Monthly Rental",
     "fleetIntro": "Prices are monthly list prices excluding VAT. For rentals of several months or longer, we quote a price based on the rental period.",
     "typesTitle": "Who Is It For?",
@@ -140,6 +140,18 @@
         "text": "On monthly and long-term rentals the vehicle is delivered to an address in Bursa agreed with you.",
         "path": "/lokasyonlar/bursa",
         "linkLabel": "Monthly rental in Bursa"
+      },
+      {
+        "title": "Foça",
+        "text": "On rentals of at least 1 month the vehicle is brought to your address in Eski Foça or Yeni Foça, and you return it in Foça.",
+        "path": "/lokasyonlar/foca",
+        "linkLabel": "Monthly rental in Foça"
+      },
+      {
+        "title": "Çandarlı",
+        "text": "On rentals of at least 1 month the vehicle is brought to your address in Çandarlı, and you return it there.",
+        "path": "/lokasyonlar/candarli",
+        "linkLabel": "Monthly rental in Çandarlı"
       }
     ],
     "whyTitle": "Benefits of Long-Term Rental",
@@ -156,7 +168,7 @@
     "how": [
       "Compare monthly prices and pick the vehicle that suits you.",
       "Book online for rentals of up to 3 months; for longer periods or several vehicles, tell us the period and quantity and request a quote.",
-      "Sign the contract and collect the vehicle at our Aliağa or Manisa office or, on request, at İzmir Airport or your address in Bursa.",
+      "Sign the contract and collect the vehicle at our Aliağa or Manisa office or, on request, at İzmir Airport or your address in Bursa, Foça or Çandarlı.",
       "To extend, let us know before the rental ends."
     ],
     "faqTitle": "Long-Term Rental FAQ",
@@ -191,7 +203,7 @@
       },
       {
         "q": "Where can I collect the vehicle?",
-        "a": "At our Aliağa and Manisa offices or, on request, at İzmir Adnan Menderes Airport. In Bursa the vehicle is brought to an address agreed with you."
+        "a": "At our Aliağa and Manisa offices or, on request, at İzmir Adnan Menderes Airport. In Bursa, Foça and Çandarlı the vehicle is brought to an address agreed with you."
       },
       {
         "q": "What do I need for a long-term rental?",

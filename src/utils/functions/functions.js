@@ -114,11 +114,11 @@ export const downscaleImage = (file, { maxEdge = 2600, quality = 0.88 } = {}) =>
 // URL slug from a display name — Turkish letters folded to ASCII so the
 // location SEO routes stay clean (Aliağa -> aliaga, İzmir -> izmir).
 export const slugify = (value = "") => {
-    const map = { ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", İ: "i", I: "i" };
+    const map = { ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", İ: "i", I: "i", Ç: "c", Ğ: "g", Ö: "o", Ş: "s", Ü: "u" };
     return value
         .toString()
         .trim()
-        .replace(/[çğıöşüİI]/g, (c) => map[c] ?? c)
+        .replace(/[çğıöşüİIÇĞÖŞÜ]/g, (c) => map[c] ?? c)
         .toLocaleLowerCase("en")
         .replace(/[^a-z0-9]+/g, "-")
         .replace(/^-+|-+$/g, "");

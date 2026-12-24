@@ -26,6 +26,16 @@
         "seoTitle": "Bursa Araç Kiralama | Rentwin",
         "seoDescription": "Bursa'da aylık ve uzun dönem araç kiralama: araç, sizinle belirlenen adrese teslim edilir. Depozito yok, şirketlere fatura, KDV hariç açık aylık fiyatlar.",
         "heading": "Bursa Araç Kiralama"
+      },
+      "foca": {
+        "seoTitle": "Foça Araç Kiralama | Rentwin",
+        "seoDescription": "Foça'da aylık araç kiralama: Eski Foça ve Yeni Foça'da adresinize teslim, iade yine Foça'da. En az 1 ay, depozito yok, KDV hariç açık aylık fiyatlar.",
+        "heading": "Foça Araç Kiralama"
+      },
+      "candarli": {
+        "seoTitle": "Çandarlı Araç Kiralama | Rentwin",
+        "seoDescription": "Çandarlı'da aylık araç kiralama: araç adresinize getirilir, kiralama bitince Çandarlı'da teslim alınır. En az 1 ay, depozito yok, açık aylık fiyatlar.",
+        "heading": "Çandarlı Araç Kiralama"
       }
     },
     "seoTitle": "{{name}} Araç Kiralama | Rentwin",
@@ -85,7 +95,7 @@
         "faq": [
           {
             "q": "Aliağa'da aracı nereden teslim alırım?",
-            "a": "Aracınızı Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa/İzmir adresindeki ofisimizden, ofis saatleri içinde teslim alabilirsiniz. Belirttiğiniz bir adrese teslim için bizimle iletişime geçebilirsiniz."
+            "a": "Aracınızı Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa/İzmir adresindeki ofisimizden, ofis saatleri içinde teslim alabilirsiniz. En az 1 aylık kiralamalarda adrese teslim için bizimle iletişime geçebilirsiniz."
           },
           {
             "q": "STAR Rafineri, Petkim veya liman bölgesindeki bir iş için araç kiralayabilir miyim?",
@@ -337,6 +347,137 @@
           {
             "label": "Araç Kiralama Fiyatları",
             "path": "/arac-kiralama-fiyatlari"
+          }
+        ]
+      },
+      "foca": {
+        "title": "Foça'da aylık ve uzun dönem araç kiralama",
+        "lead": "Foça'da en az 1 aylık kiralamalarda aracınızı Eski Foça ya da Yeni Foça'daki adresinize getiriyor, süre bitince yine Foça'da teslim alıyoruz. Daha kısa kiralamalarda aracınızı Aliağa ofisimizden alabilirsiniz.",
+        "fleetPeriod": "monthly",
+        "fleetTitle": "Foça'da aylık kiralayabileceğiniz araçlar ve fiyatlar",
+        "fleetIntro": "Fiyatlar KDV hariç aylık liste fiyatıdır. Aracın kiralama tarihlerinizde müsait olup olmadığını ekibimizle teyit edin.",
+        "why": [
+          "En az 1 aylık kiralamalarda araç, Foça'da belirlediğiniz adrese getirilir",
+          "Kiralama bitince aracı yine Foça'da teslim edersiniz",
+          "Yazlıkta uzun kalanlar ve Foça'da oturup Aliağa'da çalışanlar için aylık fiyat",
+          "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
+          "Arıza, kaza ya da bakım durumunda ikame araç"
+        ],
+        "how": [
+          "Aşağıdaki aylık fiyatlara bakıp aracınızı seçin.",
+          "Telefon, WhatsApp ya da iletişim formundan tarihleri ve Foça'daki adresinizi iletin; müsaitliği ve teslim saatini birlikte netleştirelim.",
+          "Aracı adresinizde kimlik, ehliyet ve kartınızla teslim alın; süre bitince Foça'da geri verin."
+        ],
+        "paragraphs": [
+          "Foça'da ofisimiz yok; en yakın ofisimiz Aliağa'da, Atatürk Mahallesi'nde. Aylık kiralamalarda ofise gelmeniz gerekmez, aracı Eski Foça ya da Yeni Foça'daki adresinize biz getiririz.",
+          "Yazı Foça'da geçiriyor, bölgede bir projede çalışıyor ya da her gün Aliağa'ya gidip geliyorsanız aylık kiralama, aynı aracı günlük tarifeyle kiralamaya göre belirgin şekilde daha uygundur."
+        ],
+        "faqTitle": "Foça'da araç kiralama: sık sorulan sorular",
+        "faq": [
+          {
+            "q": "Foça'da adrese araç teslimi var mı?",
+            "a": "Evet, en az 1 aylık kiralamalarda. Aracı Foça'da belirlediğiniz adrese getiriyoruz; adresi ve saati rezervasyon sırasında birlikte netleştiriyoruz."
+          },
+          {
+            "q": "Foça'da günlük araç kiralayabilir miyim?",
+            "a": "Adrese teslim en az 1 aylık kiralamalar içindir. Günlük ve haftalık kiralamalarda aracınızı Aliağa ofisimizden ya da talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim alıp Foça'ya gidebilirsiniz."
+          },
+          {
+            "q": "Aracı nerede geri vereceğim?",
+            "a": "Aracı Foça'da teslim aldıysanız kiralama sonunda yine Foça'da geri verebilirsiniz."
+          },
+          {
+            "q": "Kiralama süresini uzatabilir miyim?",
+            "a": "Evet. Süre dolmadan haber verin; aracın ilgili tarihlerde müsait olmasına bağlı olarak kiralamanızı uzatalım. Toplam süre 24 aya kadar çıkabilir."
+          },
+          {
+            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+          }
+        ],
+        "relatedTitle": "İlgili sayfalar",
+        "related": [
+          {
+            "label": "Uzun Dönem Araç Kiralama",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Aliağa Araç Kiralama Ofisi",
+            "path": "/lokasyonlar/aliaga"
+          },
+          {
+            "label": "Araç Kiralama Fiyatları",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Çandarlı Araç Kiralama",
+            "path": "/lokasyonlar/candarli"
+          }
+        ]
+      },
+      "candarli": {
+        "title": "Çandarlı'da aylık ve uzun dönem araç kiralama",
+        "lead": "Çandarlı'da en az 1 aylık kiralamalarda aracınızı adresinize getiriyor, süre bitince yine Çandarlı'da teslim alıyoruz. Daha kısa kiralamalarda aracınızı Aliağa ofisimizden alabilirsiniz.",
+        "fleetPeriod": "monthly",
+        "fleetTitle": "Çandarlı'da aylık kiralayabileceğiniz araçlar ve fiyatlar",
+        "fleetIntro": "Fiyatlar KDV hariç aylık liste fiyatıdır. Aracın kiralama tarihlerinizde müsait olup olmadığını ekibimizle teyit edin.",
+        "why": [
+          "En az 1 aylık kiralamalarda araç, Çandarlı'da belirlediğiniz adrese getirilir",
+          "Kiralama bitince aracı yine Çandarlı'da teslim edersiniz",
+          "Yazlığında ya da sezon boyunca Çandarlı'da kalanlar için aylık fiyat",
+          "Dikili, Bergama ve Aliağa yönüne kendi programınızla ulaşım",
+          "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
+          "Arıza, kaza ya da bakım durumunda ikame araç"
+        ],
+        "how": [
+          "Aşağıdaki aylık fiyatlara bakıp aracınızı seçin.",
+          "Telefon, WhatsApp ya da iletişim formundan tarihleri ve Çandarlı'daki adresinizi iletin; müsaitliği ve teslim saatini birlikte netleştirelim.",
+          "Aracı adresinizde kimlik, ehliyet ve kartınızla teslim alın; süre bitince Çandarlı'da geri verin."
+        ],
+        "paragraphs": [
+          "Çandarlı, Dikili'ye bağlı bir sahil yerleşimi. Burada ofisimiz yok; aylık kiralamalarda aracı Aliağa'dan Çandarlı'daki adresinize biz getiririz.",
+          "Yazlığınızda birkaç ay kalacaksanız ya da kendi aracınızı getirmeden Çandarlı'ya gelecekseniz aylık kiralama uygun olur: Dikili ve Bergama'ya kendi saatinizde gider, aracı dönerken Çandarlı'da bırakırsınız."
+        ],
+        "faqTitle": "Çandarlı'da araç kiralama: sık sorulan sorular",
+        "faq": [
+          {
+            "q": "Çandarlı'da adrese araç teslimi var mı?",
+            "a": "Evet, en az 1 aylık kiralamalarda. Aracı Çandarlı'da belirlediğiniz adrese getiriyoruz; adresi ve saati rezervasyon sırasında birlikte netleştiriyoruz."
+          },
+          {
+            "q": "Çandarlı'da günlük araç kiralayabilir miyim?",
+            "a": "Adrese teslim en az 1 aylık kiralamalar içindir. Günlük ve haftalık kiralamalarda aracınızı Aliağa ofisimizden ya da talep ederseniz İzmir Adnan Menderes Havalimanı'nda teslim alıp Çandarlı'ya gidebilirsiniz."
+          },
+          {
+            "q": "Aracı nerede geri vereceğim?",
+            "a": "Aracı Çandarlı'da teslim aldıysanız kiralama sonunda yine Çandarlı'da geri verebilirsiniz."
+          },
+          {
+            "q": "Kiralama süresini uzatabilir miyim?",
+            "a": "Evet. Süre dolmadan haber verin; aracın ilgili tarihlerde müsait olmasına bağlı olarak kiralamanızı uzatalım. Toplam süre 24 aya kadar çıkabilir."
+          },
+          {
+            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+          }
+        ],
+        "relatedTitle": "İlgili sayfalar",
+        "related": [
+          {
+            "label": "Uzun Dönem Araç Kiralama",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Aliağa Araç Kiralama Ofisi",
+            "path": "/lokasyonlar/aliaga"
+          },
+          {
+            "label": "Araç Kiralama Fiyatları",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Foça Araç Kiralama",
+            "path": "/lokasyonlar/foca"
           }
         ]
       }

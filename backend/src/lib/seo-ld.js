@@ -309,7 +309,7 @@ const FAQ_ITEMS = {
     },
     {
       q: "Havalimanına teslim yapıyor musunuz?",
-      a: "Evet. İzmir Adnan Menderes Havalimanı'na araç teslimi ve karşılama hizmeti veriyoruz. Talebinizi rezervasyon sırasında belirtmeniz yeterli. Belirttiğiniz bir adrese teslim için de bizimle iletişime geçebilirsiniz.",
+      a: "Evet. İzmir Adnan Menderes Havalimanı'na araç teslimi ve karşılama hizmeti veriyoruz. Talebinizi rezervasyon sırasında belirtmeniz yeterli. Belirttiğiniz bir adrese teslim ise en az 1 aylık kiralamalarda yapılır.",
     },
     {
       q: "Sözleşmeye ek sürücü ekleyebilir miyim?",
@@ -363,7 +363,7 @@ const FAQ_ITEMS = {
     },
     {
       q: "Do you deliver to the airport?",
-      a: "Yes. We deliver cars to İzmir Adnan Menderes Airport with a meet-and-greet service — just note the request when booking. Contact us for delivery to an address you specify as well.",
+      a: "Yes. We deliver cars to İzmir Adnan Menderes Airport with a meet-and-greet service — just note the request when booking. Delivery to an address you specify is available on rentals of at least 1 month.",
     },
     {
       q: "Can I add an extra driver to the agreement?",

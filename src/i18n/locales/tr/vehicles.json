@@ -99,7 +99,7 @@
     "tooFarError": "Rezervasyon en fazla 1 yıl sonrası için yapılabilir.",
     "tooLongError": "Online rezervasyon en fazla 90 gün olabilir. Daha uzun kiralamalar için bizi arayın.",
     "pendingLimitError": "Onay bekleyen en fazla 3 rezervasyonunuz olabilir. Mevcut taleplerinizin onaylanmasını bekleyin veya bizi arayın.",
-    "monthlyOnlyError": "Bursa yalnızca aylık ve daha uzun kiralamalarda seçilebilir (en az 28 gün)."
+    "monthlyOnlyError": "Bu konum yalnızca aylık ve daha uzun kiralamalarda seçilebilir (en az 28 gün)."
   },
   "sort": {
     "label": "Sırala",

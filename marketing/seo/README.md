@@ -502,3 +502,15 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Ölçüm:** 10 Ocak, diğer sayfalarla birlikte.
 
 **Search Console (23 Aralık, sahibinin onayıyla):** `/uzun-donem-arac-kiralama` ve `/en/uzun-donem-arac-kiralama` için "Dizine eklenmesini iste" gönderildi; ikisi de "Dizine eklenmesi istendi" onayını verdi ve "URL Google'da mevcut" durumunda.
+
+## 24 Aralık 2026: Foça ve Çandarlı sayfaları
+
+**Sahibinin teyidi:** adrese teslim **en az 1 aylık** kiralamalarda yapılıyor. Foça ve Çandarlı'ya teslim var, araç aynı yerde geri bırakılabiliyor. Dikili'ye teslim yok. Teslim ücreti sayfaya yazılmayacak.
+
+**Yapılanlar (TR + EN):**
+- `/lokasyonlar/foca` ve `/lokasyonlar/candarli`: kendi metinleri, aylık fiyat listesi, 5'er soru. Günlük isteyenler Aliağa ofisine yönlendiriliyor.
+- Rezervasyonda ikisi de Bursa gibi yalnızca aylık kiralamada (28+ gün) seçiliyor.
+- Uzun dönem sayfasına iki teslim kartı eklendi. Genel SSS ve Aliağa sayfasındaki "adrese teslim" cevabına en az 1 ay şartı yazıldı.
+- Adres üreten `slugify` büyük Ç, Ğ, Ö, Ş, Ü harflerini siliyordu ("Çandarlı" → `andarli`); düzeltildi. Mevcut adresler değişmedi.
+
+**Beklenti:** bu yerler için henüz arama verisi yok; "foça araç kiralama" arayanların çoğu günlük araç istiyor olabilir. Ölçüm 10 Ocak'ta değil, Ocak sonunda anlamlı olur.

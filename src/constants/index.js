@@ -158,7 +158,7 @@ const routes = {
 // address-verification issue.
 // Locations without an office where cars are delivered only on monthly and
 // longer rentals. KEEP IN SYNC with reservations.controller.js (backend).
-const monthlyOnly = { locations: ["Bursa"], minDays: 28 };
+const monthlyOnly = { locations: ["Bursa", "Foça", "Çandarlı"], minDays: 28 };
 
 const rentwinAddress = "ATATÜRK MAH. 356 SK. NO: 16/31 ALİAĞA / İZMİR";
 
