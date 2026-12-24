@@ -1,6 +1,6 @@
 import moment from "moment/moment";
 import { computeRentalTerm } from "../details/contract-helpers";
-import { diagramFamily } from "./vehicle-views";
+import { diagramFamily } from "./diagram-family";
 
 // Contract pick-up / drop-off are stored as wall-clock instants (the operator's
 // "09.09 21:00" is persisted as 2026-09-09T21:00:00Z), and the rental-term maths
