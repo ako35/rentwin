@@ -285,7 +285,7 @@ const FAQ_ITEMS = {
     },
     {
       q: "Kiralama için hangi belgeler gerekli?",
-      a: "Geçerli bir sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına bir kredi kartı yeterlidir.",
+      a: "Geçerli bir sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir.",
     },
     {
       q: "Depozito alıyor musunuz?",
@@ -339,7 +339,7 @@ const FAQ_ITEMS = {
     },
     {
       q: "Which documents do I need to rent?",
-      a: "A valid driving licence, a national ID card (passport for non-Turkish citizens) and a credit card in the renter's name.",
+      a: "A valid driving licence and a national ID card (passport for non-Turkish citizens). A credit card is not required.",
     },
     {
       q: "Do you take a deposit?",
@@ -631,7 +631,7 @@ const LOCATIONS_COPY = {
     how: (n) => [
       `Alış–bırakış tarih ve saatlerinizi seçip ${n} için müsait araçları listeleyin.`,
       "Aracınızı ve ek hizmetleri (havalimanı karşılama, tek yön kiralama, ek sürücü) belirleyip rezervasyonu oluşturun.",
-      `${n} için belirlenen teslimat noktasında kimlik, ehliyet ve kart ile aracınızı teslim alın; depozito talep edilmez.`,
+      `${n} için belirlenen teslimat noktasında kimlik ve ehliyetinizle aracınızı teslim alın; depozito talep edilmez.`,
     ],
   },
   en: {
@@ -649,7 +649,7 @@ const LOCATIONS_COPY = {
     how: (n) => [
       `Choose your pick-up and drop-off dates and times to list the cars available at ${n}.`,
       "Select your car and any extras (airport meet-and-greet, one-way rental, additional driver) and place the booking.",
-      `Receive your car at the agreed handover point in ${n} with your ID, licence, and card — no deposit required.`,
+      `Receive your car at the agreed handover point in ${n} with your ID and licence — no deposit required.`,
     ],
   },
 };
@@ -931,6 +931,7 @@ const HOME_LINK_PATHS = {
   longTermRental: "/uzun-donem-arac-kiralama",
   commercialRental: "/ticari-arac-kiralama",
   corporateRental: "/kurumsal-arac-kiralama",
+  noDepositRental: "/depozitosuz-arac-kiralama",
 };
 
 // Mirrors src/pages/common/home/page.jsx. The bare Turkish "/" already ships
@@ -1080,6 +1081,13 @@ const LANDING_PAGES = {
     relatedPath: "/uzun-donem-arac-kiralama",
     areaServed: ["Aliağa", "İzmir", "Manisa"],
     select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
+  },
+  "/depozitosuz-arac-kiralama": {
+    key: "noDeposit",
+    monthly: false,
+    relatedPath: "/arac-kiralama-fiyatlari",
+    areaServed: ["Aliağa", "İzmir"],
+    select: (models) => models.filter((m) => Number(m.dailyPrice) > 0).sort(byPrice("dailyPrice")),
   },
   // The price list: the whole fleet as a table, one row per model with the
   // price range across its units (summarizeFleetPrices).

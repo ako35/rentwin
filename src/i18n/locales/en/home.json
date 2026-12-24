@@ -132,6 +132,7 @@
       { "route": "priceList", "label": "Car rental prices in Aliağa" },
       { "route": "longTermRental", "label": "Monthly and long-term car rental in Aliağa" },
       { "route": "commercialRental", "label": "Commercial vehicle, panel van and pickup rental in Aliağa" },
+      { "route": "noDepositRental", "label": "Car rental without a deposit" },
       { "route": "airport", "label": "Car delivery at İzmir Airport" }
     ]
   },

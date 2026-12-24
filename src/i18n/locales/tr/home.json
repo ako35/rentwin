@@ -132,6 +132,7 @@
       { "route": "priceList", "label": "Aliağa araç kiralama fiyatları" },
       { "route": "longTermRental", "label": "Aliağa'da aylık ve uzun dönem araç kiralama" },
       { "route": "commercialRental", "label": "Aliağa'da ticari araç, panelvan ve kamyonet kiralama" },
+      { "route": "noDepositRental", "label": "Depozitosuz araç kiralama" },
       { "route": "airport", "label": "İzmir Havalimanı'nda araç teslimi" }
     ]
   },

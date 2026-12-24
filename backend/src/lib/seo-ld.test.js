@@ -181,6 +181,29 @@ test("crawler Bursa page lists monthly prices, never daily ones", () => {
   assert.match(en, /Fiat Egea<\/a> from 47\.500 TL \+ VAT a month/);
 });
 
+test("/depozitosuz-arac-kiralama lists every priced model and says no card is needed", () => {
+  const fleet = [
+    { id: "d1", brand: "FİAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 2500, monthlyPrice: 47500, createdAt: "2026-09-02" },
+    { id: "d2", brand: "FORD", model: "COURIER", bodyType: "PANELVAN_MINIBUS", dailyPrice: null, monthlyPrice: null, createdAt: "2026-09-02" },
+  ];
+  const head = buildHead({ path: "/depozitosuz-arac-kiralama", fleet });
+  assert.equal(head.canonical, `${SITE_URL}/depozitosuz-arac-kiralama`);
+  assert.match(head.bodyHtml, /EGEA/);
+  assert.doesNotMatch(head.bodyHtml, /COURIER/);
+  assert.match(head.bodyHtml, /Kredi kartı şart değil/);
+  assert.match(buildHead({ path: "/en/depozitosuz-arac-kiralama", fleet }).bodyHtml, /A credit card is not required/);
+});
+
+// The owner confirmed (24 Dec 2026) that a credit card is not a condition.
+test("no page asks for a credit card in the renter's name", () => {
+  for (const locale of ["tr", "en"]) {
+    for (const ns of ["faq", "landing", "locations", "home"]) {
+      const text = JSON.stringify(require(`../../../src/i18n/locales/${locale}/${ns}.json`));
+      assert.doesNotMatch(text, /adına (bir )?kredi kartı|adınıza kredi kart|ve kartınızla|credit card in (the renter's|your own) name|licence,? and card/);
+    }
+  }
+});
+
 test("crawler Aliağa page links to the Foça and Çandarlı pages", () => {
   const body = buildHead({ path: "/lokasyonlar/aliaga", locationName: "Aliağa", slug: "aliaga" }).bodyHtml;
   assert.match(body, /href="https:\/\/rentwin\.com\.tr\/lokasyonlar\/foca"/);

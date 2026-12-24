@@ -167,6 +167,8 @@ app.get(
     "/en/uzun-donem-arac-kiralama",
     "/kurumsal-arac-kiralama",
     "/en/kurumsal-arac-kiralama",
+    "/depozitosuz-arac-kiralama",
+    "/en/depozitosuz-arac-kiralama",
     "/arac-kiralama-fiyatlari",
     "/en/arac-kiralama-fiyatlari",
     "/privacy-policy",

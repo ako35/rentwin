@@ -18,6 +18,7 @@
 - [Ticari araç kiralama](https://rentwin.com.tr/ticari-arac-kiralama): panelvan ve çift kabin kamyonet
 - [Uzun dönem araç kiralama](https://rentwin.com.tr/uzun-donem-arac-kiralama): aylık kiralama, şirketler için
 - [Kurumsal araç kiralama](https://rentwin.com.tr/kurumsal-arac-kiralama): İzmir, Aliağa ve Manisa'daki şirketlere aylık binek ve ticari araç; şirkete fatura, ikame araç, araç değişimi
+- [Depozitosuz araç kiralama](https://rentwin.com.tr/depozitosuz-arac-kiralama): depozito ve kart blokesi yok, kredi kartı şart değil
 - [Kampanyalar](https://rentwin.com.tr/kampanyalar): güncel kampanyalar
 
 ## Teslim noktaları

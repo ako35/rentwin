@@ -2,7 +2,19 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Container } from "react-bootstrap";
 import { useTranslation } from "react-i18next";
 import { BsArrowRight, BsCheck2, BsPersonWorkspace, BsTelephoneFill, BsWhatsapp } from "react-icons/bs";
-import { PiBuildings, PiCalendar, PiGearSix, PiPackage, PiTruck, PiUsersThree, PiVan, PiWrench } from "react-icons/pi";
+import {
+  PiBuildings,
+  PiCalendar,
+  PiCar,
+  PiCreditCard,
+  PiGearSix,
+  PiPackage,
+  PiTruck,
+  PiUsersThree,
+  PiVan,
+  PiWallet,
+  PiWrench,
+} from "react-icons/pi";
 import { AppLink, JsonLd, Loading, PageHeader, Spacer, VehicleGridCard } from "../../../components";
 import { usePageMeta, SITE_URL } from "../../../hooks/use-page-meta";
 import { useLocale } from "../../../hooks/use-locale";
@@ -25,6 +37,9 @@ const TYPE_ICONS = {
   tools: <PiWrench />,
   calendar: <PiCalendar />,
   gear: <PiGearSix />,
+  wallet: <PiWallet />,
+  card: <PiCreditCard />,
+  car: <PiCar />,
 };
 
 // Which fleet models each landing page lists — one entry per model
@@ -60,6 +75,14 @@ const VARIANTS = {
     monthly: true,
     areaServed: ["Aliağa", "İzmir", "Manisa"],
     select: (models) => models.filter((m) => Number(m.monthlyPrice) > 0).sort(byPrice("monthlyPrice")),
+  },
+  // /depozitosuz-arac-kiralama: no deposit, no card hold, no credit card needed.
+  noDeposit: {
+    path: routes.noDepositRental,
+    relatedPath: routes.priceList,
+    monthly: false,
+    areaServed: ["Aliağa", "İzmir"],
+    select: (models) => models.filter((m) => Number(m.dailyPrice) > 0).sort(byPrice("dailyPrice")),
   },
   // /arac-kiralama-fiyatlari: the whole fleet as a price table (one row per
   // model, with the price range across its units — summarizeFleetPrices)

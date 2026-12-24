@@ -53,7 +53,7 @@
     "how": [
       "Alış–bırakış tarih ve saatlerinizi seçip {{name}} için müsait araçları listeleyin.",
       "Aracınızı ve ek hizmetleri (havalimanı karşılama, tek yön kiralama, ek sürücü) belirleyip rezervasyonu oluşturun.",
-      "{{name}} için belirlenen teslimat noktasında kimlik, ehliyet ve kart ile aracınızı teslim alın; depozito talep edilmez."
+      "{{name}} için belirlenen teslimat noktasında kimlik ve ehliyetinizle aracınızı teslim alın; depozito talep edilmez."
     ],
     "faqLead": "Gerekli belgeler, kilometre limiti ve yakıt politikası gibi sorular için:",
     "faqLink": "Sıkça Sorulan Sorular",
@@ -85,7 +85,7 @@
         "how": [
           "Alış–bırakış tarih ve saatlerinizi seçip Aliağa ofisindeki müsait araçları listeleyin.",
           "Aracınızı ve ek hizmetleri belirleyip rezervasyonu oluşturun.",
-          "Ofis saatleri içinde kimlik, ehliyet ve kartınızla ofisimize gelip aracınızı teslim alın; depozito talep edilmez."
+          "Ofis saatleri içinde kimlik ve ehliyetinizle ofisimize gelip aracınızı teslim alın; depozito talep edilmez."
         ],
         "paragraphs": [
           "Aliağa'daki Rentwin ofisi Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa/İzmir adresindedir. STAR Rafineri, Petkim ve liman tesislerine iş seyahati için gelenler, rezervasyonla araç teslim alabilir.",
@@ -115,7 +115,7 @@
           },
           {
             "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
-            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
         "relatedTitle": "İlgili sayfalar",
@@ -127,6 +127,10 @@
           {
             "label": "Araç Kiralama Fiyatları",
             "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Depozitosuz Araç Kiralama",
+            "path": "/depozitosuz-arac-kiralama"
           },
           {
             "label": "Foça'da aylık araç kiralama",
@@ -155,14 +159,14 @@
           "İç hatlar ve dış hatlar terminalinde araç teslimi ve karşılama",
           "Dönüş uçuşunuzdan önce aracı havalimanında bırakabilirsiniz",
           "Araç müsaitse aynı gün havalimanı teslimi",
-          "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
+          "Depozito yok; kimlik ve ehliyet yeterli, kredi kartı şart değil",
           "Günlük ve aylık kiralama; her aracın fiyatı açıkça yazılı (KDV hariç)",
           "Havalimanından Aliağa, Foça, Çandarlı ve İzmir merkezine doğrudan yolculuk"
         ],
         "how": [
           "Aracınızı seçin; alış tarih ve saatini uçağınızın iniş saatine göre belirleyin.",
           "Rezervasyonda havalimanı karşılama hizmetini seçin ve uçuş bilgilerinizi bize iletin; teslim ayrıntıları rezervasyon teyidinde netleşir.",
-          "İnişten sonra kimlik, ehliyet ve kartınızla aracınızı havalimanında teslim alın; depozito talep edilmez."
+          "İnişten sonra kimlik ve ehliyetinizle aracınızı havalimanında teslim alın; depozito talep edilmez."
         ],
         "paragraphs": [
           "Rentwin'in ofisi Aliağa'dadır; İzmir Adnan Menderes Havalimanı'na araç teslimi ve karşılama hizmetini rezervasyonla veriyoruz. Havalimanı ile Aliağa arası yaklaşık 85 km'dir ve trafiğe bağlı olarak araçla 1 saat civarı sürer.",
@@ -193,11 +197,11 @@
           },
           {
             "q": "Havalimanında araç kiralamak için hangi belgeler gerekli?",
-            "a": "Havalimanında teslim alırken geçerli sürücü belgenizi, T.C. kimlik kartınızı (yabancı uyruklular için pasaport) ve kendi adınıza kredi kartınızı yanınızda bulundurun. Kiralama için en az 25 yaş ve en az 3 yıllık ehliyet şartı aranır; depozito alınmaz."
+            "a": "Havalimanında teslim alırken geçerli sürücü belgenizi ve T.C. kimlik kartınızı (yabancı uyruklular için pasaport) yanınızda bulundurun; kredi kartı şart değildir. Kiralama için en az 25 yaş ve en az 3 yıllık ehliyet şartı aranır; depozito alınmaz."
           },
           {
             "q": "İzmir Havalimanı'nda depozitosuz araç kiralama yapıyor musunuz?",
-            "a": "Evet. Depozito talep etmiyoruz; kimliğiniz, ehliyetiniz ve kendi adınıza kredi kartınız yeterli."
+            "a": "Evet. Depozito talep etmiyoruz; kimliğiniz ve ehliyetiniz yeterli, kredi kartı şart değil."
           },
           {
             "q": "Havalimanından Aliağa'ya ne kadar sürede ulaşırım?",
@@ -227,6 +231,10 @@
             "path": "/arac-kiralama-fiyatlari"
           },
           {
+            "label": "Depozitosuz Araç Kiralama",
+            "path": "/depozitosuz-arac-kiralama"
+          },
+          {
             "label": "Uzun Dönem Araç Kiralama",
             "path": "/uzun-donem-arac-kiralama"
           },
@@ -245,14 +253,14 @@
         "why": [
           "Aylık ve uzun dönem kiralamalarda araç, Bursa'da sizinle belirlenen adrese teslim edilir",
           "Binek araçlardan panelvan ve çift kabin kamyonete kadar seçenekler",
-          "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
+          "Depozito yok; kimlik ve ehliyet yeterli, kredi kartı şart değil",
           "Şirketlere kurumsal fatura ve birden fazla araçla toplu kiralama",
           "Her aracın aylık fiyatı açıkça yazılı (KDV hariç)"
         ],
         "how": [
           "Kaç ay ve ne tür araç gerektiğini belirleyip aşağıdaki aylık fiyatlara bakın.",
           "Telefon, WhatsApp ya da iletişim formundan bize tarihleri ve Bursa'daki teslimat adresinizi iletin; müsaitliği ve teslim ayrıntılarını birlikte netleştirelim.",
-          "Araç belirlenen adrese getirildiğinde kimlik, ehliyet ve kartınızla teslim alın; depozito talep edilmez."
+          "Araç belirlenen adrese getirildiğinde kimlik ve ehliyetinizle teslim alın; depozito talep edilmez."
         ],
         "paragraphs": [
           "Rentwin'in Bursa'da ofisi yok; ofislerimiz Aliağa'da ve Manisa Yunusemre'de. Bursa'daki aylık ve uzun dönem kiralamalarda aracı biz getiriyoruz: teslimat adresini ve saatini önceden birlikte belirliyoruz.",
@@ -278,7 +286,7 @@
           },
           {
             "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
-            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
         "relatedTitle": "İlgili sayfalar",
@@ -316,7 +324,7 @@
         "how": [
           "Alış–bırakış tarih ve saatlerinizi seçin, alış yeri olarak Manisa'yı belirleyin.",
           "Aracınızı ve ek hizmetleri seçip rezervasyonu oluşturun; aracınız rezervasyonunuza göre Manisa ofisine getirilir.",
-          "Kimlik, ehliyet ve kartınızla Manisa ofisimize gelip aracınızı teslim alın; depozito talep edilmez."
+          "Kimlik ve ehliyetinizle Manisa ofisimize gelip aracınızı teslim alın; depozito talep edilmez."
         ],
         "paragraphs": [
           "Rentwin'in Manisa ofisi Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa adresindedir. Muradiye, Manisa Organize Sanayi Bölgesi'ne birkaç kilometre uzaklıktadır; OSB'deki firmalara iş için gelenler aracını ofisimizden teslim alabilir.",
@@ -354,7 +362,7 @@
           },
           {
             "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
-            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
         "relatedTitle": "İlgili sayfalar",
@@ -387,13 +395,13 @@
           "En az 1 aylık kiralamalarda araç, Foça'da belirlediğiniz adrese getirilir",
           "Kiralama bitince aracı yine Foça'da teslim edersiniz",
           "Yazlıkta uzun kalanlar ve Foça'da oturup Aliağa'da çalışanlar için aylık fiyat",
-          "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
+          "Depozito yok; kimlik ve ehliyet yeterli, kredi kartı şart değil",
           "Arıza, kaza ya da bakım durumunda ikame araç"
         ],
         "how": [
           "Aşağıdaki aylık fiyatlara bakıp aracınızı seçin.",
           "Telefon, WhatsApp ya da iletişim formundan tarihleri ve Foça'daki adresinizi iletin; müsaitliği ve teslim saatini birlikte netleştirelim.",
-          "Aracı adresinizde kimlik, ehliyet ve kartınızla teslim alın; süre bitince Foça'da geri verin."
+          "Aracı adresinizde kimlik ve ehliyetinizle teslim alın; süre bitince Foça'da geri verin."
         ],
         "paragraphs": [
           "Foça'da ofisimiz yok; en yakın ofisimiz Aliağa'da, Atatürk Mahallesi'nde. Aylık kiralamalarda ofise gelmeniz gerekmez, aracı Eski Foça ya da Yeni Foça'daki adresinize biz getiririz.",
@@ -419,7 +427,7 @@
           },
           {
             "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
-            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
         "relatedTitle": "İlgili sayfalar",
@@ -453,13 +461,13 @@
           "Kiralama bitince aracı yine Çandarlı'da teslim edersiniz",
           "Yazlığında ya da sezon boyunca Çandarlı'da kalanlar için aylık fiyat",
           "Dikili, Bergama ve Aliağa yönüne kendi programınızla ulaşım",
-          "Depozito yok; kimlik, ehliyet ve kiralayan adına kredi kartı yeterli",
+          "Depozito yok; kimlik ve ehliyet yeterli, kredi kartı şart değil",
           "Arıza, kaza ya da bakım durumunda ikame araç"
         ],
         "how": [
           "Aşağıdaki aylık fiyatlara bakıp aracınızı seçin.",
           "Telefon, WhatsApp ya da iletişim formundan tarihleri ve Çandarlı'daki adresinizi iletin; müsaitliği ve teslim saatini birlikte netleştirelim.",
-          "Aracı adresinizde kimlik, ehliyet ve kartınızla teslim alın; süre bitince Çandarlı'da geri verin."
+          "Aracı adresinizde kimlik ve ehliyetinizle teslim alın; süre bitince Çandarlı'da geri verin."
         ],
         "paragraphs": [
           "Çandarlı, Dikili'ye bağlı bir sahil yerleşimi. Burada ofisimiz yok; aylık kiralamalarda aracı Aliağa'dan Çandarlı'daki adresinize biz getiririz.",
@@ -485,7 +493,7 @@
           },
           {
             "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
-            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+            "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
         "relatedTitle": "İlgili sayfalar",

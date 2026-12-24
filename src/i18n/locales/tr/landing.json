@@ -207,7 +207,7 @@
       },
       {
         "q": "Uzun dönem kiralama için neler gerekiyor?",
-        "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
+        "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
       }
     ],
     "ctaTitle": "Uzun dönem ya da filo kiralama mı planlıyorsunuz?",
@@ -385,5 +385,79 @@
     "ctaText": "Kiralama tarihlerini, araç tipini ve adedini iletin; uygunluğu kontrol edip size hızlıca dönüş yapalım.",
     "relatedLead": "Aylık veya daha uzun süreli ihtiyaçlar için:",
     "relatedLabel": "Uzun Dönem Araç Kiralama"
+  },
+  "noDeposit": {
+    "seoTitle": "Depozitosuz, Kredi Kartsız Araç Kiralama İzmir – Rentwin",
+    "seoDescription": "Aliağa ve İzmir'de depozitosuz araç kiralama: kartınızda bloke yok, kredi kartı şart değil. Kimlik ve ehliyet yeterli; bütün araçlarda, günlük ve aylık.",
+    "serviceType": "Depozitosuz araç kiralama",
+    "pageTitle": "Depozitosuz Araç Kiralama",
+    "heading": "Depozitosuz Araç Kiralama: Aliağa ve İzmir",
+    "lead": "Rentwin'de araç kiralarken depozito ödemezsiniz, kartınızda bloke de yapılmaz. Kredi kartınız olmasa da kimliğiniz ve ehliyetinizle araç kiralayabilirsiniz.",
+    "fleetTitle": "Depozitosuz Kiralayabileceğiniz Araçlar",
+    "fleetIntro": "Fiyatlar KDV hariç günlük liste fiyatıdır. Listedeki araçların hiçbirinde depozito istenmez; müsaitliği aracın detay sayfasından görebilirsiniz.",
+    "typesTitle": "Depozitosuz Kiralama Ne Demek?",
+    "types": [
+      {
+        "icon": "wallet",
+        "title": "Depozito ve Bloke Yok",
+        "text": "Depozito, araç teslim edilirken güvence olarak alınan ya da kartta bloke edilen tutardır. Rentwin'de ikisi de yok: teslimde güvence parası istenmez, kart limitiniz kapanmaz."
+      },
+      {
+        "icon": "card",
+        "title": "Kredi Kartı Şart Değil",
+        "text": "Kiralama için geçerli sürücü belgeniz ve kimliğiniz yeterli. Ödemeyi nakit, kredi kartı veya havale / EFT ile yapabilirsiniz."
+      },
+      {
+        "icon": "car",
+        "title": "Bütün Araçlarda Geçerli",
+        "text": "Binek, panelvan ya da çift kabin kamyonet; günlük ya da aylık. Ofisten ve havalimanından teslim alınan araçlarda da depozito istenmez."
+      }
+    ],
+    "whyTitle": "Kiralama Şartları",
+    "why": [
+      "En az 25 yaş ve en az 3 yıllık sürücü belgesi",
+      "T.C. kimlik kartı; yabancı uyruklular için pasaport",
+      "Depozito, bloke ya da provizyon yok",
+      "Nakit, kredi kartı veya havale / EFT ile ödeme",
+      "Fiyatlar her araç için açıkça yazılı (KDV hariç)"
+    ],
+    "howTitle": "Nasıl Kiralanır?",
+    "how": [
+      "Tarihlerinizi seçip size uygun aracı belirleyin; online rezervasyon yapın ya da bizi arayın.",
+      "Kimliğiniz ve ehliyetinizle Aliağa ofisimize gelin ya da İzmir Adnan Menderes Havalimanı'nda teslim talep edin.",
+      "Sözleşmeyi imzalayıp aracınızı depozito ödemeden teslim alın.",
+      "Aracı, aldığınız yakıt seviyesiyle iade edin."
+    ],
+    "faqTitle": "Depozitosuz Araç Kiralama Hakkında Sık Sorulanlar",
+    "faq": [
+      {
+        "q": "Kartımda bloke ya da provizyon yapılıyor mu?",
+        "a": "Hayır. Araç tesliminde kartınızda bloke ya da provizyon işlemi yapmıyoruz, ayrıca depozito da istemiyoruz."
+      },
+      {
+        "q": "Kredi kartım yok, araç kiralayabilir miyim?",
+        "a": "Evet. Kredi kartı şart değil; geçerli sürücü belgeniz ve kimliğinizle araç kiralayabilirsiniz. Ödemeyi nakit ya da havale / EFT ile yapabilirsiniz."
+      },
+      {
+        "q": "Depozitosuz kiralama bütün araçlarda geçerli mi?",
+        "a": "Evet. Binek ve ticari bütün araçlarımızda, günlük ve aylık kiralamalarda depozito istemiyoruz."
+      },
+      {
+        "q": "İzmir Havalimanı'nda da depozitosuz araç kiralayabilir miyim?",
+        "a": "Evet. İzmir Adnan Menderes Havalimanı'nda teslim aldığınız araçlarda da depozito yok. Havalimanı teslimi için ayrıca bir teslim ücreti alınır; ücret rezervasyon teyidinde bildirilir."
+      },
+      {
+        "q": "Depozito yoksa hasar, HGS ve trafik cezası nasıl tahsil ediliyor?",
+        "a": "Kiralama süresindeki HGS geçişleri, trafik cezaları ve sizden kaynaklanan hasarlar sözleşmeye göre sonradan, belgesiyle birlikte size bildirilir ve sizden tahsil edilir."
+      },
+      {
+        "q": "Depozito alınmadığı için fiyat daha mı yüksek?",
+        "a": "Depozitosuz kiralama için ek bir ücret yok. Geçerli fiyat, aracın bu sayfada ve detay sayfasında yazan KDV hariç liste fiyatıdır."
+      }
+    ],
+    "ctaTitle": "Depozito ödemeden aracınızı ayırtın",
+    "ctaText": "Tarihlerinizi ve ihtiyacınız olan aracı iletin; müsaitliği ve fiyatı size bildirelim.",
+    "relatedLead": "Bütün modellerin günlük ve aylık fiyatları için:",
+    "relatedLabel": "Araç Kiralama Fiyatları"
   }
 }

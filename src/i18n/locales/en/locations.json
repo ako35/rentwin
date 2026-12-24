@@ -53,7 +53,7 @@
     "how": [
       "Choose your pick-up and drop-off dates and times to list the cars available at {{name}}.",
       "Select your car and any extras (airport meet-and-greet, one-way rental, additional driver) and place the booking.",
-      "Receive your car at the agreed handover point in {{name}} with your ID, licence, and card — no deposit required."
+      "Receive your car at the agreed handover point in {{name}} with your ID and licence — no deposit required."
     ],
     "faqLead": "For questions about required documents, mileage limits, and the fuel policy, see:",
     "faqLink": "Frequently Asked Questions",
@@ -85,7 +85,7 @@
         "how": [
           "Choose your pick-up and drop-off dates and times to list the cars available at the Aliağa office.",
           "Select your car and any extras and place the booking.",
-          "Come to our office during opening hours with your ID, licence, and card to collect your car — no deposit required."
+          "Come to our office during opening hours with your ID and licence to collect your car — no deposit required."
         ],
         "paragraphs": [
           "Rentwin's Aliağa office is at Atatürk Mah. 356 Sk. No: 16/31, 35800 Aliağa/İzmir. Visitors travelling for business to STAR Refinery, Petkim, and the port facilities can arrange vehicle pick-up with a reservation.",
@@ -115,7 +115,7 @@
           },
           {
             "q": "What do I need to rent, and do you take a deposit?",
-            "a": "You must be at least 25 and have held a driving licence for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We don't take a deposit."
+            "a": "You must be at least 25 and have held a driving licence for at least 3 years. A valid driving licence and a Turkish ID card (passport for foreign nationals) are enough; a credit card is not required. We don't take a deposit."
           }
         ],
         "relatedTitle": "Related pages",
@@ -127,6 +127,10 @@
           {
             "label": "Car Rental Prices",
             "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "No-Deposit Car Rental",
+            "path": "/depozitosuz-arac-kiralama"
           },
           {
             "label": "Monthly car rental in Foça",
@@ -155,14 +159,14 @@
           "Vehicle delivery and meet-and-greet at the domestic and international terminals",
           "Return the car at the airport before your flight home",
           "Same-day airport delivery when a car is available",
-          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "No deposit; an ID and a driving licence are enough, no credit card required",
           "Daily and monthly rental, with every vehicle's price shown up front (excluding VAT)",
           "Drive straight from the airport to Aliağa, Foça, Çandarlı and central İzmir"
         ],
         "how": [
           "Choose your car and set the pick-up date and time to your flight's landing time.",
           "Select the airport meet-and-greet service when booking and send us your flight details; handover details are confirmed in your booking confirmation.",
-          "After landing, collect your car at the airport with your ID, licence and card — no deposit required."
+          "After landing, collect your car at the airport with your ID and licence — no deposit required."
         ],
         "paragraphs": [
           "Rentwin's office is in Aliağa, and we deliver cars with meet-and-greet to İzmir Adnan Menderes Airport by reservation. The airport is about 85 km from Aliağa, roughly an hour's drive depending on traffic.",
@@ -193,11 +197,11 @@
           },
           {
             "q": "What documents do I need to rent a car at the airport?",
-            "a": "Bring your valid driving licence, your Turkish ID card (passport for foreign nationals) and a credit card in your own name to the handover at the airport. You need to be at least 25 with a licence held for at least 3 years; no deposit is taken."
+            "a": "Bring your valid driving licence and your Turkish ID card (passport for foreign nationals) to the handover at the airport; a credit card is not required. You need to be at least 25 with a licence held for at least 3 years; no deposit is taken."
           },
           {
             "q": "Do you rent cars at İzmir Airport without a deposit?",
-            "a": "Yes. We take no deposit; your ID, your driving licence and a credit card in your own name are enough."
+            "a": "Yes. We take no deposit; your ID and your driving licence are enough, and a credit card is not required."
           },
           {
             "q": "How long does it take to get from the airport to Aliağa?",
@@ -227,6 +231,10 @@
             "path": "/arac-kiralama-fiyatlari"
           },
           {
+            "label": "No-Deposit Car Rental",
+            "path": "/depozitosuz-arac-kiralama"
+          },
+          {
             "label": "Long-Term Car Rental",
             "path": "/uzun-donem-arac-kiralama"
           },
@@ -245,14 +253,14 @@
         "why": [
           "On monthly and long-term rentals the car is delivered to an address in Bursa agreed with you",
           "From cars to panel vans and double-cab pickups",
-          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "No deposit; an ID and a driving licence are enough, no credit card required",
           "Company invoices and rentals of several vehicles at once",
           "Every vehicle's monthly price is shown up front (excluding VAT)"
         ],
         "how": [
           "Decide how many months and what type of vehicle you need, and check the monthly prices below.",
           "Send us your dates and your delivery address in Bursa by phone, WhatsApp or the contact form; we will confirm availability and the handover details with you.",
-          "When the car arrives at the agreed address, collect it with your ID, licence and card — no deposit required."
+          "When the car arrives at the agreed address, collect it with your ID and licence — no deposit required."
         ],
         "paragraphs": [
           "Rentwin has no office in Bursa; our offices are in Aliağa and in Yunusemre, Manisa. For monthly and long-term rentals in Bursa we bring the car to you: we agree the delivery address and time in advance.",
@@ -278,7 +286,7 @@
           },
           {
             "q": "What do I need to rent a car, and do you take a deposit?",
-            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence and a Turkish ID card (passport for foreign nationals) are enough; a credit card is not required. We take no deposit."
           }
         ],
         "relatedTitle": "Related pages",
@@ -316,7 +324,7 @@
         "how": [
           "Choose your pick-up and drop-off dates and times and select Manisa as the pick-up point.",
           "Select your car and any extras and place the booking; your car is brought to the Manisa office to match it.",
-          "Come to our Manisa office with your ID, licence and card to pick up your car — no deposit required."
+          "Come to our Manisa office with your ID and licence to pick up your car — no deposit required."
         ],
         "paragraphs": [
           "Rentwin's Manisa office is at Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, 45140 Yunusemre/Manisa. Muradiye is a few kilometres from the Manisa Organised Industrial Zone (OSB); anyone visiting companies there on business can pick up a car at our office.",
@@ -354,7 +362,7 @@
           },
           {
             "q": "What do I need to rent a car, and do you take a deposit?",
-            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence and a Turkish ID card (passport for foreign nationals) are enough; a credit card is not required. We take no deposit."
           }
         ],
         "relatedTitle": "Related pages",
@@ -387,13 +395,13 @@
           "On rentals of at least 1 month the car is brought to your address in Foça",
           "You hand the car back in Foça at the end of the rental",
           "Monthly prices for long summer stays and for people who live in Foça and work in Aliağa",
-          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "No deposit; an ID and a driving licence are enough, no credit card required",
           "A replacement car in case of breakdown, accident or maintenance"
         ],
         "how": [
           "Check the monthly prices below and choose your car.",
           "Send us your dates and your address in Foça by phone, WhatsApp or the contact form; we will confirm availability and the delivery time with you.",
-          "Collect the car at your address with your ID, licence and card, and hand it back in Foça when the rental ends."
+          "Collect the car at your address with your ID and licence, and hand it back in Foça when the rental ends."
         ],
         "paragraphs": [
           "We have no office in Foça; our nearest one is in Aliağa, in Atatürk Mahallesi. On monthly rentals you don't need to come to the office: we bring the car to your address in Eski Foça or Yeni Foça.",
@@ -419,7 +427,7 @@
           },
           {
             "q": "What do I need to rent a car, and do you take a deposit?",
-            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence and a Turkish ID card (passport for foreign nationals) are enough; a credit card is not required. We take no deposit."
           }
         ],
         "relatedTitle": "Related pages",
@@ -453,13 +461,13 @@
           "You hand the car back in Çandarlı at the end of the rental",
           "Monthly prices for people staying in Çandarlı for the season or in a summer house",
           "Travel towards Dikili, Bergama and Aliağa on your own schedule",
-          "No deposit; an ID, a driving licence and a credit card in the renter's name are enough",
+          "No deposit; an ID and a driving licence are enough, no credit card required",
           "A replacement car in case of breakdown, accident or maintenance"
         ],
         "how": [
           "Check the monthly prices below and choose your car.",
           "Send us your dates and your address in Çandarlı by phone, WhatsApp or the contact form; we will confirm availability and the delivery time with you.",
-          "Collect the car at your address with your ID, licence and card, and hand it back in Çandarlı when the rental ends."
+          "Collect the car at your address with your ID and licence, and hand it back in Çandarlı when the rental ends."
         ],
         "paragraphs": [
           "Çandarlı is a seaside town in the Dikili district. We have no office here; on monthly rentals we bring the car from Aliağa to your address in Çandarlı.",
@@ -485,7 +493,7 @@
           },
           {
             "q": "What do I need to rent a car, and do you take a deposit?",
-            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+            "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence and a Turkish ID card (passport for foreign nationals) are enough; a credit card is not required. We take no deposit."
           }
         ],
         "relatedTitle": "Related pages",

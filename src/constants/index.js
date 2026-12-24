@@ -139,6 +139,7 @@ const routes = {
   locations: "/lokasyonlar",
   longTermRental: "/uzun-donem-arac-kiralama",
   corporateRental: "/kurumsal-arac-kiralama",
+  noDepositRental: "/depozitosuz-arac-kiralama",
   priceList: "/arac-kiralama-fiyatlari",
   forbidden: "/forbidden",
   home: "/",

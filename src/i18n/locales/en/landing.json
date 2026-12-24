@@ -207,7 +207,7 @@
       },
       {
         "q": "What do I need for a long-term rental?",
-        "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We take no deposit."
+        "a": "You need to be at least 25 with a driving licence held for at least 3 years. A valid driving licence and a Turkish ID card (passport for foreign nationals) are enough; a credit card is not required. We take no deposit."
       }
     ],
     "ctaTitle": "Planning a long-term or fleet rental?",
@@ -385,5 +385,79 @@
     "ctaText": "Send us your rental dates, the vehicle type and how many you need; we will check availability and get back to you quickly.",
     "relatedLead": "For monthly or longer needs:",
     "relatedLabel": "Long-Term Car Rental"
+  },
+  "noDeposit": {
+    "seoTitle": "No-Deposit Car Rental in İzmir, No Credit Card – Rentwin",
+    "seoDescription": "Rent a car in Aliağa and İzmir without a deposit: no hold on your card and no credit card required. Your ID and driving licence are enough, daily or monthly.",
+    "serviceType": "No-deposit car rental",
+    "pageTitle": "No-Deposit Car Rental",
+    "heading": "No-Deposit Car Rental in Aliağa and İzmir",
+    "lead": "With Rentwin you pay no deposit and we place no hold on your card. Even without a credit card, you can rent with your ID and driving licence.",
+    "fleetTitle": "Cars You Can Rent Without a Deposit",
+    "fleetIntro": "Prices are daily list prices excluding VAT. None of the vehicles on this list needs a deposit; check availability on each vehicle's detail page.",
+    "typesTitle": "What Does No Deposit Mean?",
+    "types": [
+      {
+        "icon": "wallet",
+        "title": "No Deposit, No Hold",
+        "text": "A deposit is an amount taken as security at handover, or blocked on your card. We do neither: no security payment at pick-up, and your card limit stays free."
+      },
+      {
+        "icon": "card",
+        "title": "No Credit Card Required",
+        "text": "A valid driving licence and your ID are enough to rent. You can pay in cash, by credit card or by bank transfer."
+      },
+      {
+        "icon": "car",
+        "title": "On Every Vehicle",
+        "text": "Car, panel van or double-cab pickup, by the day or by the month. No deposit is taken on vehicles collected at our office or at the airport either."
+      }
+    ],
+    "whyTitle": "Rental Requirements",
+    "why": [
+      "At least 25 years old, with a driving licence held for at least 3 years",
+      "Turkish ID card, or a passport for foreign nationals",
+      "No deposit, card hold or pre-authorisation",
+      "Pay in cash, by credit card or by bank transfer",
+      "Prices listed for each vehicle (excluding VAT)"
+    ],
+    "howTitle": "How to Rent",
+    "how": [
+      "Choose your dates and the car that suits you; book online or call us.",
+      "Come to our Aliağa office with your ID and driving licence, or request delivery at İzmir Adnan Menderes Airport.",
+      "Sign the contract and collect your car without paying a deposit.",
+      "Return the car with the same fuel level you received it with."
+    ],
+    "faqTitle": "No-Deposit Car Rental: Frequently Asked Questions",
+    "faq": [
+      {
+        "q": "Do you place a hold or pre-authorisation on my card?",
+        "a": "No. We place no hold or pre-authorisation on your card at handover, and we take no deposit."
+      },
+      {
+        "q": "I don't have a credit card. Can I rent a car?",
+        "a": "Yes. A credit card is not required; you can rent with a valid driving licence and your ID, and pay in cash or by bank transfer."
+      },
+      {
+        "q": "Does this apply to every vehicle?",
+        "a": "Yes. We take no deposit on any of our cars or commercial vehicles, for daily and monthly rentals alike."
+      },
+      {
+        "q": "Can I rent without a deposit at İzmir Airport too?",
+        "a": "Yes. There is no deposit on cars collected at İzmir Adnan Menderes Airport either. Airport delivery carries a separate fee, which is quoted in your booking confirmation."
+      },
+      {
+        "q": "Without a deposit, how are damage, tolls and traffic fines charged?",
+        "a": "Motorway tolls, traffic fines and damage you cause during the rental are notified to you afterwards with the supporting documents and charged to you under the contract."
+      },
+      {
+        "q": "Is the price higher because there is no deposit?",
+        "a": "There is no extra charge for renting without a deposit. The price is the list price excluding VAT shown on this page and on the vehicle's detail page."
+      }
+    ],
+    "ctaTitle": "Book your car without a deposit",
+    "ctaText": "Tell us your dates and the car you need, and we will get back to you with availability and the price.",
+    "relatedLead": "For the daily and monthly prices of every model:",
+    "relatedLabel": "Car Rental Prices"
   }
 }
