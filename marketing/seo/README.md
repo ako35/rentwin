@@ -514,3 +514,5 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 - Adres üreten `slugify` büyük Ç, Ğ, Ö, Ş, Ü harflerini siliyordu ("Çandarlı" → `andarli`); düzeltildi. Mevcut adresler değişmedi.
 
 **Beklenti:** bu yerler için henüz arama verisi yok; "foça araç kiralama" arayanların çoğu günlük araç istiyor olabilir. Ölçüm 10 Ocak'ta değil, Ocak sonunda anlamlı olur.
+
+**Search Console (24 Aralık, sahibinin onayıyla):** `/lokasyonlar/foca`, `/lokasyonlar/candarli` ve `/en` karşılıkları için "Dizine eklenmesini iste" gönderildi; dördü de "Dizine eklenmesi istendi" onayını verdi. O an dördü de "URL Google'da yok" durumundaydı (sayfalar yeni).
