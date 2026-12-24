@@ -518,3 +518,17 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 **Search Console (24 Aralık, sahibinin onayıyla):** `/lokasyonlar/foca`, `/lokasyonlar/candarli` ve `/en` karşılıkları için "Dizine eklenmesini iste" gönderildi; dördü de "Dizine eklenmesi istendi" onayını verdi. O an dördü de "URL Google'da yok" durumundaydı (sayfalar yeni).
 
 **24 Aralık, iç bağlantılar:** Aliağa sayfasına (TR + EN) "İlgili sayfalar" bölümü eklendi; "Gezilecek yerler" yazısına Foça ve Çandarlı sayfalarının bağlantısı kondu (yönetim panelinden). Havalimanı rehberindeki adrese teslim cümlesine "en az 1 aylık kiralamalarda" şartı yazıldı.
+
+## 28 Aralık için başlık önerileri (24 Aralık'ta hazırlandı, henüz UYGULANMADI)
+
+**Veri (23 Kas–20 Ara, yalnızca ana sayfa):** "aliağa araç kiralama" 95 gösterim, 5 tıklama, sıra 5,5; "aliağa rent a car" 59 gösterim, 1 tıklama, sıra 4,1. Sayılar küçük; Haritalar kutusu ve reklamlar organik sonuçların üstünde olduğu için düşük tıklamanın tek nedeni başlık değil.
+
+| Sayfa | Şimdi | Öneri |
+|---|---|---|
+| Ana sayfa (TR) | Aliağa Araç Kiralama & Rent a Car \| 7/24, Depozitosuz – Rentwin | **Aliağa Araç Kiralama \| Depozitosuz Rent a Car – Rentwin** |
+| Ana sayfa (EN) | Car Rental in Aliağa \| 24/7, No Deposit – Rentwin | **Aliağa Car Rental \| Rent a Car, No Deposit – Rentwin** |
+| Ticari araç yazısı | Hangi Ticari Araç İşinize Uygun? Panelvan, Çift Kabin ve Yolcu Vanı Rehberi | **Hafif Ticari Araç Nedir? Panelvan ve Çift Kabin Seçme Rehberi** |
+
+Ana sayfa açıklaması (TR): "Aliağa rent a car: Egea, Clio, Octavia, Fiorino ve çift kabin Transit. Depozito yok, günlük ve aylık fiyatlar açık. İzmir Havalimanı teslimi, online rezervasyon."
+
+Yazının adresi (slug) değişmez. TR ana sayfa başlığı iki yerde: `src/i18n/locales/tr/home.json` ve `backend/src/lib/seo-ld.js`. Değişiklikten sonra dört hafta başlıklara dokunulmaz; ölçüm 25 Ocak.
