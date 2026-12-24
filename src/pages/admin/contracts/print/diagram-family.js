@@ -16,14 +16,24 @@ const norm = (s) =>
     .trim();
 
 const MODEL_FAMILIES = [
+  // Fleet models with their own drawings. The generic sets further down are
+  // drawn from a Clio, Egea, 5008, Fiorino, Ducato, Transit and Isuzu NPR.
+  [/OCTAVIA/, "octavia"],
+  [/TALIANT/, "taliant"],
+  [/\b408\b/, "p408"],
+  [/DOBLO/, "doblo"],
+  [/COMBO/, "combo"],
+  [/\bC3\b(?! AIRCROSS)/, "c3"],
+  [/PANDA/, "panda"],
+  [/SANDERO/, "sandero"],
   [/CIFT KABIN|DOUBLE CAB|PICK ?UP|KAMYONET/, "pickup"],
   [/NPR|NQR|NNR|CANTER|ATEGO|KAMYON/, "truck"],
   // Before the big vans: "Transit Courier" / "Transit Connect" are small ones.
-  [/FIORINO|DOBLO|COMBO|COURIER|CONNECT|CADDY|KANGOO|PARTNER|BERLINGO|RIFTER|NEMO|BIPPER|EXPRESS/, "kombi"],
+  [/FIORINO|COURIER|CONNECT|CADDY|KANGOO|PARTNER|BERLINGO|RIFTER|NEMO|BIPPER|EXPRESS/, "kombi"],
   [/DUCATO|TRANSIT|BOXER|JUMPER|SPRINTER|CRAFTER|MASTER|MOVANO|DAILY/, "panelvan"],
   [/5008|3008|2008|DUSTER|TUCSON|QASHQAI|KUGA|KADJAR|TIGUAN|AIRCROSS|T-ROC|SPORTAGE/, "suv"],
-  [/CLIO|C3|PANDA|SANDERO|208|POLO|FIESTA|CORSA|I20|YARIS|FABIA|IBIZA|MICRA|500/, "hatch"],
-  [/EGEA|TALIANT|OCTAVIA|408|301|SYMBOL|ELYSEE|MEGANE|COROLLA|CIVIC|ACCENT|JETTA|PASSAT|SUPERB|FLUENCE|LINEA/, "sedan"],
+  [/CLIO|208|POLO|FIESTA|CORSA|I20|YARIS|FABIA|IBIZA|MICRA|500/, "hatch"],
+  [/EGEA|301|SYMBOL|ELYSEE|MEGANE|COROLLA|CIVIC|ACCENT|JETTA|PASSAT|SUPERB|FLUENCE|LINEA/, "sedan"],
 ];
 
 const BODY_TYPE_FAMILY = {
