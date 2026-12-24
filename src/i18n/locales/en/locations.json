@@ -117,6 +117,33 @@
             "q": "What do I need to rent, and do you take a deposit?",
             "a": "You must be at least 25 and have held a driving licence for at least 3 years. A valid driving licence, a Turkish ID card (passport for foreign nationals) and a credit card in the renter's name are enough. We don't take a deposit."
           }
+        ],
+        "relatedTitle": "Related pages",
+        "related": [
+          {
+            "label": "Long-Term Car Rental",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Car Rental Prices",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Monthly car rental in Foça",
+            "path": "/lokasyonlar/foca"
+          },
+          {
+            "label": "Monthly car rental in Çandarlı",
+            "path": "/lokasyonlar/candarli"
+          },
+          {
+            "label": "İzmir Airport Car Rental",
+            "path": "/lokasyonlar/izmir-havalimani"
+          },
+          {
+            "label": "Day trips from Aliağa",
+            "path": "/blog/aliagadan-kiralik-aracla-gezilecek-yerler"
+          }
         ]
       },
       "izmir-havalimani": {

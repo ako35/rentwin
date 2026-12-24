@@ -117,6 +117,33 @@
             "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
             "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi, T.C. kimlik kartı (yabancı uyruklular için pasaport) ve kiralayan kişi adına kredi kartı yeterlidir. Depozito talep etmiyoruz."
           }
+        ],
+        "relatedTitle": "İlgili sayfalar",
+        "related": [
+          {
+            "label": "Uzun Dönem Araç Kiralama",
+            "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Araç Kiralama Fiyatları",
+            "path": "/arac-kiralama-fiyatlari"
+          },
+          {
+            "label": "Foça'da aylık araç kiralama",
+            "path": "/lokasyonlar/foca"
+          },
+          {
+            "label": "Çandarlı'da aylık araç kiralama",
+            "path": "/lokasyonlar/candarli"
+          },
+          {
+            "label": "İzmir Havalimanı Araç Kiralama",
+            "path": "/lokasyonlar/izmir-havalimani"
+          },
+          {
+            "label": "Aliağa'dan gezilecek yerler",
+            "path": "/blog/aliagadan-kiralik-aracla-gezilecek-yerler"
+          }
         ]
       },
       "izmir-havalimani": {

@@ -181,6 +181,12 @@ test("crawler Bursa page lists monthly prices, never daily ones", () => {
   assert.match(en, /Fiat Egea<\/a> from 47\.500 TL \+ VAT a month/);
 });
 
+test("crawler Aliağa page links to the Foça and Çandarlı pages", () => {
+  const body = buildHead({ path: "/lokasyonlar/aliaga", locationName: "Aliağa", slug: "aliaga" }).bodyHtml;
+  assert.match(body, /href="https:\/\/rentwin\.com\.tr\/lokasyonlar\/foca"/);
+  assert.match(body, /href="https:\/\/rentwin\.com\.tr\/lokasyonlar\/candarli"/);
+});
+
 test("crawler Foça and Çandarlı pages: own copy, one-month minimum, both languages", () => {
   for (const [slug, name] of [["foca", "Foça"], ["candarli", "Çandarlı"]]) {
     assert.equal(require("./site").slugify(name), slug); // a capital Ç must not be dropped
