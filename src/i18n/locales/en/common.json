@@ -163,7 +163,7 @@
     "vehicleBodyTypes": {
       "BINEK": "Passenger car (Sedan / Hatchback)",
       "SUV": "SUV",
-      "PANELVAN_MINIBUS": "Panel Van / Minibus",
+      "PANELVAN_MINIBUS": "Panel Van",
       "KAMYONET": "Pickup / Double Cab"
     },
     "roles": {

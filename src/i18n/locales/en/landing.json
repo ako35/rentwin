@@ -24,11 +24,11 @@
   },
   "commercial": {
     "seoTitle": "Commercial Vehicle Rental in Aliağa | Vans & Pickups – Rentwin",
-    "seoDescription": "Commercial vehicle rental in Aliağa and İzmir: panel vans, minibuses and double-cab pickups. Daily or monthly rental, no deposit, invoiced to your company.",
+    "seoDescription": "Commercial vehicle rental in Aliağa and İzmir: panel vans and double-cab pickups. Daily or monthly rental, no deposit, invoiced to your company.",
     "serviceType": "Commercial vehicle rental",
     "pageTitle": "Commercial Vehicle Rental",
     "heading": "Commercial Vehicle Rental in Aliağa",
-    "lead": "Rent a panel van, minibus or double-cab pickup for field work, deliveries and moving your crew. Rent daily or monthly from our Aliağa office, or request delivery at İzmir Adnan Menderes Airport.",
+    "lead": "Rent a panel van or double-cab pickup for field work, deliveries and moving your crew. Rent daily or monthly from our Aliağa office, or request delivery at İzmir Adnan Menderes Airport.",
     "fleetTitle": "Our Commercial Rental Vehicles",
     "fleetIntro": "Prices are daily list prices excluding VAT. Check availability and book from each vehicle's detail page.",
     "typesTitle": "Which Vehicle for Which Job?",
@@ -39,9 +39,9 @@
         "text": "A compact cargo area for city deliveries, technical service and carrying materials; easy to manoeuvre in narrow streets and industrial estates."
       },
       {
-        "icon": "people",
-        "title": "Large Vans & Minibuses",
-        "text": "A roomy cabin and more carrying capacity for bulky loads, or for getting the whole crew to site in one vehicle."
+        "icon": "package",
+        "title": "Large Panel Vans",
+        "text": "A large cargo area and more carrying capacity for bulky loads."
       },
       {
         "icon": "truck",
@@ -331,7 +331,7 @@
       {
         "icon": "van",
         "title": "Vehicle Type",
-        "text": "Economy cars are the most affordable; panel vans, minibuses and double-cab pickups are priced by their carrying capacity."
+        "text": "Economy cars are the most affordable; panel vans and double-cab pickups are priced by their carrying capacity."
       },
       {
         "icon": "gear",

@@ -532,3 +532,5 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 Ana sayfa açıklaması (TR): "Aliağa rent a car: Egea, Clio, Octavia, Fiorino ve çift kabin Transit. Depozito yok, günlük ve aylık fiyatlar açık. İzmir Havalimanı teslimi, online rezervasyon."
 
 Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları iki yerde: `src/i18n/locales/{tr,en}/home.json` ve `backend/src/lib/seo-ld.js`. EN açıklama değişmez. Yazının başlığı yönetim panelinden değişir (`/admin/blog`). Değişiklikten sonra dört hafta başlıklara dokunulmaz; ölçüm 25 Ocak.
+
+**24 Aralık, "minibüs" çıkarıldı:** Sahibi filoda yolcu taşıyan minibüs olmadığını söyledi. Ana sayfa hizmet kartı, ticari araç ve fiyat sayfaları, araç kategorisi etiketi ("Panelvan") ve `llms.txt` düzeltildi (TR + EN). Yeni metinlerde minibüs / yolcu vanı yazılmaz. Ticari araç yazısının başlığındaki "Yolcu Vanı" 28 Aralık'ta değişecek.

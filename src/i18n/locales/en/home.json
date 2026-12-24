@@ -114,9 +114,8 @@
       { "id": 1, "title": "Individual Vehicle Rental" },
       { "id": 2, "title": "Corporate Fleet Solutions", "route": "corporateRental" },
       { "id": 3, "title": "Extended Lease Programs", "route": "longTermRental" },
-      { "id": 4, "title": "Minibus and Passenger Van Rental" },
-      { "id": 5, "title": "Airport Delivery & Meet-and-Greet" },
-      { "id": 6, "title": "Commercial Vehicle Rental", "route": "commercialRental" }
+      { "id": 4, "title": "Airport Delivery & Meet-and-Greet" },
+      { "id": 5, "title": "Commercial Vehicle Rental", "route": "commercialRental" }
     ]
   },
   "localGuide": {

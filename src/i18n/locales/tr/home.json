@@ -114,9 +114,8 @@
       { "id": 1, "title": "Bireysel Araç Kiralama" },
       { "id": 2, "title": "Kurumsal Filo Çözümleri", "route": "corporateRental" },
       { "id": 3, "title": "Uzun Dönem Kiralama Programları", "route": "longTermRental" },
-      { "id": 4, "title": "Minibüs ve Yolcu Vanı Kiralama" },
-      { "id": 5, "title": "Havalimanı Teslim & Karşılama" },
-      { "id": 6, "title": "Ticari Araç Kiralama", "route": "commercialRental" }
+      { "id": 4, "title": "Havalimanı Teslim & Karşılama" },
+      { "id": 5, "title": "Ticari Araç Kiralama", "route": "commercialRental" }
     ]
   },
   "localGuide": {

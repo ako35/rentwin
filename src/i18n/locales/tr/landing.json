@@ -24,11 +24,11 @@
   },
   "commercial": {
     "seoTitle": "Ticari Araç Kiralama Aliağa | Panelvan ve Kamyonet – Rentwin",
-    "seoDescription": "Aliağa ve İzmir'de ticari araç kiralama: panelvan, minibüs ve çift kabin kamyonet. Günlük veya aylık kiralama, depozito yok, şirket adına fatura.",
+    "seoDescription": "Aliağa ve İzmir'de ticari araç kiralama: panelvan ve çift kabin kamyonet. Günlük veya aylık kiralama, depozito yok, şirket adına fatura.",
     "serviceType": "Ticari araç kiralama",
     "pageTitle": "Ticari Araç Kiralama",
     "heading": "Aliağa Ticari Araç Kiralama",
-    "lead": "Saha işleri, sevkiyat ve ekip taşıma için panelvan, minibüs ve çift kabin kamyonet kiralayın. Aliağa ofisimizden günlük ya da aylık kiralama yapabilir, İzmir Adnan Menderes Havalimanı'nda teslim talep edebilirsiniz.",
+    "lead": "Saha işleri, sevkiyat ve ekip taşıma için panelvan ve çift kabin kamyonet kiralayın. Aliağa ofisimizden günlük ya da aylık kiralama yapabilir, İzmir Adnan Menderes Havalimanı'nda teslim talep edebilirsiniz.",
     "fleetTitle": "Kiralık Ticari Araçlarımız",
     "fleetIntro": "Fiyatlar KDV hariç günlük liste fiyatıdır. Aracın detay sayfasından uygunluğu kontrol edip rezervasyon yapabilirsiniz.",
     "typesTitle": "Hangi İşe Hangi Araç?",
@@ -39,9 +39,9 @@
         "text": "Şehir içi dağıtım, teknik servis ve malzeme taşıma için kompakt yük alanı; dar sokaklarda ve sanayi sitelerinde kolay manevra."
       },
       {
-        "icon": "people",
-        "title": "Büyük Panelvan ve Minibüs",
-        "text": "Hacimli yükler ya da ekibin tek araçla sahaya ulaşması için geniş kabin ve daha yüksek taşıma kapasitesi."
+        "icon": "package",
+        "title": "Büyük Panelvan",
+        "text": "Hacimli yükler için geniş yük alanı ve daha yüksek taşıma kapasitesi."
       },
       {
         "icon": "truck",
@@ -331,7 +331,7 @@
       {
         "icon": "van",
         "title": "Araç Tipi",
-        "text": "Ekonomik binek araçlar en uygun seçenektir; panelvan, minibüs ve çift kabin kamyonetler taşıma kapasitesine göre fiyatlandırılır."
+        "text": "Ekonomik binek araçlar en uygun seçenektir; panelvanlar ve çift kabin kamyonetler taşıma kapasitesine göre fiyatlandırılır."
       },
       {
         "icon": "gear",

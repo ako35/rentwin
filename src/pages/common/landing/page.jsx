@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Container } from "react-bootstrap";
 import { useTranslation } from "react-i18next";
 import { BsArrowRight, BsCheck2, BsPersonWorkspace, BsTelephoneFill, BsWhatsapp } from "react-icons/bs";
-import { PiBuildings, PiCalendar, PiGearSix, PiTruck, PiUsersThree, PiVan, PiWrench } from "react-icons/pi";
+import { PiBuildings, PiCalendar, PiGearSix, PiPackage, PiTruck, PiUsersThree, PiVan, PiWrench } from "react-icons/pi";
 import { AppLink, JsonLd, Loading, PageHeader, Spacer, VehicleGridCard } from "../../../components";
 import { usePageMeta, SITE_URL } from "../../../hooks/use-page-meta";
 import { useLocale } from "../../../hooks/use-locale";
@@ -17,6 +17,7 @@ const { routes, website } = constants;
 
 const TYPE_ICONS = {
   van: <PiVan />,
+  package: <PiPackage />,
   people: <PiUsersThree />,
   truck: <PiTruck />,
   building: <PiBuildings />,
