@@ -8,6 +8,7 @@
   "publishedOn": "{{date}} tarihinde yayınlandı",
   "detail": {
     "backToList": "Tüm yazılar",
+    "otherPosts": "Diğer yazılar",
     "notFound": "Aradığınız yazı bulunamadı."
   }
 }

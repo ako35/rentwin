@@ -15,6 +15,7 @@ const { buildHead, renderSiteFooter, LANDING_PAGES } = require("../../lib/seo-ld
 const { modelImageKey } = require("../../lib/serializers");
 const { loadModelImageMap, loadModelContext } = require("../vehicles/vehicles.shared");
 const { buildCanonicalVehicleMap } = require("../../lib/vehicle-models");
+const { loadOtherPosts } = require("../blog/blog.shared");
 const { loadReviewSeoData } = require("../reviews/reviews.shared");
 
 const SHELL_URL = process.env.PRERENDER_SHELL_URL || `${SITE_URL}/index.html`;
@@ -247,9 +248,13 @@ const resolvePath = async (reqPath) => {
   if (postMatch) {
     const post = await prisma.blogPost.findUnique({ where: { slug: postMatch[1] } });
     if (!post || !post.published) return { path: reqPath, postMissing: true };
-    const image = post.imageId
-      ? (await prisma.vehicleImage.findUnique({ where: { id: post.imageId }, select: { blobUrl: true } }))?.blobUrl || null
-      : null;
+    const [imageRow, otherPosts] = await Promise.all([
+      post.imageId
+        ? prisma.vehicleImage.findUnique({ where: { id: post.imageId }, select: { blobUrl: true } })
+        : null,
+      loadOtherPosts(prisma, post.id),
+    ]);
+    const image = imageRow?.blobUrl || null;
     return {
       path: reqPath,
       post: {
@@ -259,6 +264,7 @@ const resolvePath = async (reqPath) => {
         image,
         publishedAt: post.publishedAt,
         updatedAt: post.updatedAt,
+        otherPosts,
       },
     };
   }

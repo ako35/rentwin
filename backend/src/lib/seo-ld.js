@@ -764,8 +764,8 @@ const renderLocationDetailBody = ({ locationName, slug, fleet }, locale = "tr") 
 // via dangerouslySetInnerHTML (see blog.controller.js's buildData comment),
 // so it goes straight through unescaped, same trust level.
 const BLOG_COPY = {
-  tr: { publishedOn: (date) => `${date} tarihinde yayınlandı` },
-  en: { publishedOn: (date) => `Published on ${date}` },
+  tr: { publishedOn: (date) => `${date} tarihinde yayınlandı`, otherPosts: "Diğer yazılar" },
+  en: { publishedOn: (date) => `Published on ${date}`, otherPosts: "More posts" },
 };
 
 const renderBlogPostBody = ({ post }, locale = "tr") => {
@@ -776,6 +776,12 @@ const renderBlogPostBody = ({ post }, locale = "tr") => {
     `<main><h1>${htmlEsc(post.title)}</h1>` +
     `<p>${htmlEsc(copy.publishedOn(dateStr))}</p>` +
     (post.content || "") +
+    // Turkish-only posts: links go to the TR URL on both routes, as on the list.
+    (post.otherPosts?.length
+      ? `<h2>${htmlEsc(copy.otherPosts)}</h2><ul>` +
+        post.otherPosts.map((p) => htmlLink(`${SITE_URL}/blog/${p.slug}`, p.title)).join("") +
+        "</ul>"
+      : "") +
     "</main>"
   );
 };

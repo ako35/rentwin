@@ -141,6 +141,10 @@
             "path": "/lokasyonlar/candarli"
           },
           {
+            "label": "Monthly car rental in Bursa",
+            "path": "/lokasyonlar/bursa"
+          },
+          {
             "label": "İzmir Airport Car Rental",
             "path": "/lokasyonlar/izmir-havalimani"
           },
@@ -378,6 +382,10 @@
           {
             "label": "Long-Term Car Rental",
             "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Monthly car rental in Bursa",
+            "path": "/lokasyonlar/bursa"
           },
           {
             "label": "Car Rental Prices",

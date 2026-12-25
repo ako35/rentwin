@@ -147,6 +147,33 @@
     }
   }
 
+  &__more {
+    margin-top: 2.25rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid v.$color3;
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: v.$color5;
+      margin-bottom: 0.9rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      margin: 0;
+    }
+
+    li { margin-bottom: 0.45rem; }
+
+    a {
+      font-weight: 600;
+      color: v.$color1;
+
+      &:hover { color: v.$color2; }
+    }
+  }
+
   // Typography for admin-authored rich-text HTML (react-quill-new output).
   &__content {
     font-size: 1.02rem;

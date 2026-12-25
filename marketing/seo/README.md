@@ -549,4 +549,6 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 
 **Yapılan:** Alt menünün 15 bağlantısı bütün hazır sayfalara eklendi (`renderSiteFooter`, `backend/src/lib/seo-ld.js`). Alt menüye yeni bağlantı eklenirse oraya da eklenmeli; bir test ikisini karşılaştırıyor. `/lokasyonlar` kartlarına her yerin kendi sayfasındaki giriş cümlesi kondu (ziyaretçi de görüyor). Blog listesinin hazır sayfasına yazı özetleri eklendi.
 
+**Aynı gün, blog ve Bursa:** Her blog yazısının altına "Diğer yazılar" listesi eklendi (en yeni 5 yazı, otomatik; `blog.shared.js`). Aliağa ve Manisa sayfalarının "İlgili sayfalar" bölümüne "Bursa'da aylık araç kiralama" bağlantısı kondu (TR + EN); Bursa sayfasına daha önce yalnızca iki sayfadan bağlantı geliyordu.
+
 **Bekleyen küçük işler:** 20 sayfanın açıklaması 160 karakterden uzun (Google sonunu kesebilir); 28 Aralık başlık değişikliğiyle ölçüm karışmasın diye dokunulmadı.

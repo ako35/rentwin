@@ -3,6 +3,7 @@ const HttpError = require("../../lib/http-error");
 const { deleteImage } = require("../../lib/storage");
 const { slugify } = require("../../lib/site");
 const asyncHandler = require("../../middleware/async-handler");
+const { loadOtherPosts } = require("./blog.shared");
 
 // Drop the blob + orphan VehicleImage row an image id points at.
 const removeImage = async (imageId) => {
@@ -52,7 +53,7 @@ const getPublicPosts = asyncHandler(async (req, res) => {
 const getPostBySlug = asyncHandler(async (req, res) => {
   const post = await prisma.blogPost.findUnique({ where: { slug: req.params.slug } });
   if (!post || !post.published) throw new HttpError(404, "Post not found.");
-  res.json(post);
+  res.json({ ...post, otherPosts: await loadOtherPosts(prisma, post.id) });
 });
 
 // Admin — every post, drafts included.

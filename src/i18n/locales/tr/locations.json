@@ -141,6 +141,10 @@
             "path": "/lokasyonlar/candarli"
           },
           {
+            "label": "Bursa'da aylık araç kiralama",
+            "path": "/lokasyonlar/bursa"
+          },
+          {
             "label": "İzmir Havalimanı Araç Kiralama",
             "path": "/lokasyonlar/izmir-havalimani"
           },
@@ -378,6 +382,10 @@
           {
             "label": "Uzun Dönem Araç Kiralama",
             "path": "/uzun-donem-arac-kiralama"
+          },
+          {
+            "label": "Bursa'da aylık araç kiralama",
+            "path": "/lokasyonlar/bursa"
           },
           {
             "label": "Araç Kiralama Fiyatları",

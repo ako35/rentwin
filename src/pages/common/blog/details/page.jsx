@@ -114,6 +114,19 @@ const BlogDetailPage = () => {
         )}
 
         <div className="blog-post__content" dangerouslySetInnerHTML={{ __html: openSiteLinksInPlace(post.content) }} />
+
+        {post.otherPosts?.length > 0 && (
+          <nav className="blog-post__more" aria-labelledby="blog-post-more">
+            <h2 id="blog-post-more">{t("detail.otherPosts")}</h2>
+            <ul>
+              {post.otherPosts.map((other) => (
+                <li key={other.slug}>
+                  <AppLink to={`${routes.blog}/${other.slug}`}>{other.title}</AppLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
       </Container>
       <Spacer />
     </>

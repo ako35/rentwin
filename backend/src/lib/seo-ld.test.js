@@ -636,3 +636,18 @@ test("list pages carry the same card text visitors see", () => {
   const blog = buildHead({ path: "/blog", posts: [{ slug: "a", title: "Başlık", excerpt: "Kısa <özet>." }] }).bodyHtml;
   assert.match(blog, /blog\/a">Başlık<\/a><p>Kısa &lt;özet&gt;\.<\/p>/);
 });
+
+test("a blog post ends with links to the other posts, on their TR URLs", () => {
+  const post = {
+    title: "Yazı",
+    excerpt: "Özet",
+    content: "<p>İçerik</p>",
+    publishedAt: new Date("2026-10-01T09:00:00Z"),
+    otherPosts: [{ slug: "b", title: "Başka yazı" }],
+  };
+  const tr = buildHead({ path: "/blog/a", post }).bodyHtml;
+  assert.match(tr, /<h2>Diğer yazılar<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/blog\/b">Başka yazı<\/a><\/li><\/ul><\/main>$/);
+  const en = buildHead({ path: "/en/blog/a", post }).bodyHtml;
+  assert.match(en, /<h2>More posts<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/blog\/b">/);
+  assert.doesNotMatch(buildHead({ path: "/blog/a", post: { ...post, otherPosts: [] } }).bodyHtml, /Diğer yazılar/);
+});
