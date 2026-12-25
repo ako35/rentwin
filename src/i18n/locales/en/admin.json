@@ -690,7 +690,7 @@
       "reviewRequest": {
         "button": "Ask for a Google Review",
         "title": "Sends the customer a Google review request on WhatsApp",
-        "message": "Hi {{name}}, thank you for choosing Rentwin. If you have a moment, a short Google review would help us a lot: {{url}}",
+        "message": "Hi {{name}}, this is Rentwin Car Rental. Thank you for renting a car from us. A short Google review about your experience would help both us and other people looking for a car:\n{{url}}",
         "qrButton": "Review QR",
         "qrTitle": "Shows the Google review QR card on screen for the customer"
       },
