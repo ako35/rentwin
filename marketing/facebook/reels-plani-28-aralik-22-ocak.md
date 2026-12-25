@@ -2,6 +2,8 @@
 
 Sahibi (25 Aralık 2026): "Fark oluşturacak bir şeyler yapmamız gerekiyor, takipçi sayısını hızlı bir şekilde artırmamız gerekiyor." Öneriler arasından "Reels planı" seçildi.
 
+**Durum: sahibi 25 Aralık 2026'da planı onayladı.** Plan onayı tek tek videoların yayın onayı değildir. Her video ve açıklaması yayından önce yine sahibine gösterilir. İlk çekim Pazar 27 Aralık (kart A).
+
 Bu plan README §16'daki 24 Aralık planının devamıdır ve onun yerine geçer. §11 ve §14 kuralları aynen geçerlidir:
 - Yalnızca gerçek çekim kullanılır: tasarım görsel, stok video ve yapay zekâ görüntüsü yok.
 - Gece ya da 7/24 vaadi verilmez.
