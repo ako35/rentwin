@@ -1,0 +1,124 @@
+{
+  "output": "C:/temp/rentwin-cekimler/2026-12-24/reel-depozito-v2.mp4",
+  "fps": 30,
+  "cover": {
+    "at": 1,
+    "output": "C:/temp/rentwin-cekimler/2026-12-24/reel-depozito-v2-kapak.jpg"
+  },
+  "segments": [
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-13/egea-kontrol.mp4",
+      "from": 8,
+      "to": 11.5,
+      "layout": "fit",
+      "zoom": 1.35,
+      "texts": [
+        {
+          "text": "En çok sorulan soru 👇",
+          "from": 0,
+          "to": 3.5,
+          "pos": "top"
+        }
+      ]
+    },
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-13/egea-kontrol.mp4",
+      "from": 16,
+      "to": 19.6,
+      "layout": "fit",
+      "zoom": 1.35,
+      "texts": [
+        {
+          "text": "Depozito alıyor musunuz?",
+          "from": 0,
+          "to": 1.8,
+          "pos": "top",
+          "accent": "Depozito"
+        },
+        {
+          "text": "Hayır, almıyoruz ✓",
+          "from": 1.8,
+          "to": 3.6,
+          "pos": "top",
+          "accent": "almıyoruz"
+        }
+      ]
+    },
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-13/egea-kontrol.mp4",
+      "from": 0,
+      "to": 4,
+      "layout": "fit",
+      "zoom": 1.35,
+      "texts": [
+        {
+          "text": "Depozito yok ✓",
+          "from": 0,
+          "to": 4,
+          "pos": "top",
+          "accent": "yok"
+        },
+        {
+          "text": "25 yaş",
+          "from": 0,
+          "to": 2,
+          "pos": "bottom",
+          "size": "small"
+        },
+        {
+          "text": "En az 3 yıllık ehliyet",
+          "from": 2,
+          "to": 4,
+          "pos": "bottom",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-13/egea-kontrol.mp4",
+      "from": 26.9,
+      "to": 29.4,
+      "layout": "fit",
+      "zoom": 1.35,
+      "texts": [
+        {
+          "text": "Depozito yok ✓",
+          "from": 0,
+          "to": 2.5,
+          "pos": "top",
+          "accent": "yok"
+        },
+        {
+          "text": "Ehliyet + kimlik yeterli ✓",
+          "from": 0,
+          "to": 2.5,
+          "pos": "bottom",
+          "size": "small"
+        }
+      ]
+    }
+  ],
+  "endCard": {
+    "seconds": 3.8,
+    "lines": [
+      {
+        "text": "Rentwin Araç Kiralama",
+        "size": 66
+      },
+      {
+        "text": "Aliağa · Manisa · online rezervasyon",
+        "size": 46,
+        "color": "#3eb846"
+      },
+      {
+        "text": "0507 350 31 35",
+        "size": 54
+      },
+      {
+        "text": "rentwin.com.tr",
+        "size": 44,
+        "color": "#cfd8d2"
+      }
+    ]
+  }
+}

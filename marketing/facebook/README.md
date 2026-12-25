@@ -918,6 +918,59 @@ Okuma: gerçek araç görüntüsü (hazırlık) ekran kaydından 5 kat fazla izl
 
 Format karşılaştırması (10 Ocak) şimdilik yalnızca 3 gerçek Reels'e dayanır; en az 6 Reels birikince yapılması önerilir (~24 Ocak 2027).
 
+## 16. Yapay zekâ seslendirmesiyle haftada 3 Reels (24 Aralık 2026)
+
+Sahibi: "Uzun zamandır paylaşım yapmıyoruz… seslendirmeyi yapay zekâ ile yapalım… haftada 3 kez muhakkak paylaşımda bulunalım."
+
+**Kurallar:**
+- Görüntü her zaman gerçek çekim olur. Yapay zekâ görüntüsü, stok video ya da tasarım görsel kullanılmaz (§11).
+- Ses yapay zekâyla üretilir; altyazı ve ilk 2 saniyedeki yazı Claude'dan.
+- Meta'da "yapay zekâ ile yapıldı" etiketi açılır.
+- Söylenen her bilgi sitedeki SSS ile aynı olmalı. Gece ya da 7/24 vaadi yok (§14).
+
+**Ses aracı (seçenekler; karar aşağıda, "Ses kararı"):** Bilgisayardaki Türkçe ses (Microsoft Tolga) eski ve robotik, Reels için uygun değil. İki seçenek var; ikisinde de hesabı sahibi açar:
+- **ElevenLabs:** En doğal Türkçe ses. Web sitesinde metin yapıştırılıp ses indirilir; Claude bunu Chrome'dan yapabilir. Ticari kullanım ücretli pakette (küçük paket aylık birkaç dolar, kayıtta kontrol edilir).
+- **Microsoft Azure Speech:** Aylık ücretsiz kota bu iş için yeter. Türkçe "Ahmet" ve "Emel" sesleri iyi. Kayıtta kart doğrulaması istenir. API anahtarını sahibi kendisi bir dosyaya koyar; Claude anahtar yazmaz.
+
+**Çekim:** Haftada bir kez, ~15 dakikalık **sessiz** çekim yeter. Konuşma yok; bir çalışan da çekebilir. Bu, o haftanın üç Reels'ini karşılar. Her sahne dikey, en az 5 sn sabit, plaka görünmez. Videolar WhatsApp'tan **Belge** olarak gönderilir ya da `C:\temp\rentwin-cekimler\<tarih>\` klasörüne konur. Elimizdeki gerçek görüntü (Skoda yıkama, Skoda benzinlik, Egea kontrol; toplam ~50 sn) yalnızca ilk iki videoya yetiyor.
+
+**İlk çekim kartı (en geç Pazar 27 Aralık):**
+1. Teslim kontrolü (Egea ya da Clio): kapıya yakın çekim, lastik dişi, gösterge paneli (kontak açık, yakıt ve km görünsün), torpidonun açılışı (belgenin içi okunmasın).
+2. Ford Transit Çift Kabin: yandan yavaş yürüyüş, arka kapı açılıyor ve koltuklar, kasa içi, sürücü koltuğundan ön panel.
+3. Kış kontrolü: lastik dişi yakın çekim, kaput açılıyor, antifriz ve cam suyu kapağı.
+
+**Yayın planı (Pzt / Çar / Cum 19:30; Facebook + Instagram Reels + YouTube Shorts).** §15'teki 23 Aralık planının yerine geçer. **28 Aralık'tan sonrası için geçerli takvim ve çekim kartları: [reels-plani-28-aralik-22-ocak.md](reels-plani-28-aralik-22-ocak.md)** (sahibi 25 Aralık'ta onayladı); aşağıdaki tablo yalnızca kayıt için duruyor.
+
+| Tarih | Video | Görüntü |
+|---|---|---|
+| Cum 25 Ara | "Depozito alıyor musunuz?" | mevcut (yıkama + Egea) |
+| Pzt 28 Ara | "Araç kiralamak için ne gerekli?" | mevcut (Egea + benzinlik) |
+| Çar 30 Ara | "Kiralık aracı teslim alırken bu 4 yere bakın" | çekim kartı 1 |
+| Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | çekim kartı 2 |
+| Pzt 4 Oca | "Kış geldi, araçlarımız hazır mı?" | çekim kartı 3 |
+| Çar 6 – Cum 8 Oca | Geldiğin gibi / gittiğin gibi · Hangi iş için hangi araç (Egea / Doblo / Transit) · Manisa ofisi | ikinci haftanın çekimi |
+
+**Seslendirme metinleri (ilk ikisi):**
+- *Depozito:* "Aliağa'da araç kiralarken bize en çok sorulan soru: Depozito alıyor musunuz? Hayır, almıyoruz. Yirmi beş yaşını doldurmuş olmanız, en az üç yıllık ehliyet ve kimliğiniz yeterli. Rezervasyon rentwin nokta com nokta tr'de."
+- *Ne gerekli:* "Araç kiralamak için ne gerekli? Bir: yirmi beş yaşını doldurmuş olmak. İki: en az üç yıllık ehliyet. Üç: kimlik. Depozito yok. Aliağa ve Manisa'da online rezervasyon: rentwin nokta com nokta tr."
+
+**Kiralayan adına kredi kartı istenmiyor (sahibi, 25 Aralık 2026).** Eski metinlerde ve sitenin SSS'sinde "kendi adınıza kredi kartı" geçiyor; Reels ve açıklamalarda kullanılmaz. Sitenin SSS metni 24 Aralık'ta düzeltildi.
+
+**Ses kararı (25 Aralık):** ElevenLabs'te Mustafa sesi seçildi, ama ücretsiz paket ticari kullanıma izin vermiyor (Starter: ilk ay 1 $, sonra ayda 6 $). Sahibi bu maliyeti istemedi; ücretsiz ses yayınlanmaz. Yayınlanan Reels'ler ya sessiz ve yazılı olur ya da sahibinin kendi sesiyle.
+
+**Yayınlananlar:**
+
+| Tarih | Reels | Facebook + Instagram | YouTube Shorts |
+|---|---|---|---|
+| Cum 25 Ara 19:30 | "Depozito alıyor musunuz?" sessiz, yazılı (Egea, plakasız; son sahne "Ehliyet + kimlik yeterli ✓"). Açıklama: "Depozito alıyor musunuz? 🤔 Hayır, almıyoruz ✅ / Araç kiralamak için 25 yaşını doldurmuş olmanız, en az 3 yıllık ehliyet ve kimlik yeterli. / Aliağa ve Manisa'da online rezervasyon: rentwin.com.tr · 📞 0507 350 31 35 / #araçkiralama #aliağa #manisa #rentacar #depozitosuz" | Business Suite'te planlandı, herkese açık, müziksiz | https://youtube.com/shorts/G4GjJNVsJ50 (planlandı) |
+| Pzt 28 Ara 19:30 | "Araç kiralamak için ne gerekli?" sessiz, yazılı (yıkama + Egea + gece benzinlik, Skoda plakası bulanık). Açıklama: "Araç kiralamak için ne gerekli? 👇 / 1️⃣ 25 yaşını doldurmuş olmak / 2️⃣ En az 3 yıllık ehliyet / 3️⃣ Kimlik / Depozito yok ✓ / 📍 Aliağa ve Manisa / 🌐 Online rezervasyon: rentwin.com.tr / 📞 0507 350 31 35 / #aliağa #manisa #araçkiralama #rentacar #rentwin" | Business Suite'te planlandı, herkese açık, müziksiz | https://youtube.com/shorts/kJzhHkw06wE (planlandı) |
+
+Video ayarı `reels/reel-depozito.json` (sessiz sürüm). Dosyalar `C:\temp\rentwin-cekimler\2026-12-24\` içinde. `make-real-reel.cjs` artık `"voiceover"` ile dışarıdan ses ekleyebiliyor.
+
+**Plaka denetimi (25 Aralık):** Planlanan ilk depozito dosyasında 3,8–4,2. saniyelerde Egea plakasının bir kısmı seçiliyordu; saniyede bir kare bakmak yetmemişti. Sahibinin onayıyla aynı gün üç hesapta temiz sürüm `reel-depozito-v2` (17,4 sn) planlandı, eski planlı kayıtlar yayınlanmadan silindi (YouTube SdPauzmpz6A dahil). Bundan sonra yayından önce saniyede en az 6 kare kontrol edilir. `egea-kontrol.mp4` içinde plakasız aralıklar: 0–4,4 · 8,0–11,5 · 16,0–21,1 · 26,9–29,4. Skoda görüntülerinde plaka `reels/plaka-bulanik.cjs` ile takip edilip bulanıklaştırılır; çıktı büyütülerek kontrol edilir.
+
+**Pzt 28 Aralık videosu:** `reels/reel-ne-gerekli.json` → "Araç kiralamak için ne gerekli?" sessiz, yazılı, 16,2 sn (25 yaş / en az 3 yıllık ehliyet / kimlik / depozito yok). Dosya `C:\temp\rentwin-cekimler\2026-12-28\`. Sahibi 25 Aralık'ta onayladı, üç hesapta 19:30'a planlandı.
+
 ## İkinci telefon numarası (14 Aralık 2026)
 
 Sahibinin isteğiyle 0552 961 50 50 ikinci numara olarak eklendi. İkisi de arama ve WhatsApp hattı; birincil numara 0507 350 31 35 olarak kaldı. Sitedeki WhatsApp düğmeleri 0507'yi açar.

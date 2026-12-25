@@ -22,7 +22,8 @@
 //                    "pos": "top" | "middle" | "bottom" | "sub",
 //                    "size": "big" | "small" | <px>, "accent": "word" } ] }
 //   ],
-//   "endCard": { "seconds": 2.2, "lines": [ { "text": "...", "size": 60, "color": "#3eb846" } ] }
+//   "endCard": { "seconds": 2.2, "lines": [ { "text": "...", "size": 60, "color": "#3eb846" } ] },
+//   "voiceover": { "src": "ses.mp3", "delay": 0.3 }  // optional; replaces the clips' sound
 // }
 //
 // Why these defaults (December 2026 review of our Reels):
@@ -269,10 +270,23 @@ if (spec.endCard) {
 
 const output = rel(spec.output);
 fs.writeFileSync(inWork("parts.txt"), parts.map((p) => `file '${p}'`).join("\n"));
-execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "parts.txt", "-c", "copy", "-movflags", "+faststart", output], {
+const joined = spec.voiceover ? inWork("joined.mp4") : output;
+execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "parts.txt", "-c", "copy", "-movflags", "+faststart", joined], {
   cwd: work,
   stdio: "inherit",
 });
+// "voiceover": { "src": "ses.mp3", "delay": 0.3 } — an AI or recorded voice laid over the
+// whole video (the clips' own sound is replaced), levelled to -14 LUFS like Instagram.
+if (spec.voiceover) {
+  const delayMs = Math.round((spec.voiceover.delay || 0) * 1000);
+  execFileSync(
+    "ffmpeg",
+    ["-v", "error", "-y", "-i", joined, "-i", rel(spec.voiceover.src),
+      "-filter_complex", `[1:a]adelay=${delayMs}|${delayMs},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo,apad[a]`,
+      "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", output],
+    { stdio: "inherit" }
+  );
+}
 
 if (spec.cover) {
   execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", String(spec.cover.at), "-i", output, "-frames:v", "1", "-q:v", "2", rel(spec.cover.output)], { stdio: "inherit" });
