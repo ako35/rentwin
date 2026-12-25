@@ -18,13 +18,16 @@ Yönetim: business.google.com/locations → Rentwin satırında "Yayın oluştur
 
 ## Gönderiler
 
+**31 Aralık 2026 haftası dolu:** 6. gönderi sahibinin onayıyla Google'da 31 Aralık 10:00'a planlandı. Haftalık görev o gün yeni gönderi hazırlamaz; yalnızca 6. gönderinin yayınlandığını kontrol edip durumunu günceller. Sonraki yeni gönderi: 7 Ocak 2027.
+
 | # | Tarih | Tür | Konu | Görsel | Düğme | Durum |
 |---|---|---|---|---|---|---|
 | 1 | 12 Kas 2026 | Güncelleme | Tanıtım | `01-tanitim.png` | Rezervasyon yap → /vehicles | Yayında |
 | 2 | 21 Kas 2026 | Güncelleme | Skoda Octavia | `skoda-octavia-gece-cami.jpg` (gerçek çekim) | Daha fazla bilgi → /vehicles | Yayında (17 Ara'da yayın listesinde "Yayınlanma tarihi: 3 hafta önce") |
 | 3 | 13 Ara 2026 | Güncelleme | Ticari araç kiralama | `ticari-transit-cift-kabin-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /ticari-arac-kiralama | Yayında (yayın listesinde görünüyor, ret yok) |
 | 4 | 17 Ara 2026 | Güncelleme | Aylık (uzun dönem) kiralama | `uzun-donem-fiat-egea-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /uzun-donem-arac-kiralama | Yayında (24 Ara'da yayın listesinde "Yayınlanma tarihi: geçen hafta") |
-| 5 | 24 Ara 2026 | Güncelleme | Havalimanı teslimi | `havalimani-teslim-fiat-egea-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /lokasyonlar/izmir-havalimani | İncelemede ("Beklemede"; Google: "Yayın, inceleme için gönderildi") |
+| 5 | 24 Ara 2026 | Güncelleme | Havalimanı teslimi | `havalimani-teslim-fiat-egea-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /lokasyonlar/izmir-havalimani | Yayında (25 Ara'da kredi kartı cümlesi düzeltildi) |
+| 6 | 31 Ara 2026 | Güncelleme | Depozitosuz, kredi kartsız kiralama | `depozitosuz-fiat-fiorino-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /depozitosuz-arac-kiralama | Planlandı (31 Ara 10:00; Google listesinde "31 Ara için planlandı") |
 
 ### 1. Tanıtım (Güncelleme) · `gorseller/01-tanitim.png`
 
@@ -118,9 +121,9 @@ Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/lokasyonlar/izmir-haval
 
 Yayından sonra Google'ın "Duyuruyu kopyala" önerisi (Kaya Temizlik, WebWheel) "Atla" ile geçildi.
 
-### 6. Depozitosuz, kartsız kiralama (Güncelleme, TASLAK; sahibinin onayı bekleniyor) · `gorseller/depozitosuz-fiat-fiorino-gercek.jpg`
+### 6. Depozitosuz, kartsız kiralama (Güncelleme) · `gorseller/depozitosuz-fiat-fiorino-gercek.jpg`
 
-Gerçek Fiorino fotoğrafının (`gercek-2026-12-03/fiat-fiorino-on-capraz.jpg`) 1200×900 kırpımı. Bilgiler sahibinin 24 Aralık teyidi ve canlı /depozitosuz-arac-kiralama sayfası. Önerilen gün: Perşembe 31 Aralık (haftada bir kuralı; 5. gönderi 24 Aralık).
+Gerçek Fiorino fotoğrafının (`gercek-2026-12-03/fiat-fiorino-on-capraz.jpg`) 1200×900 kırpımı. Bilgiler sahibinin 24 Aralık teyidi ve canlı /depozitosuz-arac-kiralama sayfası. Sahibi metni ve görseli 25 Aralık'ta sohbette onayladı. Formdaki "Bu duyuruyu planlayın" ile 31 Aralık 10:00'a planlandı; o gün bilgisayarın açık olması gerekmez. "Duyuruyu kopyala" önerisi "Atla" ile geçildi.
 
 ```
 Kredi kartınız yok mu? Aliağa'da yine de araç kiralayabilirsiniz 🚗
