@@ -70,6 +70,7 @@
 
   &__body {
     @include m.flexbox(column, flex-start, flex-start, 0.6rem);
+    flex: 1;
     padding: 1.1rem 1.25rem 1.25rem;
   }
 
@@ -79,8 +80,15 @@
     color: v.$color5;
   }
 
+  &__lead {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: v.$color5_2;
+  }
+
   &__cta {
     @include m.flexbox(row, center, center, 0.35rem);
+    margin-top: auto;
     font-size: 0.85rem;
     font-weight: 600;
     color: v.$color1;

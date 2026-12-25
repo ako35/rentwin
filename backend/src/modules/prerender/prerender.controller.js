@@ -11,7 +11,7 @@
 
 const prisma = require("../../lib/prisma");
 const { SITE_URL, slugify, localizePath, stripLocalePrefix } = require("../../lib/site");
-const { buildHead, LANDING_PAGES } = require("../../lib/seo-ld");
+const { buildHead, renderSiteFooter, LANDING_PAGES } = require("../../lib/seo-ld");
 const { modelImageKey } = require("../../lib/serializers");
 const { loadModelImageMap, loadModelContext } = require("../vehicles/vehicles.shared");
 const { buildCanonicalVehicleMap } = require("../../lib/vehicle-models");
@@ -157,11 +157,13 @@ const inject = (shell, head) => {
   // kiralama". Checked against the raw request path, not the canonicalized
   // one, so "/en" (whose canonical path is also "/") gets its whole English
   // body instead of the Turkish snapshot. Every other route's #root is
-  // replaced with its own server-rendered body, or emptied when it has none.
+  // replaced with its own server-rendered body. The site footer's links close
+  // every page, as they do in the browser.
+  const body = (head.bodyHtml || "") + renderSiteFooter(head.htmlLang);
   if (head.path === "/") {
-    html = appendToRootContent(html, head.bodyHtml);
+    html = appendToRootContent(html, body);
   } else {
-    html = replaceRootContent(html, head.bodyHtml || "");
+    html = replaceRootContent(html, body);
   }
   return html;
 };
@@ -307,7 +309,7 @@ const resolvePath = async (reqPath) => {
   if (canonicalPath === "/blog") {
     const posts = await prisma.blogPost.findMany({
       where: { published: true },
-      select: { slug: true, title: true },
+      select: { slug: true, title: true, excerpt: true },
       orderBy: { publishedAt: "desc" },
       take: 100,
     });

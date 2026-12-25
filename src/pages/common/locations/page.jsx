@@ -67,31 +67,34 @@ const LocationsPage = () => {
           <p className="locations-page__empty">{t("empty")}</p>
         ) : (
           <div className="locations-page__grid">
-            {locations.map((loc) => (
-              <AppLink
-                key={loc.id}
-                to={`${routes.locations}/${utils.functions.slugify(loc.name)}`}
-                className="location-card"
-              >
-                <span className="location-card__media">
-                  {loc.imageId ? (
-                    <img
-                      {...responsiveImage(loc.imageId, CARD_IMAGE)}
-                      alt={loc.name}
-                      loading="lazy"
-                    />
-                  ) : (
-                    <BsGeoAltFill />
-                  )}
-                </span>
-                <span className="location-card__body">
-                  <span className="location-card__name">{loc.name}</span>
-                  <span className="location-card__cta">
-                    {t("cardCta")} <BsArrowRight />
+            {locations.map((loc) => {
+              const slug = utils.functions.slugify(loc.name);
+              // The detail page's own opening line; a location without one
+              // (added later in the admin panel) shows just its name.
+              const lead = t(`detail.local.${slug}.lead`, { defaultValue: "" });
+              return (
+                <AppLink key={loc.id} to={`${routes.locations}/${slug}`} className="location-card">
+                  <span className="location-card__media">
+                    {loc.imageId ? (
+                      <img
+                        {...responsiveImage(loc.imageId, CARD_IMAGE)}
+                        alt={loc.name}
+                        loading="lazy"
+                      />
+                    ) : (
+                      <BsGeoAltFill />
+                    )}
                   </span>
-                </span>
-              </AppLink>
-            ))}
+                  <span className="location-card__body">
+                    <span className="location-card__name">{loc.name}</span>
+                    {lead && <span className="location-card__lead">{lead}</span>}
+                    <span className="location-card__cta">
+                      {t("cardCta")} <BsArrowRight />
+                    </span>
+                  </span>
+                </AppLink>
+              );
+            })}
           </div>
         )}
       </Container>

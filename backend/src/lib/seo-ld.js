@@ -40,6 +40,14 @@ const LANDING_COPY = {
   tr: require("../../../src/i18n/locales/tr/landing.json"),
   en: require("../../../src/i18n/locales/en/landing.json"),
 };
+const NAV_COPY = {
+  tr: require("../../../src/i18n/locales/tr/common.json").nav,
+  en: require("../../../src/i18n/locales/en/common.json").nav,
+};
+const FOOTER_COPY = {
+  tr: require("../../../src/i18n/locales/tr/footer.json"),
+  en: require("../../../src/i18n/locales/en/footer.json"),
+};
 const CARD_COPY = {
   tr: require("../../../src/i18n/locales/tr/vehicles.json").card,
   en: require("../../../src/i18n/locales/en/vehicles.json").card,
@@ -778,7 +786,9 @@ const renderBlogPostBody = ({ post }, locale = "tr") => {
 // a crawler that never runs the client fetch still gets a real path to
 // every item.
 
-const htmlLink = (url, label) => `<li><a href="${htmlEsc(url)}">${htmlEsc(label)}</a></li>`;
+// `text`: the card's own description, when the visible card has one.
+const htmlLink = (url, label, text) =>
+  `<li><a href="${htmlEsc(url)}">${htmlEsc(label)}</a>${text ? `<p>${htmlEsc(text)}</p>` : ""}</li>`;
 
 const VEHICLES_LIST_COPY = {
   tr: {
@@ -849,7 +859,10 @@ const LOCATIONS_LIST_COPY = {
 // locations: [{ name }]
 const renderLocationsListBody = (locations = [], locale = "tr") => {
   const links = locations
-    .map((l) => htmlLink(`${SITE_URL}${localizePath(`/lokasyonlar/${slugify(l.name)}`, locale)}`, l.name))
+    .map((l) => {
+      const slug = slugify(l.name);
+      return htmlLink(`${SITE_URL}${localizePath(`/lokasyonlar/${slug}`, locale)}`, l.name, LOCATION_LOCAL_COPY[locale][slug]?.lead);
+    })
     .join("");
   const copy = LOCATIONS_LIST_COPY[locale];
   return `<main><h1>${htmlEsc(copy.heading)}</h1><p>${htmlEsc(copy.intro)}</p>${links ? `<ul>${links}</ul>` : ""}</main>`;
@@ -866,11 +879,11 @@ const BLOG_LIST_COPY = {
   },
 };
 
-// posts: [{ slug, title }]
+// posts: [{ slug, title, excerpt }]
 // Posts are Turkish-only, so every link (on /blog and /en/blog alike) points
 // at the TR canonical URL — see buildHead's blog post branch.
 const renderBlogListBody = (posts = [], locale = "tr") => {
-  const links = posts.map((p) => htmlLink(`${SITE_URL}/blog/${p.slug}`, p.title)).join("");
+  const links = posts.map((p) => htmlLink(`${SITE_URL}/blog/${p.slug}`, p.title, p.excerpt)).join("");
   const copy = BLOG_LIST_COPY[locale];
   return `<main><h1>${htmlEsc(copy.heading)}</h1><p>${htmlEsc(copy.intro)}</p>${links ? `<ul>${links}</ul>` : ""}</main>`;
 };
@@ -1676,8 +1689,39 @@ const buildHead = ({
   return base(path);
 };
 
+// The footer's "Hızlı Bağlantılar" list (components/common/footer/footer.jsx,
+// same order and labels), added to every prerendered page. Without it the
+// blog, locations, campaigns, about and reviews pages had no internal link at
+// all in the HTML a crawler gets, only their sitemap entry.
+const FOOTER_LINKS = [
+  ["/", "home"],
+  ["/vehicles", "vehicles"],
+  ["/ticari-arac-kiralama", "commercialRental"],
+  ["/uzun-donem-arac-kiralama", "longTermRental"],
+  ["/kurumsal-arac-kiralama", "corporateRental"],
+  ["/depozitosuz-arac-kiralama", "noDepositRental"],
+  ["/arac-kiralama-fiyatlari", "priceList"],
+  ["/kampanyalar", "campaigns"],
+  ["/lokasyonlar", "locations"],
+  ["/blog", "blog"],
+  ["/yorumlar", "reviews"],
+  ["/about", "about"],
+  ["/sss", "faq"],
+  ["/contact", "contact"],
+  ["/privacy-policy", "privacyPolicy"],
+];
+
+const renderSiteFooter = (locale = "tr") =>
+  `<footer><nav><h2>${htmlEsc(FOOTER_COPY[locale].quickLinks)}</h2><ul>` +
+  FOOTER_LINKS.map(
+    ([path, key]) =>
+      `<li><a href="${SITE_URL}${localizePath(path, locale)}">${htmlEsc(NAV_COPY[locale][key])}</a></li>`
+  ).join("") +
+  "</ul></nav></footer>";
+
 module.exports = {
   buildHead,
+  renderSiteFooter,
   autoRentalLd,
   officeLd,
   webSiteLd,

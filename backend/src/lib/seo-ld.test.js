@@ -628,3 +628,11 @@ test("corporate landing page: own copy, regions, Manisa in areaServed, both lang
   assert.match(en.bodyHtml, /<h1>Corporate Car Rental: İzmir, Aliağa and Manisa<\/h1>/);
   assert.match(en.bodyHtml, /<h2>Areas We Serve<\/h2>/);
 });
+
+test("list pages carry the same card text visitors see", () => {
+  const locations = buildHead({ path: "/lokasyonlar", locations: [{ name: "Foça" }, { name: "Yeni Yer" }] }).bodyHtml;
+  assert.match(locations, /lokasyonlar\/foca">Foça<\/a><p>Foça'da en az 1 aylık/);
+  assert.match(locations, /lokasyonlar\/yeni-yer">Yeni Yer<\/a><\/li>/);
+  const blog = buildHead({ path: "/blog", posts: [{ slug: "a", title: "Başlık", excerpt: "Kısa <özet>." }] }).bodyHtml;
+  assert.match(blog, /blog\/a">Başlık<\/a><p>Kısa &lt;özet&gt;\.<\/p>/);
+});

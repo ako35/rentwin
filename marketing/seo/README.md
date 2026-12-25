@@ -538,3 +538,15 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 **24 Aralık, `/depozitosuz-arac-kiralama` (TR + EN):** Yeni tanıtım sayfası. Sahibinin teyidi: kartta bloke ya da provizyon yok; **kredi kartı şart değil** (kimlik + ehliyet yeter); kural bütün araçlarda ve kiralamalarda geçerli; hasar, HGS ve cezalar sözleşmeye göre sonradan, belgesiyle tahsil edilir. SSS, konum ve uzun dönem sayfalarındaki "kiralayan adına kredi kartı gerekli" cümleleri kaldırıldı; bir test geri gelmesini engeller. Bağlantılar: alt menü, ana sayfa, Aliağa ve havalimanı sayfaları. Arama verisi başlangıçta 1 gösterim ("izmir havalimanı depozitosuz araç kiralama", sıra 42); ölçüm ocak sonu.
 
 **25 Aralık:** `/depozitosuz-arac-kiralama` ve `/en/depozitosuz-arac-kiralama` için Search Console'dan dizine ekleme istendi, ikisi de onaylandı ("Dizine eklenmesi istendi"). O sırada ikisi de dizinde değildi.
+
+## 25 Aralık 2026: ölçüm ve iç bağlantılar
+
+**Ölçüm (25 Kas–22 Ara, önceki 28 güne göre):** gösterim 1.179 (444 idi), tıklama 42 (43 idi), ortalama sıra 20 (14 idi). Yeni sayfalar daha çok aramada, ama çoğunda henüz alt sıralarda çıkıyor; ortalama sıra bu yüzden düştü. "aliağa araç kiralama" 6., "aliağa rent a car" 3. sırada. Havalimanı sayfası 46 farklı aramada çıktı ama ortalama 72. sırada; bu aramalar çok rekabetli, 20 Aralık güçlendirmesinin etkisi 10 Ocak ölçümünde görülecek. Ticari araç yazısı, yapay zekâya sorulan türden uzun sorularda 5–11. sırada.
+
+**Tarama (site haritasındaki 59 adres, Googlebot gibi):** hepsi 200, kırık iç bağlantı yok, yinelenen başlık ya da açıklama yok.
+
+**Bulunan eksik:** Tarayıcılara verdiğimiz hazır sayfada (prerender) alt menü yoktu. `/blog`, `/lokasyonlar`, `/kampanyalar`, `/about` ve `/yorumlar` sayfalarına (TR + EN) o HTML içinde hiçbir iç bağlantı gelmiyordu; ziyaretçi ise alt menüde hepsini görüyordu.
+
+**Yapılan:** Alt menünün 15 bağlantısı bütün hazır sayfalara eklendi (`renderSiteFooter`, `backend/src/lib/seo-ld.js`). Alt menüye yeni bağlantı eklenirse oraya da eklenmeli; bir test ikisini karşılaştırıyor. `/lokasyonlar` kartlarına her yerin kendi sayfasındaki giriş cümlesi kondu (ziyaretçi de görüyor). Blog listesinin hazır sayfasına yazı özetleri eklendi.
+
+**Bekleyen küçük işler:** 20 sayfanın açıklaması 160 karakterden uzun (Google sonunu kesebilir); 28 Aralık başlık değişikliğiyle ölçüm karışmasın diye dokunulmadı.

@@ -1,10 +1,14 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 const { renderPage, renderHeadTags, renderLd, inject } = require("./prerender.controller");
 const { buildHead } = require("../../lib/seo-ld");
 const { SITE_URL } = require("../../lib/site");
 const trHomeCopy = require("../../../../src/i18n/locales/tr/home.json");
 const enHomeCopy = require("../../../../src/i18n/locales/en/home.json");
+const trCommon = require("../../../../src/i18n/locales/tr/common.json");
+const enCommon = require("../../../../src/i18n/locales/en/common.json");
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
@@ -36,6 +40,30 @@ test("/en swaps the Turkish snapshot for its own English homepage body", () => {
   assert.ok(root.includes(`<h1>${enHomeCopy.hero.title}</h1>`));
   assert.ok(root.includes(`<h2>${enHomeCopy.localGuide.title}</h2>`));
   assert.ok(root.includes(`href="${SITE_URL}/en/lokasyonlar/aliaga"`));
+});
+
+test("every page closes with the site footer's links, in its own language", () => {
+  const footerJsx = fs.readFileSync(
+    path.join(__dirname, "../../../../src/components/common/footer/footer.jsx"),
+    "utf8"
+  );
+  const keys = [...footerJsx.matchAll(/direct: \w+, key: "(\w+)"/g)].map((m) => m[1]);
+  for (const [pagePath, prefix, nav] of [
+    ["/", "", trCommon.nav],
+    ["/yorumlar", "", trCommon.nav],
+    ["/en/about", "/en", enCommon.nav],
+  ]) {
+    const root = rootOf(inject(SHELL, buildHead({ path: pagePath })));
+    const footer = root.slice(root.lastIndexOf("<footer>"));
+    // Same entries, in the same order, as the footer visitors see.
+    assert.deepEqual(
+      [...footer.matchAll(/<a href="[^"]*">([^<]*)<\/a>/g)].map((m) => m[1]),
+      keys.map((key) => nav[key])
+    );
+    for (const target of ["/blog", "/lokasyonlar", "/kampanyalar", "/about", "/yorumlar"]) {
+      assert.ok(footer.includes(`href="${SITE_URL}${prefix}${target}"`), `${pagePath} → ${target}`);
+    }
+  }
 });
 
 test("Turkish-only blog post head has no hreflang pair or og:locale:alternate", () => {
