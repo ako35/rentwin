@@ -108,7 +108,7 @@ Aracınızı İzmir Adnan Menderes Havalimanı'nda teslim alın. Rezervasyonda h
 
 • İç hatlar ve dış hatlar terminalinde teslim
 • Dönüşte aracı uçuşunuzdan önce havalimanında bırakabilirsiniz
-• Depozito yok; kimlik, ehliyet ve kendi adınıza kredi kartı yeterli
+• Depozito yok; kimlik ve ehliyet yeterli, kredi kartı şart değil
 • Günlük 2.500 TL + KDV'den başlayan fiyatlar; teslim ücreti rezervasyon teyidinde bildirilir
 
 Ayrıntılar için "Daha fazla bilgi" düğmesine dokunun.
@@ -137,7 +137,7 @@ Araçları ve şartları görmek için "Daha fazla bilgi" düğmesine dokunun.
 
 Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/depozitosuz-arac-kiralama?utm_source=google&utm_medium=business_profile&utm_campaign=depozitosuz
 
-**25 Aralık profil kontrolü (düzeltilecekler, sahibinin onayı bekleniyor):** 5. gönderide "kendi adınıza kredi kartı"; "Minibüs Kiralama Acentesi" kategorisi ve "Minibüs ve yolcu vanı kiralama" hizmeti; "Ticari araç kiralama" hizmetinde "minibüs"; "Uzun dönem" hizmetinde adrese teslim için en az 1 ay şartı yok; "Binek" hizmetinde listede olmayan Fiat Panda; "Kamyonet" hizmetinde aylık 85.000 (sitede 80.000'den başlıyor).
+**25 Aralık profil kontrolü (sahibinin onayıyla aynı gün düzeltildi; hizmet ve kategori değişiklikleri Google incelemesinde, 1 güne kadar sürebilir; 5. gönderi düzeltilmiş haliyle yayında). Bulunanlar:** 5. gönderide "kendi adınıza kredi kartı"; "Minibüs Kiralama Acentesi" kategorisi ve "Minibüs ve yolcu vanı kiralama" hizmeti; "Ticari araç kiralama" hizmetinde "minibüs"; "Uzun dönem" hizmetinde adrese teslim için en az 1 ay şartı yok; "Binek" hizmetinde listede olmayan Fiat Panda; "Kamyonet" hizmetinde aylık 85.000 (sitede 80.000'den başlıyor).
 
 ## Sıradaki adaylar
 
@@ -155,7 +155,7 @@ Facebook takvimindeki konular buraya uyarlanabilir (her biri için 1200×900 gö
 13 Kasım 2026'da yapıldı (Google incelemesinden sonra yayınlanır; kategoriler ve sosyal profiller yaklaşık 10 dakika, hizmetler 1 güne kadar sürebilir):
 
 - [x] **Sosyal profiller:** Facebook zaten vardı; Instagram (https://www.instagram.com/rentwin_tr/) eklendi.
-- [x] **Ek kategoriler:** "Minibüs Kiralama Acentesi" ve "Kamyon Kiralama Acentesi" eklendi. Birincil "Araba Kiralama Şirketi" ve ek "Uzun Vadeli Araç Kiralama Hizmeti" olduğu gibi kaldı.
+- [x] **Ek kategoriler:** "Minibüs Kiralama Acentesi" ve "Kamyon Kiralama Acentesi" eklendi (minibüs kategorisi 25 Aralık'ta kaldırıldı: filoda minibüs yok, yeniden eklenmez). Birincil "Araba Kiralama Şirketi" ve ek "Uzun Vadeli Araç Kiralama Hizmeti" olduğu gibi kaldı.
 - [x] **Hizmetler:** Birincil kategoriye "Ticari araç kiralama", "Havalimanı teslimi" ve "Kurumsal araç kiralama" eklendi. Mevcut "Uzun dönem araç kiralama" ve "Günlük kiralama" hizmetlerine açıklama yazıldı. Fiyatlar açıklamada "+ KDV'den başlayan" olarak geçiyor; fiyat alanı boş (KDV hariç tutar, KDV dahil sanılmasın diye).
 - [x] **Açıklama:** Eski metin "lüks segment" ve "yol yardım desteği" diyordu; filoda lüks araç yok, ticari araçlar ve depozitosuz kiralama da geçmiyordu. 13 Kasım 2026'da kullanıcının onayıyla aşağıdaki metinle değiştirildi (Google incelemesi bekleniyor). Google açıklamada fiyat, kampanya ve bağlantı istemiyor.
 - [x] **Yorumlar:** Profil 7 yorumla 5,0 puanda. Yanıtsız 4 yoruma (Süheyla Göres, Sibel Ucan, Rumeysa Koçan, Nur Gül) kullanıcının onayıyla kişiye özel kısa teşekkür yanıtı yazıldı; Google yanıtları inceledikten sonra yayınlar. Önceki 3 yorumda aynı kalıp yanıt duruyor. Samet adlı kullanıcının İngilizce yorumunda başka bir firmanın (Aytucar) adı geçiyor. 17 Kasım: Emre Can Çetin'in 5 yıldızlı yeni yorumuna ("ilgi ve alakalarından dolayı çok teşekkür ederiz") sahibinin onayıyla yanıt verildi; profil yine 7 yorum, 5,0 ve 7 yorumun hepsi yanıtlı. İşletme panelinde yorum beğenme düğmesi yok; Haritalar'daki "Faydalı" düğmesi sahibin hesabından kullanılmıyor (hesap Haritalar'da kısıtlı). 20 Kasım: Haritalar'daki "Beğen" düğmesi sahibin hesabından çalıştı; Talha Doğanay'ın yorumu (yanıtı da yayında) beğenildi. Profil 8 yorum, 5,0. 22 Kasım: İsmail Çakır (Yerel Rehber) 5 yıldız verdi ("Araçlar tertemiz ve bakımlıydı..."); sahibinin isteğiyle Haritalar'da beğenildi ve sahibinin onayladığı metinle yanıtlandı. Profil 9 yorum, 5,0; yanıtsız yorum yok.
