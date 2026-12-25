@@ -23,13 +23,14 @@ const MODEL_FAMILIES = [
   [/\b408\b/, "p408"],
   [/DOBLO/, "doblo"],
   [/COMBO/, "combo"],
+  [/COURIER/, "courier"],
   [/\bC3\b(?! AIRCROSS)/, "c3"],
   [/PANDA/, "panda"],
   [/SANDERO/, "sandero"],
   [/CIFT KABIN|DOUBLE CAB|PICK ?UP|KAMYONET/, "pickup"],
   [/NPR|NQR|NNR|CANTER|ATEGO|KAMYON/, "truck"],
-  // Before the big vans: "Transit Courier" / "Transit Connect" are small ones.
-  [/FIORINO|COURIER|CONNECT|CADDY|KANGOO|PARTNER|BERLINGO|RIFTER|NEMO|BIPPER|EXPRESS/, "kombi"],
+  // Before the big vans: a "Transit Connect" is a small one.
+  [/FIORINO|CONNECT|CADDY|KANGOO|PARTNER|BERLINGO|RIFTER|NEMO|BIPPER|EXPRESS/, "kombi"],
   [/DUCATO|TRANSIT|BOXER|JUMPER|SPRINTER|CRAFTER|MASTER|MOVANO|DAILY/, "panelvan"],
   [/5008|3008|2008|DUSTER|TUCSON|QASHQAI|KUGA|KADJAR|TIGUAN|AIRCROSS|T-ROC|SPORTAGE/, "suv"],
   [/CLIO|208|POLO|FIESTA|CORSA|I20|YARIS|FABIA|IBIZA|MICRA|500/, "hatch"],
