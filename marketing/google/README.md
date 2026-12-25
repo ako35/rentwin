@@ -118,6 +118,27 @@ Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/lokasyonlar/izmir-haval
 
 Yayından sonra Google'ın "Duyuruyu kopyala" önerisi (Kaya Temizlik, WebWheel) "Atla" ile geçildi.
 
+### 6. Depozitosuz, kartsız kiralama (Güncelleme, TASLAK; sahibinin onayı bekleniyor) · `gorseller/depozitosuz-fiat-fiorino-gercek.jpg`
+
+Gerçek Fiorino fotoğrafının (`gercek-2026-12-03/fiat-fiorino-on-capraz.jpg`) 1200×900 kırpımı. Bilgiler sahibinin 24 Aralık teyidi ve canlı /depozitosuz-arac-kiralama sayfası. Önerilen gün: Perşembe 31 Aralık (haftada bir kuralı; 5. gönderi 24 Aralık).
+
+```
+Kredi kartınız yok mu? Aliağa'da yine de araç kiralayabilirsiniz 🚗
+
+Rentwin'de depozito istemiyoruz, kartınızda bloke de yapmıyoruz. Kiralama için geçerli sürücü belgeniz ve kimliğiniz yeterli.
+
+• Binek ve ticari bütün araçlarda, günlük ve aylık kiralamada geçerli
+• Ödeme nakit, havale / EFT ya da kredi kartıyla
+• En az 25 yaş ve en az 3 yıllık ehliyet
+• Günlük 2.500 TL + KDV'den başlayan fiyatlar
+
+Araçları ve şartları görmek için "Daha fazla bilgi" düğmesine dokunun.
+```
+
+Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/depozitosuz-arac-kiralama?utm_source=google&utm_medium=business_profile&utm_campaign=depozitosuz
+
+**25 Aralık profil kontrolü (düzeltilecekler, sahibinin onayı bekleniyor):** 5. gönderide "kendi adınıza kredi kartı"; "Minibüs Kiralama Acentesi" kategorisi ve "Minibüs ve yolcu vanı kiralama" hizmeti; "Ticari araç kiralama" hizmetinde "minibüs"; "Uzun dönem" hizmetinde adrese teslim için en az 1 ay şartı yok; "Binek" hizmetinde listede olmayan Fiat Panda; "Kamyonet" hizmetinde aylık 85.000 (sitede 80.000'den başlıyor).
+
 ## Sıradaki adaylar
 
 Facebook takvimindeki konular buraya uyarlanabilir (her biri için 1200×900 görsel gerekir):
