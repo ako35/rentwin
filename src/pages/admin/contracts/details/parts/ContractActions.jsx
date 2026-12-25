@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import moment from "moment/moment";
 import { useTranslation } from "react-i18next";
 import { Button, Dropdown, Spinner } from "react-bootstrap";
 import { FaWhatsapp } from "react-icons/fa";
@@ -17,9 +18,10 @@ const PRINT_DOCS = ["sozlesme", "ek1", "tutanak"];
 // (right card's "Fiyat / Ödeme" panel) stays editable — so "Kaydet" shows
 // next to "Geri Aç" instead of disappearing. A DONE contract whose customer
 // has a usable phone also gets "Google Yorumu İste": a WhatsApp link with a
-// ready review request — the admin still presses send in WhatsApp.
+// ready review request — the admin still presses send in WhatsApp. Once the
+// customer has been asked, the button only shows when, so nobody is asked twice.
 const ContractActions = ({
-  isCreate, contractId, updating, deleting, canSave, status, errors, reviewRequestHref, onReviewRequest,
+  isCreate, contractId, updating, deleting, canSave, status, errors, reviewRequestHref, reviewRequestedAt, onReviewRequest,
   onShowReviewQr, onDiscard, onDelete, onVehicleReturn, onCancelContract, onReopen,
 }) => {
   const { t } = useTranslation("admin");
@@ -86,7 +88,12 @@ const ContractActions = ({
         )}
       </div>
       <div className="contract-page__actionbar-right">
-        {status === "DONE" && reviewRequestHref && (
+        {status === "DONE" && reviewRequestedAt && (
+          <Button variant="outline-success" type="button" disabled>
+            <FaWhatsapp /> {t("reservations.contract.reviewRequest.asked", { date: moment(reviewRequestedAt).format("DD.MM.YYYY") })}
+          </Button>
+        )}
+        {status === "DONE" && !reviewRequestedAt && reviewRequestHref && (
           <Button
             as="a"
             variant="outline-success"

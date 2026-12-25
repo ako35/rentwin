@@ -51,6 +51,7 @@ const ContractDetail = () => {
   const [newCustTarget, setNewCustTarget] = useState("userId");
   const [returnModal, setReturnModal] = useState(false);
   const [reviewQr, setReviewQr] = useState(false);
+  const [reviewAskedNow, setReviewAskedNow] = useState(null);
 
   const {
     loading,
@@ -323,8 +324,12 @@ const ContractDetail = () => {
       )}`
     : "";
   // Opening it also ticks the customer off the "Google Yorumu İste" list.
+  // Each customer is asked once: after that the button only shows the date.
+  const reviewRequestedAt = reviewAskedNow || customer?.googleReviewRequestedAt;
   const handleReviewRequest = () => {
-    if (customer?.id) services.review.markGoogleReviewRequested(customer.id).catch(() => {});
+    if (!customer?.id) return;
+    setReviewAskedNow(new Date().toISOString());
+    services.review.markGoogleReviewRequested(customer.id).catch(() => setReviewAskedNow(null));
   };
 
   if (loading) return <Loading />;
@@ -426,6 +431,7 @@ const ContractDetail = () => {
           errors={isCreate ? formik.errors : undefined}
           status={contractStatus}
           reviewRequestHref={reviewRequestHref}
+          reviewRequestedAt={reviewRequestedAt}
           onReviewRequest={handleReviewRequest}
           onShowReviewQr={() => setReviewQr(true)}
           onDiscard={() => navigate(routes.adminContracts)}

@@ -689,6 +689,7 @@
       "deleteContract": "Delete",
       "reviewRequest": {
         "button": "Ask for a Google Review",
+        "asked": "Review asked · {{date}}",
         "title": "Sends the customer a Google review request on WhatsApp",
         "message": "Hi {{name}}, this is Rentwin Car Rental. Thank you for renting a car from us. A short Google review about your experience would help both us and other people looking for a car:\n{{url}}",
         "qrButton": "Review QR",

@@ -689,6 +689,7 @@
       "deleteContract": "Sil",
       "reviewRequest": {
         "button": "Google Yorumu İste",
+        "asked": "Yorum istendi · {{date}}",
         "title": "Müşteriye WhatsApp'tan Google yorumu ricası gönderir",
         "message": "Merhaba {{name}}, Rentwin Araç Kiralama'dan yazıyoruz. Bizden araç kiraladığınız için teşekkür ederiz. Deneyiminizi Google'da kısaca yazarsanız hem bize hem de araç arayanlara yardımcı olursunuz:\n{{url}}",
         "qrButton": "Yorum QR'ı",
