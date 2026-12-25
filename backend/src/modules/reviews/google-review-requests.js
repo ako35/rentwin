@@ -5,11 +5,25 @@
 // — staff accounts are left out on purpose (Google removes reviews from
 // people connected to the business).
 
+const { business } = require("../../lib/site");
+
 const isStaff = (user) => Array.isArray(user.roles) && user.roles.includes("Administrator");
 
 // Display name the admin recognises: company title, else "First Last".
 const customerName = (user) =>
   (user.companyTitle || `${user.firstName || ""} ${user.lastName || ""}`).replace(/\s+/g, " ").trim();
+
+// Last ten digits, so "0507 350 31 35" and "+905073503135" compare equal.
+const phoneKey = (phone) => String(phone || "").replace(/\D/g, "").slice(-10);
+const OWN_PHONES = [business.phoneE164, business.phone2E164].map(phoneKey);
+
+// A stored number that would send the request to the wrong person: "own" is
+// the business's own line typed in place of the customer's, "shared" is a
+// number that several listed customers carry. null when it looks fine.
+const phoneIssue = (key, count) => {
+  if (OWN_PHONES.includes(key)) return "own";
+  return key && count > 1 ? "shared" : null;
+};
 
 // users: [{ id, firstName, lastName, companyTitle, phoneNumber, roles,
 //           googleReviewRequestedAt, contracts: [{ returnedAt, dropOffTime }] }]
@@ -33,6 +47,11 @@ const summarizeGoogleReviewCandidates = (users) => {
         lastReturnedAt,
         requestedAt: user.googleReviewRequestedAt || null,
       };
+    })
+    .map((row, _, all) => {
+      const key = phoneKey(row.phoneNumber);
+      const phoneCount = all.filter((other) => phoneKey(other.phoneNumber) === key).length;
+      return { ...row, phoneIssue: phoneIssue(key, phoneCount), phoneCount };
     })
     .sort((a, b) => new Date(b.lastReturnedAt || 0) - new Date(a.lastReturnedAt || 0));
 

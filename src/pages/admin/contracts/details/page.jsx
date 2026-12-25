@@ -28,6 +28,7 @@ import {
   buildContractDto,
   buildVehicleOptions,
   buildRecordLabels,
+  isBusinessPhone,
   toWhatsAppNumber,
   titleCaseTr,
   custLabel,
@@ -310,8 +311,9 @@ const ContractDetail = () => {
   const locked = !isCreate && (contractStatus === "DONE" || contractStatus === "CANCELLED");
 
   // "Google Yorumu İste" on a returned contract: WhatsApp chat with the
-  // customer, review request pre-typed. No usable phone → no button.
-  const reviewPhone = toWhatsAppNumber(customer?.phoneNumber);
+  // customer, review request pre-typed. No usable phone (or our own number
+  // stored by mistake) → no button.
+  const reviewPhone = isBusinessPhone(customer?.phoneNumber) ? "" : toWhatsAppNumber(customer?.phoneNumber);
   const reviewRequestHref = reviewPhone
     ? `https://wa.me/${reviewPhone}?text=${encodeURIComponent(
         t("reservations.contract.reviewRequest.message", {

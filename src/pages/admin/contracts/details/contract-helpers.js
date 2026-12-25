@@ -86,6 +86,14 @@ export const toWhatsAppNumber = (phone) => {
   return digits.length >= 11 ? digits : "";
 };
 
+// The business's own line typed in place of the customer's number: a WhatsApp
+// link to it would open a chat with ourselves.
+export const isBusinessPhone = (phone) => {
+  const number = toWhatsAppNumber(phone);
+  const { phoneE164, phone2E164 } = constants.website;
+  return Boolean(number) && [phoneE164, phone2E164].includes(`+${number}`);
+};
+
 // Names are often stored in capitals ("FATMA", "EMRE CAN"); a message to the
 // customer greets them as "Fatma" / "Emre Can". Turkish casing (I→ı, i→İ) only
 // when the name has Turkish letters — otherwise "SMITH" would become "Smıth".

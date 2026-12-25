@@ -64,3 +64,20 @@ test("shows the company title for corporate customers", () => {
   assert.equal(pending[0].name, "ABC LOJİSTİK A.Ş.");
   assert.equal(pending[0].firstName, "MEHMET");
 });
+
+test("flags the business's own number in any format, and numbers several customers share", () => {
+  const { pending, requested } = summarizeGoogleReviewCandidates([
+    user("own", { phoneNumber: "(507) 350-3135" }),
+    user("own2", { phoneNumber: "+90 552 961 50 50" }),
+    user("s1", { phoneNumber: "0532 000 00 01" }),
+    user("s2", { phoneNumber: "+905320000001", googleReviewRequestedAt: day(16) }),
+    user("ok", { phoneNumber: "05320000002" }),
+    user("none1", { phoneNumber: "" }),
+    user("none2", { phoneNumber: null }),
+  ]);
+  const issues = Object.fromEntries([...pending, ...requested].map((r) => [r.id, r.phoneIssue]));
+  assert.deepEqual(issues, {
+    own: "own", own2: "own", s1: "shared", s2: "shared", ok: null, none1: null, none2: null,
+  });
+  assert.equal(requested[0].phoneCount, 2);
+});

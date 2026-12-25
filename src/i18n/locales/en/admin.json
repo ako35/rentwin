@@ -1973,8 +1973,10 @@
   "googleReviewsPage": {
     "title": "Ask for Google Reviews",
     "hint": "Customers who returned a car, latest return first. “Open in WhatsApp” opens the message ready to send; you press Send. If the customer is with you, “Show QR” opens the review QR card on screen for them to scan with their phone. Don't send it to family, staff or friends: Google removes those reviews.",
+    "badPhoneHint": "These customers can't be messaged on their stored number. Click the warning and correct it in the customer record; the customer then moves to “Not asked” automatically.",
     "views": {
       "pending": "Not asked",
+      "badPhone": "Wrong number",
       "requested": "Asked"
     },
     "table": {
@@ -1985,10 +1987,16 @@
       "actions": "Action"
     },
     "open": "Open in WhatsApp",
-    "noPhone": "No phone",
+    "phoneIssue": {
+      "own": "Rentwin's own number",
+      "shared": "Same number on {{total}} customers",
+      "missing": "No mobile number",
+      "fixTitle": "Open the customer record and correct the number"
+    },
     "undo": "Undo",
     "empty": {
       "pending": "Everyone has been asked. New returns show up here.",
+      "badPhone": "No customers with a wrong number.",
       "requested": "Nobody has been asked yet."
     },
     "loadError": "Couldn't load the list.",

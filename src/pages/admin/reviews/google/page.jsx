@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import { Button, ButtonGroup, Table } from "react-bootstrap";
 import { FaWhatsapp } from "react-icons/fa";
-import { BsQrCode } from "react-icons/bs";
+import { BsExclamationTriangle, BsQrCode } from "react-icons/bs";
 import { Loading } from "../../../../components";
 import { ReviewQrModal } from "../../../../components/admin";
 import { services } from "../../../../services";
@@ -11,12 +12,17 @@ import { constants } from "../../../../constants";
 import { titleCaseTr, toWhatsAppNumber } from "../../contracts/details/contract-helpers";
 import "./style.scss";
 
-const VIEWS = ["pending", "requested"];
+const VIEWS = ["pending", "badPhone", "requested"];
+
+// Why the stored number can't be messaged: "own" / "shared" come from the
+// backend, "missing" is no usable mobile number. null when it is fine.
+const phoneIssueOf = (row) => row.phoneIssue || (toWhatsAppNumber(row.phoneNumber) ? null : "missing");
 
 // "Google Yorumu İste" — every customer who returned a car, so the admin can
 // send each one the same WhatsApp review request (the message the contract
 // page's button uses) exactly once. Opening the chat marks the customer as
-// asked; "Geri al" undoes it. Google ranks the Maps listing on review count
+// asked; "Geri al" undoes it. Customers whose stored number is wrong sit in
+// their own tab with a link to fix it, so no request goes to the wrong person. Google ranks the Maps listing on review count
 // and recency, and past customers are the only legitimate reviewers.
 const AdminGoogleReviewsPage = () => {
   const { t, i18n } = useTranslation("admin");
@@ -46,7 +52,6 @@ const AdminGoogleReviewsPage = () => {
 
   const whatsappHref = (row) => {
     const phone = toWhatsAppNumber(row.phoneNumber);
-    if (!phone) return "";
     const message = t("reservations.contract.reviewRequest.message", {
       name: titleCaseTr(row.firstName || row.companyTitle),
       url: constants.website.googleReviewUrl,
@@ -80,8 +85,13 @@ const AdminGoogleReviewsPage = () => {
     }
   };
 
-  const rows = lists[view];
-  const isPending = view === "pending";
+  const rowsByView = {
+    pending: lists.pending.filter((row) => !phoneIssueOf(row)),
+    badPhone: lists.pending.filter(phoneIssueOf),
+    requested: lists.requested,
+  };
+  const rows = rowsByView[view];
+  const isPending = view !== "requested";
 
   return (
     <div className="admin-google-reviews">
@@ -94,12 +104,12 @@ const AdminGoogleReviewsPage = () => {
           {VIEWS.map((v) => (
             <Button key={v} size="sm" variant={view === v ? "primary" : "outline-primary"} onClick={() => setView(v)}>
               {t(`googleReviewsPage.views.${v}`)}
-              <span className="admin-google-reviews__count">{lists[v].length}</span>
+              <span className="admin-google-reviews__count">{rowsByView[v].length}</span>
             </Button>
           ))}
         </ButtonGroup>
       </div>
-      <p className="admin-google-reviews__hint">{t("googleReviewsPage.hint")}</p>
+      <p className="admin-google-reviews__hint">{t(view === "badPhone" ? "googleReviewsPage.badPhoneHint" : "googleReviewsPage.hint")}</p>
 
       {loading ? (
         <Loading height={300} />
@@ -123,7 +133,7 @@ const AdminGoogleReviewsPage = () => {
               </tr>
             )}
             {rows.map((row) => {
-              const href = isPending ? whatsappHref(row) : "";
+              const issue = isPending ? phoneIssueOf(row) : null;
               return (
                 <tr key={row.id}>
                   <td className="admin-google-reviews__name">{titleCaseTr(row.name)}</td>
@@ -141,20 +151,30 @@ const AdminGoogleReviewsPage = () => {
                         >
                           <BsQrCode /> {t("googleReviewsPage.qr.rowButton")}
                         </Button>
-                        {href ? (
+                        {issue ? (
+                          <Button
+                            as={Link}
+                            size="sm"
+                            variant="outline-warning"
+                            className="admin-google-reviews__fix"
+                            to={`${constants.routes.adminUsers}/${row.id}`}
+                            title={t("googleReviewsPage.phoneIssue.fixTitle")}
+                          >
+                            <BsExclamationTriangle />{" "}
+                            {t(`googleReviewsPage.phoneIssue.${issue}`, { total: row.phoneCount })}
+                          </Button>
+                        ) : (
                           <Button
                             as="a"
                             size="sm"
                             variant="outline-success"
-                            href={href}
+                            href={whatsappHref(row)}
                             target="_blank"
                             rel="noopener noreferrer"
                             onClick={() => markRequested(row)}
                           >
                             <FaWhatsapp /> {t("googleReviewsPage.open")}
                           </Button>
-                        ) : (
-                          <span className="admin-google-reviews__muted">{t("googleReviewsPage.noPhone")}</span>
                         )}
                       </>
                     ) : (
