@@ -175,6 +175,8 @@ Havalimanı teslimi hakkında her şey:
 
 ### 7. Kiralama şartları (28 Kasım) · `06-kiralama-sartlari.png`
 
+> **Kullanmayın:** kredi kartı artık şart değil (25 Aralık 2026). Görselde de yazıyor.
+
 ```
 Araç kiralamak için neler gerekli? 📋
 
@@ -954,7 +956,7 @@ Sahibi: "Uzun zamandır paylaşım yapmıyoruz… seslendirmeyi yapay zekâ ile 
 - *Depozito:* "Aliağa'da araç kiralarken bize en çok sorulan soru: Depozito alıyor musunuz? Hayır, almıyoruz. Yirmi beş yaşını doldurmuş olmanız, en az üç yıllık ehliyet ve kimliğiniz yeterli. Rezervasyon rentwin nokta com nokta tr'de."
 - *Ne gerekli:* "Araç kiralamak için ne gerekli? Bir: yirmi beş yaşını doldurmuş olmak. İki: en az üç yıllık ehliyet. Üç: kimlik. Depozito yok. Aliağa ve Manisa'da online rezervasyon: rentwin nokta com nokta tr."
 
-**Kiralayan adına kredi kartı istenmiyor (sahibi, 25 Aralık 2026).** Eski metinlerde ve sitenin SSS'sinde "kendi adınıza kredi kartı" geçiyor; Reels ve açıklamalarda kullanılmaz. Sitenin SSS metni 24 Aralık'ta düzeltildi.
+**Kiralayan adına kredi kartı istenmiyor (sahibi, 25 Aralık 2026).** Eski metinlerde ve sitenin SSS'sinde "kendi adınıza kredi kartı" geçiyor; Reels ve açıklamalarda kullanılmaz. Sitenin SSS metni 24 Aralık'ta düzeltildi. Kredi kartını şart yazan üç eski paylaşım 25 Aralık'ta sahibinin onayıyla yayından kaldırıldı, geri alınabilir: Facebook 20 Kasım ve Instagram 12 Kasım arşivde, YouTube ctVkZ372Xpk (22 Kasım) gizli.
 
 **Ses kararı (25 Aralık):** ElevenLabs'te Mustafa sesi seçildi, ama ücretsiz paket ticari kullanıma izin vermiyor (Starter: ilk ay 1 $, sonra ayda 6 $). Sahibi bu maliyeti istemedi; ücretsiz ses yayınlanmaz. Yayınlanan Reels'ler ya sessiz ve yazılı olur ya da sahibinin kendi sesiyle.
 

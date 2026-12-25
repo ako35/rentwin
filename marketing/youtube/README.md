@@ -29,7 +29,7 @@
 | 18 Kas 2026, 20:30 | İzmir Havalimanı'nda aracınız sizi beklesin ✈️ Rentwin Aliağa #shorts | `04-havalimani-teslim.png` → Shorts | Studio'da planlı |
 | 19 Kas 2026, 20:30 | Kampanya: Otomatik Fiat Egea aylık 45.000 TL + KDV 🔥 Aliağa #shorts | `10-kampanya-otomatik-egea-4x5.png` → Shorts | Studio'da planlı |
 | 21 Kas 2026, 20:30 | Araç almadan aylık kiralayın 🗓️ Aliağa uzun dönem araç kiralama #shorts | `03-uzun-donem-kiralama.png` → Shorts | Studio'da planlı |
-| 22 Kas 2026, 20:30 | Araç kiralamak için neler gerekli? 📋 Rentwin Aliağa #shorts | `06-kiralama-sartlari.png` → Shorts | Studio'da planlı |
+| 22 Kas 2026, 20:30 | Araç kiralamak için neler gerekli? 📋 Rentwin Aliağa #shorts | `06-kiralama-sartlari.png` → Shorts | 25 Aralık'ta gizlendi (ctVkZ372Xpk): kredi kartını şart yazıyordu |
 | 24 Kas 2026, 20:30 | Ford Transit Çift Kabin kiralama 🛻 Ekip önde, ekipman arkada #shorts | `05-transit-cift-kabin.png` → Shorts | Studio'da planlı |
 | 26 Kas 2026, 20:30 | Şirketler için araç kiralama 🏗️ Aliağa kurumsal ve toplu kiralama #shorts | `07-kurumsal-kiralama.png` → Shorts | Studio'da planlı |
 | 28 Kas 2026, 20:30 | İzpek MyVista II Office firmalarına %25 indirim 🏢 Rentwin araç kiralama #shorts | `11-kampanya-myvista-4x5.png` → Shorts | Studio'da planlı |
