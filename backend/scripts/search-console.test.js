@@ -178,6 +178,28 @@ test("performance compares totals with the previous period and lists top queries
   assert.match(out, /\/lokasyonlar\/aliaga\s+25/);
 });
 
+test("queries lists query + page pairs next to the previous period and filters them", async () => {
+  const row = (query, page, impressions, position) => ({ keys: [query, SITE_URL + page], clicks: 1, impressions, ctr: 0.1, position });
+  const fake = fakeGoogle({
+    "/searchAnalytics/query": (url, init) => {
+      const body = JSON.parse(init.body);
+      assert.deepEqual(body.dimensions, ["query", "page"]);
+      return json(200, {
+        rows:
+          body.startDate === dateRange(28).current.startDate
+            ? [row("kamyonet kiralama", "/ticari-arac-kiralama", 5, 9), row("izmir havalimanı", "/lokasyonlar/izmir-havalimani", 80, 70)]
+            : [row("kamyonet kiralama", "/ticari-arac-kiralama", 2, 21.5)],
+      });
+    },
+  });
+  const all = await runCli(["queries"], fake);
+  assert.ok(all.indexOf("izmir havalimanı") < all.indexOf("kamyonet kiralama"));
+  const matched = await runCli(["queries", "--match", "kamyonet"], fake);
+  assert.match(matched, /kamyonet kiralama\s+1\s+5\s+9\.0\s+2\s+21\.5/);
+  assert.doesNotMatch(matched, /havalimanı/);
+  assert.match(await runCli(["queries", "--page", "/yok"], fake), /No matching search data/);
+});
+
 test("sitemaps submit asks for the write scope and PUTs the encoded feed URL", async () => {
   const fake = fakeGoogle({ "/sitemaps/": () => json(204) });
   const out = await runCli(["sitemaps", "submit"], fake);

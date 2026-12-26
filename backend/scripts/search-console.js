@@ -17,6 +17,7 @@
 // Usage (from backend/):
 //   npm run gsc -- sites                     properties this account can see
 //   npm run gsc -- performance [--days 28] [--limit 20]
+//   npm run gsc -- queries [--days 28] [--limit 40] [--match text] [--page /path]
 //   npm run gsc -- inspect [url ...]         no URL = every URL in the live sitemap
 //   npm run gsc -- sitemaps                  submitted sitemaps and their status
 //   npm run gsc -- sitemaps submit [url]     (re)submit, default <site>/sitemap.xml
@@ -60,6 +61,9 @@ const USAGE = `Usage: npm run gsc -- <command> [options]
   performance [--days 28] [--limit 20]
                              clicks / impressions / CTR / position vs the
                              previous period, plus top queries and pages
+  queries [--days 28] [--limit 40] [--match text] [--page /path]
+                             every query + page pair, with the previous
+                             period next to it
   inspect [url ...]          Google's index status per URL (default: every
                              URL in ${SITE_URL}/sitemap.xml)
   sitemaps                   submitted sitemaps and their status
@@ -238,6 +242,31 @@ const performance = async (api, site, { days, limit }) => {
   };
 };
 
+// Which page Google shows for which query: one row per query + page pair, most
+// impressions first, with the same pair in the previous period. `match` filters
+// on the query text, `page` on the exact path.
+const queryPages = async (api, site, { days, limit, match, page }) => {
+  const { current, previous } = dateRange(days);
+  const body = { dimensions: ["query", "page"], rowLimit: 5000 };
+  const [rows, before] = await Promise.all([
+    queryAnalytics(api, site, { ...current, ...body }),
+    queryAnalytics(api, site, { ...previous, ...body }),
+  ]);
+  const old = new Map(before.map((r) => [r.keys.join("\n"), metrics(r)]));
+  const needle = match && match.toLocaleLowerCase("tr");
+  return {
+    site,
+    days,
+    current,
+    previous,
+    rows: rows
+      .map((r) => ({ query: r.keys[0], page: r.keys[1], ...metrics(r), previous: old.get(r.keys.join("\n")) || null }))
+      .filter((r) => (!needle || r.query.includes(needle)) && (!page || shortUrl(r.page) === page))
+      .sort((a, b) => b.impressions - a.impressions)
+      .slice(0, limit),
+  };
+};
+
 const metrics = ({ clicks = 0, impressions = 0, ctr = 0, position = 0 }) => ({ clicks, impressions, ctr, position });
 
 /* --------------------------------------------------------------- inspect  */
@@ -364,6 +393,27 @@ const renderPerformance = (p) => {
   return out.join("\n");
 };
 
+const renderQueryPages = (q) =>
+  [
+    `Property: ${q.site}`,
+    `Period:   ${q.current.startDate} → ${q.current.endDate} (${q.days} days), vs ${q.previous.startDate} → ${q.previous.endDate}`,
+    "",
+    q.rows.length
+      ? table(
+          ["query", "clicks", "impr.", "pos.", "prev. impr.", "prev. pos.", "page"],
+          q.rows.map((r) => [
+            clip(r.query),
+            int(r.clicks),
+            int(r.impressions),
+            pos(r.position),
+            r.previous ? int(r.previous.impressions) : "—",
+            r.previous ? pos(r.previous.position) : "—",
+            clip(shortUrl(r.page), 45),
+          ])
+        )
+      : "No matching search data in this period.",
+  ].join("\n");
+
 const renderInspections = ({ site, results }) => {
   const s = summarizeInspections(results);
   const out = [
@@ -420,7 +470,7 @@ const renderSites = (email) => (sites) => {
 
 /* ------------------------------------------------------------------- cli  */
 
-const VALUE_FLAGS = new Set(["days", "limit"]);
+const VALUE_FLAGS = new Set(["days", "limit", "match", "page"]);
 
 const parseArgs = (argv) => {
   const positional = [];
@@ -457,13 +507,13 @@ const run = async (argv, { env = process.env, fetchImpl = fetch, log = console.l
     log(USAGE);
     return;
   }
-  if (!["sites", "performance", "inspect", "sitemaps"].includes(command)) {
+  if (!["sites", "performance", "queries", "inspect", "sitemaps"].includes(command)) {
     throw new CliError(`Unknown command: ${command}\n\n${USAGE}`);
   }
   const submitting = command === "sitemaps" && rest[0] === "submit";
   // Validate flags before any network call.
   const days = intFlag(flags, "days", 28, 1, 480);
-  const limit = intFlag(flags, "limit", 20, 1, 1000);
+  const limit = intFlag(flags, "limit", command === "queries" ? 40 : 20, 1, 1000);
 
   const creds = loadCredentials(env.GSC_CREDENTIALS || DEFAULT_CREDENTIALS);
   const token = await getAccessToken(creds, submitting ? SCOPE_WRITE : SCOPE_READ, fetchImpl);
@@ -479,6 +529,11 @@ const run = async (argv, { env = process.env, fetchImpl = fetch, log = console.l
 
   if (command === "performance") {
     out(await performance(api, site, { days, limit }), renderPerformance);
+    return;
+  }
+
+  if (command === "queries") {
+    out(await queryPages(api, site, { days, limit, match: flags.match, page: flags.page }), renderQueryPages);
     return;
   }
 

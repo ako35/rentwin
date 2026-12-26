@@ -627,3 +627,12 @@ Sayfa açıklaması sıralamayı doğrudan etkilemez; sonuçta görünen metni, 
 **Dizine ekleme:** Türkçe sayfa için 26 Aralık’ta Search Console’dan istendi (sahibinin onayıyla), öncelikli tarama sırasına alındı. İngilizce sayfa için istek gönderilmedi; Google onu site haritası ve hreflang ile bulur.
 
 **Ölçüm:** 25 Ocak’ta bu sayfanın gösterimleri ve "çift kabin / kamyonet / transit" aramaları.
+
+## 27 Aralık 2026: haftalık SEO ajanı
+
+Sahibinin isteğiyle her Pazartesi sabahı çalışan bir görev kuruldu (`rentwin-seo-haftalik`). Yetkisi, dokunma takvimi, iş listesi ve haftalık kayıtları: [ajan-gunlugu.md](ajan-gunlugu.md).
+
+Ölçüm araçları (`backend/` klasöründen):
+- `npm run seo:audit`: canlı sitenin bütün sayfalarını Googlebot gibi gezer; kırık bağlantı, kopya başlık, H1, canonical, açıklama uzunluğu.
+- `npm run gsc -- queries --match kamyonet` ya da `--page /lokasyonlar/bursa`: hangi arama hangi sayfayı gösteriyor, önceki dönemle yan yana.
+- `npm run gsc -- performance`, `inspect`, `sitemaps submit`: önceki gibi.
