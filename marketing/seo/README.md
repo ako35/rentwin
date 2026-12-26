@@ -624,4 +624,6 @@ Sayfa açıklaması sıralamayı doğrudan etkilemez; sonuçta görünen metni, 
 
 **Aynı gün fiyat:** Transit günlük 9.000 TL’den 4.500 TL’ye indi, aylıklar aynı kaldı; Taliant günlük 5.000 TL’den 3.000 TL’ye indi. Ticari araç yazısındaki Transit fiyatı ve 30 günlük hesap da güncellendi.
 
+**Dizine ekleme:** Türkçe sayfa için 26 Aralık’ta Search Console’dan istendi (sahibinin onayıyla), öncelikli tarama sırasına alındı. İngilizce sayfa için istek gönderilmedi; Google onu site haritası ve hreflang ile bulur.
+
 **Ölçüm:** 25 Ocak’ta bu sayfanın gösterimleri ve "çift kabin / kamyonet / transit" aramaları.
