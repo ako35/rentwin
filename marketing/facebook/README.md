@@ -95,6 +95,8 @@ Aracınızı online seçin, uygunluğu görün, rezervasyonunuzu yapın:
 
 ### 2. Ticari araç (17 Kasım) · `02-ticari-arac-kiralama.png`
 
+> **Kullanmayın:** minibüs artık verilmiyor, gönderi 26 Aralık 2026'da arşivlendi. Görselde de yazıyor.
+
 ```
 İşiniz için panelvan, minibüs ya da çift kabin kamyonet mi lazım? 🚐
 
@@ -958,13 +960,15 @@ Sahibi: "Uzun zamandır paylaşım yapmıyoruz… seslendirmeyi yapay zekâ ile 
 
 **Kiralayan adına kredi kartı istenmiyor (sahibi, 25 Aralık 2026).** Eski metinlerde ve sitenin SSS'sinde "kendi adınıza kredi kartı" geçiyor; Reels ve açıklamalarda kullanılmaz. Sitenin SSS metni 24 Aralık'ta düzeltildi. Kredi kartını şart yazan üç eski paylaşım 25 Aralık'ta sahibinin onayıyla yayından kaldırıldı, geri alınabilir: Facebook 20 Kasım ve Instagram 12 Kasım arşivde, YouTube ctVkZ372Xpk (22 Kasım) gizli.
 
+**Filoda olmayan araç gönderileri arşivde (26 Aralık 2026, sahibinin onayıyla, geri alınabilir):** Facebook 2 Aralık Citroën Jumpy, Facebook 17 Kasım ve Instagram 14 Kasım "İşiniz için panelvan, minibüs…". Son 90 günün yayınlarında "Jumpy", "Combo" ve "minibüs" araması boş; açık YouTube Shorts açıklamalarında da yok.
+
 **Ses kararı (25 Aralık):** ElevenLabs'te Mustafa sesi seçildi, ama ücretsiz paket ticari kullanıma izin vermiyor (Starter: ilk ay 1 $, sonra ayda 6 $). Sahibi bu maliyeti istemedi; ücretsiz ses yayınlanmaz. Yayınlanan Reels'ler ya sessiz ve yazılı olur ya da sahibinin kendi sesiyle.
 
 **Yayınlananlar:**
 
 | Tarih | Reels | Facebook + Instagram | YouTube Shorts |
 |---|---|---|---|
-| Cum 25 Ara 19:30 | "Depozito alıyor musunuz?" sessiz, yazılı (Egea, plakasız; son sahne "Ehliyet + kimlik yeterli ✓"). Açıklama: "Depozito alıyor musunuz? 🤔 Hayır, almıyoruz ✅ / Araç kiralamak için 25 yaşını doldurmuş olmanız, en az 3 yıllık ehliyet ve kimlik yeterli. / Aliağa ve Manisa'da online rezervasyon: rentwin.com.tr · 📞 0507 350 31 35 / #araçkiralama #aliağa #manisa #rentacar #depozitosuz" | Business Suite'te planlandı, herkese açık, müziksiz | https://youtube.com/shorts/G4GjJNVsJ50 (planlandı) |
+| Cum 25 Ara 19:30 (yayınlandı, üç hesap) | "Depozito alıyor musunuz?" sessiz, yazılı (Egea, plakasız; son sahne "Ehliyet + kimlik yeterli ✓"). Açıklama: "Depozito alıyor musunuz? 🤔 Hayır, almıyoruz ✅ / Araç kiralamak için 25 yaşını doldurmuş olmanız, en az 3 yıllık ehliyet ve kimlik yeterli. / Aliağa ve Manisa'da online rezervasyon: rentwin.com.tr · 📞 0507 350 31 35 / #araçkiralama #aliağa #manisa #rentacar #depozitosuz" | Business Suite'te planlandı, herkese açık, müziksiz | https://youtube.com/shorts/G4GjJNVsJ50 (planlandı) |
 | Pzt 28 Ara 19:30 | "Araç kiralamak için ne gerekli?" sessiz, yazılı (yıkama + Egea + gece benzinlik, Skoda plakası bulanık). Açıklama: "Araç kiralamak için ne gerekli? 👇 / 1️⃣ 25 yaşını doldurmuş olmak / 2️⃣ En az 3 yıllık ehliyet / 3️⃣ Kimlik / Depozito yok ✓ / 📍 Aliağa ve Manisa / 🌐 Online rezervasyon: rentwin.com.tr / 📞 0507 350 31 35 / #aliağa #manisa #araçkiralama #rentacar #rentwin" | Business Suite'te planlandı, herkese açık, müziksiz | https://youtube.com/shorts/kJzhHkw06wE (planlandı) |
 
 Video ayarı `reels/reel-depozito.json` (sessiz sürüm). Dosyalar `C:\temp\rentwin-cekimler\2026-12-24\` içinde. `make-real-reel.cjs` artık `"voiceover"` ile dışarıdan ses ekleyebiliyor.
