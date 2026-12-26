@@ -552,3 +552,15 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 **Aynı gün, blog ve Bursa:** Her blog yazısının altına "Diğer yazılar" listesi eklendi (en yeni 5 yazı, otomatik; `blog.shared.js`). Aliağa ve Manisa sayfalarının "İlgili sayfalar" bölümüne "Bursa'da aylık araç kiralama" bağlantısı kondu (TR + EN); Bursa sayfasına daha önce yalnızca iki sayfadan bağlantı geliyordu.
 
 **Bekleyen küçük işler:** 20 sayfanın açıklaması 160 karakterden uzun (Google sonunu kesebilir); 28 Aralık başlık değişikliğiyle ölçüm karışmasın diye dokunulmadı.
+
+## 26 Aralık 2026: ticari araç yazısına karşılaştırma bölümleri
+
+**Neden:** `/blog/hangi-ticari-arac-isinize-uygun` yazısı uzun, soru biçimindeki aramalarda 5–11. sırada çıkıyor (kompakt mı orta boy mu, panelvan mı çift kabin mi, gün boyu sürüş konforu, uzun dönem kiralama). 25 Kas–22 Ara: 81 gösterim, 5 tıklama, sıra 14,3.
+
+**Eklenen (admin → Blog, sahibinin onayıyla):**
+- "Kompakt mı, orta boy mu, büyük panelvan mı?": yaklaşık yük hacimleri (Fiorino 2,5 m³, Doblo 3,3–4,4 m³, orta boy 6–9 m³, Ducato 8–17 m³). Rakamlar yabancı araç incelemelerinden; Türkiye’deki resmî teknik föyle karşılaştırılmadı, yazıda "yaklaşık" deniyor. Filoda orta boy panelvan olmadığı açıkça yazıyor.
+- "Panelvan mı, çift kabin kamyonet mi?" ve "Gün boyu direksiyondaysanız nelere bakmalısınız?"
+- Sık sorulanlara "Uzun dönem kiralamada hangi hafif ticari araç daha uygun?" (uzun dönem sayfasına bağlantılı).
+- Opel Combo yeniden yayında olduğu için eklendi: günlük 3.500, aylık 47.500 TL + KDV.
+
+**Dikkat:** fiyat ya da filo değişirse bu yazı elle güncellenmeli (Fiorino, Combo, Doblo, Ducato, Transit Çift Kabin, NPR fiyatları yazıyor). Başlık 28 Aralık’ta zamanlanmış görevle değişecek. Ölçüm 25 Ocak.
