@@ -32,7 +32,7 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 |---|---|---|---|---|---|
 | 1 | Pzt 28 Ara | Araç kiralamak için ne gerekli? | "Araç kiralamak için ne gerekli?" | mevcut (Egea + benzinlik) | Onaylandı, üç hesapta 28 Aralık 19:30'a planlı (`reels/reel-ne-gerekli.json`) |
 | 2 | Çar 30 Ara | **1 Ocak'tan itibaren trafik cezaları: en sık 3 hata** (kırmızı ışık, seyir hâlinde telefon, emniyet kemeri) | "1 Ocak'tan itibaren cezalar değişiyor ⚠️" | sahibinin 23 Aralık sürüş videosu (yalnız yol) + mevcut Egea paneli | Taslak hazır (`reels/reel-trafik-cezalari.json`, 12,7 sn, müzikli); sahibi 26 Aralık'ta "bu hâliyle kalsın" dedi, ek çekim yok. **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** (30 Aralık 19:30, üç hesap); planlama rakam kontrolünden sonra, 29 Aralık'ta. Rakamlar hesaplandı (%27,83; Resmî Gazete 24 Kasım 2026): kırmızı ışık ve telefon 6.391 TL (tekrarı 12.783), kemer 3.195 TL. **29 Aralık'ta resmî listeyle karşılaştırılır.** Yerel sayfanın tablosu kaynak olarak kullanılmaz (yapay zekâ etiketli) |
-| 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | sahibinin WhatsApp'ından 11 Aralık tarihli gerçek Transit videosu | Taslak 26 Aralık'ta hazırlandı ve sahibine gösterildi (`reels/reel-transit-cift-kabin.json`, 13,4 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** (1 Ocak 19:30, üç hesap); henüz planlanmadı, yan tarayıcıda Business Suite ve YouTube girişi bekleniyor. |
+| 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | sahibinin WhatsApp'ından 11 Aralık tarihli gerçek Transit videosu | Taslak 26 Aralık'ta hazırlandı ve sahibine gösterildi (`reels/reel-transit-cift-kabin.json`, 13,4 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** ve **aynı gün üç hesapta 1 Ocak 19:30'a planlandı** (YouTube: NolOh3BNRfg). |
 | 4 | Pzt 4 Oca | Kış geldi, araçlarımız hazır mı? | "Kış geldi, araçlarımız hazır mı? ❄️" | kart A-2 | |
 | 5 | Çar 6 Oca | **Aliağa'dan havalimanına kaç dakika?** (yol dizisi 1) | "Aliağa → Havalimanı: kaç dakika? 🛫" | kart B (gerçek bir havalimanı teslimi) | Teslim olmazsa #8 öne alınır |
 | 6 | Cum 8 Oca | Bize böyle geliyor… size böyle gidiyor | "Bize böyle geliyor…" | kart A-5 | |
@@ -45,7 +45,10 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 
 Çekim gelmeyen gün boş geçer, tasarım içerikle doldurulmaz (§15). Her video ve metin yayından önce sahibine gösterilir.
 
-**Tarayıcı (sahibinin 26 Aralık kararı):** planlama ve yükleme Claude'un yan tarayıcısında yapılır, sahibinin Chrome'u kullanılmaz. 26 Aralık'ta orada Business Suite ve YouTube Studio oturumu kapalıydı; girişi sahibi yapar.
+**Tarayıcı (sahibinin 26 Aralık kararı):** planlama ve yükleme Claude'un yan tarayıcısında yapılır, sahibinin Chrome'u kullanılmaz. 26 Aralık'ta sahibi orada Business Suite ve YouTube'a giriş yaptı; oturum düşerse girişi yine sahibi yapar.
+- Girişten kalan küçük Facebook penceresi açıkken yükleme ve sayfa değiştirme durur; pencereyi sahibi kapatır.
+- YouTube girişinde "Daha hızlı oturum açın" sayfası çıkarsa "Şimdi değil" seçilmeden oturum tamamlanmaz.
+- Business Suite'te saat kutularına rakamlar tek tek tuşla girilir (1, 9, sağ ok, 3, 0); metin yapıştırma işlemez. YouTube'da saat açılan listeden seçilir.
 
 **30 Aralık, onaylı açıklama** (rakam değişirse video ve metin düzeltilir, sahibine yeniden gösterilir):
 
