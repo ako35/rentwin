@@ -1,0 +1,23 @@
+{
+  "output": "C:/temp/rentwin-cekimler/2027-01-01/reel-transit-taslak.mp4",
+  "fps": 30,
+  "cover": { "at": 1.0, "output": "C:/temp/rentwin-cekimler/2027-01-01/reel-transit-kapak.jpg" },
+  "segments": [
+    { "src": "C:/temp/rentwin-cekimler/2027-01-01/t-giris.mp4", "from": 0, "to": 2.15, "layout": "crop",
+      "texts": [{ "text": "7 kişi + yük kasası\nB ehliyetle", "from": 0, "to": 2.15, "pos": "top", "size": 72, "accent": "B ehliyetle" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-01/transit-tur-kar.mp4", "from": 21.6, "to": 23.7, "layout": "crop",
+      "texts": [{ "text": "Önde 3 kişi", "from": 0, "to": 2.1, "pos": "top", "accent": "3 kişi" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-01/transit-tur-kar.mp4", "from": 26.75, "to": 29.1, "layout": "crop",
+      "texts": [{ "text": "Arkada 4 kişi", "from": 0, "to": 2.35, "pos": "top", "accent": "4 kişi" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-01/t-kasa.mp4", "from": 0, "to": 2.3, "layout": "crop",
+      "texts": [{ "text": "Ekip önde,\nmalzeme kasada", "from": 0, "to": 2.3, "pos": "top", "accent": "kasada" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-01/transit-tur-kar.mp4", "from": 17.1, "to": 19.0, "layout": "crop",
+      "texts": [{ "text": "Ford Transit Çift Kabin\ngünlük ve aylık kiralık", "from": 0, "to": 1.9, "pos": "top", "size": 62, "accent": "günlük ve aylık" }] }
+  ],
+  "endCard": { "seconds": 2.6, "lines": [
+    { "text": "Rentwin Araç Kiralama", "size": 66 },
+    { "text": "Aliağa · Manisa · online rezervasyon", "size": 46, "color": "#3eb846" },
+    { "text": "0507 350 31 35", "size": 54 },
+    { "text": "rentwin.com.tr", "size": 44, "color": "#cfd8d2" } ] },
+  "voiceover": { "src": "C:/temp/rentwin-cekimler/2027-01-01/muzik.wav", "delay": 0 }
+}

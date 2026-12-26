@@ -32,7 +32,7 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 |---|---|---|---|---|---|
 | 1 | Pzt 28 Ara | Araç kiralamak için ne gerekli? | "Araç kiralamak için ne gerekli?" | mevcut (Egea + benzinlik) | Onaylandı, üç hesapta 28 Aralık 19:30'a planlı (`reels/reel-ne-gerekli.json`) |
 | 2 | Çar 30 Ara | **1 Ocak'tan itibaren trafik cezaları: en sık 3 hata** (kırmızı ışık, seyir hâlinde telefon, emniyet kemeri) | "1 Ocak'tan itibaren cezalar değişiyor ⚠️" | sahibinin 23 Aralık sürüş videosu (yalnız yol) + mevcut Egea paneli | Taslak hazır (`reels/reel-trafik-cezalari.json`, 12,7 sn, müzikli); sahibi 26 Aralık'ta "bu hâliyle kalsın" dedi, ek çekim yok. **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** (30 Aralık 19:30, üç hesap); planlama rakam kontrolünden sonra, 29 Aralık'ta. Rakamlar hesaplandı (%27,83; Resmî Gazete 24 Kasım 2026): kırmızı ışık ve telefon 6.391 TL (tekrarı 12.783), kemer 3.195 TL. **29 Aralık'ta resmî listeyle karşılaştırılır.** Yerel sayfanın tablosu kaynak olarak kullanılmaz (yapay zekâ etiketli) |
-| 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | kart A-1 | |
+| 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | sahibinin WhatsApp'ından 11 Aralık tarihli gerçek Transit videosu | Taslak 26 Aralık'ta hazırlandı ve sahibine gösterildi (`reels/reel-transit-cift-kabin.json`, 13,4 sn, müzikli, plaka görünmüyor). **Onay bekliyor.** |
 | 4 | Pzt 4 Oca | Kış geldi, araçlarımız hazır mı? | "Kış geldi, araçlarımız hazır mı? ❄️" | kart A-2 | |
 | 5 | Çar 6 Oca | **Aliağa'dan havalimanına kaç dakika?** (yol dizisi 1) | "Aliağa → Havalimanı: kaç dakika? 🛫" | kart B (gerçek bir havalimanı teslimi) | Teslim olmazsa #8 öne alınır |
 | 6 | Cum 8 Oca | Bize böyle geliyor… size böyle gidiyor | "Bize böyle geliyor…" | kart A-5 | |
@@ -44,6 +44,8 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 | 12 | Cum 22 Oca | Bugünkü teslimat (POV teslim) | "Bugünkü teslimat: …" | kart B'den bir teslim | |
 
 Çekim gelmeyen gün boş geçer, tasarım içerikle doldurulmaz (§15). Her video ve metin yayından önce sahibine gösterilir.
+
+**Tarayıcı (sahibinin 26 Aralık kararı):** planlama ve yükleme Claude'un yan tarayıcısında yapılır, sahibinin Chrome'u kullanılmaz. 26 Aralık'ta orada Business Suite ve YouTube Studio oturumu kapalıydı; girişi sahibi yapar.
 
 **30 Aralık, onaylı açıklama** (rakam değişirse video ve metin düzeltilir, sahibine yeniden gösterilir):
 
@@ -65,7 +67,7 @@ Genel kurallar:
 - Kurgu, yazı, plaka bulanıklaştırma ve kapanış kartı Claude'dan.
 
 **A. Pazar 27 Aralık, ~20 dakika (ofiste, tek seferde)**
-1. Transit Çift Kabin: yandan yavaş yürüyüş, arka kapı açılıyor ve koltuklar, kasa içi, sürücü koltuğundan ön panel.
+1. (1 Ocak için gerekmiyor, hazır video bulundu) Transit Çift Kabin: yandan yavaş yürüyüş, arka kapı açılıyor ve koltuklar, kasa içi, sürücü koltuğundan ön panel.
 2. Kış kontrolü: lastik dişine yakın çekim, kaputun açılışı, antifriz ve cam suyu kapağı.
 3. Teslim kontrolü (Egea ya da Clio): kapıya yakın çekim, lastik dişi, gösterge paneli (kontak açık, yakıt ve km görünsün), torpidonun açılışı (belgenin içi okunmasın).
 4. (30 Aralık için gerekmiyor) Sürüş: telefon torpido üstündeki **tutucuda**. Kayıt araç hareket etmeden başlatılır, yolda telefona dokunulmaz. Aliağa'da 1 dakikalık normal sürüş.
