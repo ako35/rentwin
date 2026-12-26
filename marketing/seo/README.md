@@ -551,7 +551,7 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 
 **Aynı gün, blog ve Bursa:** Her blog yazısının altına "Diğer yazılar" listesi eklendi (en yeni 5 yazı, otomatik; `blog.shared.js`). Aliağa ve Manisa sayfalarının "İlgili sayfalar" bölümüne "Bursa'da aylık araç kiralama" bağlantısı kondu (TR + EN); Bursa sayfasına daha önce yalnızca iki sayfadan bağlantı geliyordu.
 
-**Bekleyen küçük işler:** 20 sayfanın açıklaması 160 karakterden uzun (Google sonunu kesebilir); 28 Aralık başlık değişikliğiyle ölçüm karışmasın diye dokunulmadı.
+**Bekleyen küçük işler:** 20 sayfanın açıklaması 160 karakterden uzundu; 19’u 26 Aralık’ta kısaltıldı (aşağıda).
 
 ## 26 Aralık 2026: ticari araç yazısına karşılaştırma bölümleri
 
@@ -600,3 +600,14 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 **Neden yazı:** Aynı aramalarda yazı sayfadan çok önde. "izmir havalimanı araç kiralama": yazı 18. (11 gösterim), lokasyon sayfası 73. (32 gösterim). "adnan menderes havalimanı rent a car": yazı 14. Rekabet yüksek; ilk sayfa garanti değil.
 
 **Ölçüm:** 10 Ocak ara bakış, 25 Ocak karşılaştırma.
+
+## 26 Aralık 2026: uzun sayfa açıklamaları kısaltıldı
+
+160 karakterden uzun açıklama 20 sayfadan 1 sayfaya indi (370621d). Google uzun açıklamanın sonunu kesiyordu.
+
+- **Kod:** araçlar (TR/EN), Aliağa ve havalimanı lokasyonu (TR/EN), kurumsal (EN) ve tüm araç modeli sayfaları. Model sayfalarında sondaki "online rezervasyon" çıktı, "Depozito yok, havalimanı teslimi." kaldı. Aliağa açıklamasından "24 saat açık" da çıktı.
+- **Blog (admin → Blog, özet alanı):** proje ekipleri, gezilecek yerler, günlük mü uzun dönem mi, havalimanı rehberi. Başlık ve içerik değişmedi.
+- **Bilerek bırakılan:** ticari araç yazısı (170 karakter). Başlığı 28 Aralık’ta değişecek; aynı anda ikisi değişirse ölçüm karışır. Ana sayfanın açıklaması da 28 Aralık’ta değişiyor.
+- Yeni test: sabit sayfalarda ve lokasyonlarda açıklama 160 karakteri geçemez.
+
+Sayfa açıklaması sıralamayı doğrudan etkilemez; sonuçta görünen metni, dolayısıyla tıklamayı etkiler.
