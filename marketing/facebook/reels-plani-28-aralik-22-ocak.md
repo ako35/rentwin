@@ -30,8 +30,8 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 
 | # | Tarih | Video | İlk saniyedeki yazı | Görüntü | Durum |
 |---|---|---|---|---|---|
-| 1 | Pzt 28 Ara | Araç kiralamak için ne gerekli? | "Araç kiralamak için ne gerekli?" | mevcut (Egea + benzinlik) | Taslak hazır (`reels/reel-ne-gerekli.json`), onay bekliyor |
-| 2 | Çar 30 Ara | **1 Ocak'tan itibaren trafik cezaları: en sık 3 hata** (kırmızı ışık, seyir hâlinde telefon, emniyet kemeri) | "1 Ocak'tan itibaren cezalar değişiyor ⚠️" | mevcut gösterge paneli + yeni sürüş çekimi (kart A-4) | Rakamlar 29 Aralık'ta resmî kaynaktan doğrulanır. Yerel sayfanın tablosu kaynak olarak kullanılmaz (yapay zekâ etiketli) |
+| 1 | Pzt 28 Ara | Araç kiralamak için ne gerekli? | "Araç kiralamak için ne gerekli?" | mevcut (Egea + benzinlik) | Onaylandı, üç hesapta 28 Aralık 19:30'a planlı (`reels/reel-ne-gerekli.json`) |
+| 2 | Çar 30 Ara | **1 Ocak'tan itibaren trafik cezaları: en sık 3 hata** (kırmızı ışık, seyir hâlinde telefon, emniyet kemeri) | "1 Ocak'tan itibaren cezalar değişiyor ⚠️" | sahibinin 23 Aralık sürüş videosu (yalnız yol) + mevcut Egea paneli | Taslak hazır (`reels/reel-trafik-cezalari.json`, 12,7 sn, müzikli); sahibi 26 Aralık'ta "bu hâliyle kalsın" dedi, ek çekim yok. Yayın onayı ve planlama bekliyor. Rakamlar hesaplandı (%27,83; Resmî Gazete 24 Kasım 2026): kırmızı ışık ve telefon 6.391 TL (tekrarı 12.783), kemer 3.195 TL. **29 Aralık'ta resmî listeyle karşılaştırılır.** Yerel sayfanın tablosu kaynak olarak kullanılmaz (yapay zekâ etiketli) |
 | 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | kart A-1 | |
 | 4 | Pzt 4 Oca | Kış geldi, araçlarımız hazır mı? | "Kış geldi, araçlarımız hazır mı? ❄️" | kart A-2 | |
 | 5 | Çar 6 Oca | **Aliağa'dan havalimanına kaç dakika?** (yol dizisi 1) | "Aliağa → Havalimanı: kaç dakika? 🛫" | kart B (gerçek bir havalimanı teslimi) | Teslim olmazsa #8 öne alınır |
@@ -56,7 +56,7 @@ Genel kurallar:
 1. Transit Çift Kabin: yandan yavaş yürüyüş, arka kapı açılıyor ve koltuklar, kasa içi, sürücü koltuğundan ön panel.
 2. Kış kontrolü: lastik dişine yakın çekim, kaputun açılışı, antifriz ve cam suyu kapağı.
 3. Teslim kontrolü (Egea ya da Clio): kapıya yakın çekim, lastik dişi, gösterge paneli (kontak açık, yakıt ve km görünsün), torpidonun açılışı (belgenin içi okunmasın).
-4. Sürüş: telefon torpido üstündeki **tutucuda**. Kayıt araç hareket etmeden başlatılır, yolda telefona dokunulmaz. Aliağa'da 1 dakikalık normal sürüş.
+4. (30 Aralık için gerekmiyor) Sürüş: telefon torpido üstündeki **tutucuda**. Kayıt araç hareket etmeden başlatılır, yolda telefona dokunulmaz. Aliağa'da 1 dakikalık normal sürüş.
 5. Dönüşte kirli gelen bir araç, sabit bir açıdan 5 sn. Yıkamadan sonra **aynı açıdan** 5 sn daha.
 
 **B. Her havalimanı ya da uzak teslimde (ek zaman: 0 dakika)**

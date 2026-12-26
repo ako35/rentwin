@@ -973,6 +973,8 @@ Sahibi: "Uzun zamandır paylaşım yapmıyoruz… seslendirmeyi yapay zekâ ile 
 
 Video ayarı `reels/reel-depozito.json` (sessiz sürüm). Dosyalar `C:\temp\rentwin-cekimler\2026-12-24\` içinde. `make-real-reel.cjs` artık `"voiceover"` ile dışarıdan ses ekleyebiliyor.
 
+**Müzik (26 Aralık):** sahibi "müziği kendin ayarla" dedi. `reels/muzik-uret.cjs` telifsiz, kodla üretilmiş kısa bir ritim yazar; spec'te `voiceover.src` olarak verilir. Sürüş videolarında çocuk, hız göstergesi ve elde telefon izlenimi veren kareler kullanılmaz.
+
 **Plaka denetimi (25 Aralık):** Planlanan ilk depozito dosyasında 3,8–4,2. saniyelerde Egea plakasının bir kısmı seçiliyordu; saniyede bir kare bakmak yetmemişti. Sahibinin onayıyla aynı gün üç hesapta temiz sürüm `reel-depozito-v2` (17,4 sn) planlandı, eski planlı kayıtlar yayınlanmadan silindi (YouTube SdPauzmpz6A dahil). Bundan sonra yayından önce saniyede en az 6 kare kontrol edilir. `egea-kontrol.mp4` içinde plakasız aralıklar: 0–4,4 · 8,0–11,5 · 16,0–21,1 · 26,9–29,4. Skoda görüntülerinde plaka `reels/plaka-bulanik.cjs` ile takip edilip bulanıklaştırılır; çıktı büyütülerek kontrol edilir.
 
 **Pzt 28 Aralık videosu:** `reels/reel-ne-gerekli.json` → "Araç kiralamak için ne gerekli?" sessiz, yazılı, 16,2 sn (25 yaş / en az 3 yıllık ehliyet / kimlik / depozito yok). Dosya `C:\temp\rentwin-cekimler\2026-12-28\`. Sahibi 25 Aralık'ta onayladı, üç hesapta 19:30'a planlandı.

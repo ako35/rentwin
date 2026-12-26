@@ -1,0 +1,124 @@
+{
+  "output": "C:/temp/rentwin-cekimler/2026-12-30/reel-trafik-cezalari-taslak.mp4",
+  "fps": 30,
+  "cover": {
+    "at": 1.2,
+    "output": "C:/temp/rentwin-cekimler/2026-12-30/reel-trafik-cezalari-kapak.jpg"
+  },
+  "segments": [
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-30/yol-b.mp4",
+      "from": 0.05,
+      "to": 2.3,
+      "layout": "fit",
+      "zoom": 1.3,
+      "texts": [
+        {
+          "text": "1 Ocak'tan itibaren\ntrafik cezaları artıyor",
+          "from": 0,
+          "to": 2.25,
+          "pos": "top",
+          "size": 66,
+          "accent": "artıyor"
+        }
+      ]
+    },
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-30/yol-a.mp4",
+      "from": 0,
+      "to": 2.6,
+      "layout": "fit",
+      "zoom": 1.3,
+      "texts": [
+        {
+          "text": "Kırmızı ışık\n6.391 TL",
+          "from": 0,
+          "to": 2.6,
+          "pos": "top",
+          "accent": "6.391 TL"
+        },
+        {
+          "text": "Bir yıl içinde tekrarı: 12.783 TL",
+          "from": 0.5,
+          "to": 2.6,
+          "pos": "bottom",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-30/yol-a.mp4",
+      "from": 2.6,
+      "to": 5.2,
+      "layout": "fit",
+      "zoom": 1.3,
+      "texts": [
+        {
+          "text": "Direksiyonda telefon\n6.391 TL",
+          "from": 0,
+          "to": 2.6,
+          "pos": "top",
+          "accent": "6.391 TL",
+          "size": 66
+        },
+        {
+          "text": "Bir yıl içinde tekrarı: 12.783 TL",
+          "from": 0.5,
+          "to": 2.6,
+          "pos": "bottom",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "src": "C:/temp/rentwin-cekimler/2026-12-13/egea-kontrol.mp4",
+      "from": 0,
+      "to": 2.6,
+      "layout": "fit",
+      "zoom": 1.35,
+      "texts": [
+        {
+          "text": "Emniyet kemeri\n3.195 TL",
+          "from": 0,
+          "to": 2.6,
+          "pos": "top",
+          "accent": "3.195 TL"
+        },
+        {
+          "text": "Sürücü de yolcu da takmalı",
+          "from": 0.5,
+          "to": 2.6,
+          "pos": "bottom",
+          "size": "small"
+        }
+      ]
+    }
+  ],
+  "endCard": {
+    "seconds": 2.6,
+    "lines": [
+      {
+        "text": "Kaydedin, lazım olur",
+        "size": 62
+      },
+      {
+        "text": "Rentwin Araç Kiralama",
+        "size": 50,
+        "color": "#3eb846"
+      },
+      {
+        "text": "Aliağa · Manisa",
+        "size": 44
+      },
+      {
+        "text": "rentwin.com.tr",
+        "size": 44,
+        "color": "#cfd8d2"
+      }
+    ]
+  },
+  "voiceover": {
+    "src": "C:/temp/rentwin-cekimler/2026-12-30/muzik.wav",
+    "delay": 0
+  }
+}
