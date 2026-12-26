@@ -587,3 +587,16 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 **Hız:** PageSpeed günlük kotası doluydu, ölçülemedi. Ana paket 1.006 KB (sıkıştırılmış ~320 KB); en kolay kazanç yalnızca tanıtım ve lokasyon sayfalarının kullandığı metinleri (sıkıştırılmış ~23 KB) o sayfalarla birlikte yüklemek. Sıralamaya etkisi yok (gerçek kullanıcı verisi yok), acele değil.
 
 **Ölçüm:** 10 Ocak ara bakış, 25 Ocak karşılaştırma ("aliağa rent a car", "oto kiralama", "araba kiralama", "kiralık araba").
+
+## 26 Aralık 2026: lokasyon sayfaları ve havalimanı yazısı
+
+**Bulunan:** Ana sayfadaki kelime eksiği başka sayfalarda da vardı. Havalimanı, Bursa, Foça ve Çandarlı sayfalarında "rent a car", "oto kiralama", "araba kiralama" ve "kiralık" hiç geçmiyordu; Manisa’da yalnızca "rent a car" vardı. Havalimanı sayfasında "havaalanı" da yoktu, oysa bu yazımla 27 günde 43 gösterim var. "araba kiralama" 26, "rent a car" 14 gösterim getiriyor (havalimanı sayfası).
+
+**Yapılan:**
+- Bu sayfalarda birkaç soru ve cümle bu kelimelerle yeniden yazıldı (yeni bilgi yok). İngilizce Bursa, Manisa ve havalimanı sayfalarına "car hire" eklendi ("car hire bursa" 10 gösterim).
+- Fiyat sayfasına bilerek dokunulmadı: Aliağa aramalarında ana sayfayla yarışıyor.
+- **Havalimanı yazısı** (`/blog/izmir-adnan-menderes-havalimani-nda-arac-kiralama-rehberi`, admin → Blog) 198 kelimeden 419 kelimeye çıktı: terminal, aynı gün teslim, fiyatı oluşturan kalemler, iade, Aliağa’ya süre, iki soru. Lokasyon sayfası, fiyat listesi, depozitosuz sayfası ve iki yazıya bağlantı veriyor.
+
+**Neden yazı:** Aynı aramalarda yazı sayfadan çok önde. "izmir havalimanı araç kiralama": yazı 18. (11 gösterim), lokasyon sayfası 73. (32 gösterim). "adnan menderes havalimanı rent a car": yazı 14. Rekabet yüksek; ilk sayfa garanti değil.
+
+**Ölçüm:** 10 Ocak ara bakış, 25 Ocak karşılaştırma.
