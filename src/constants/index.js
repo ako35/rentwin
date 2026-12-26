@@ -134,6 +134,7 @@ const routes = {
   blog: "/blog",
   campaigns: "/kampanyalar",
   commercialRental: "/ticari-arac-kiralama",
+  crewCabRental: "/cift-kabin-kamyonet-kiralama",
   contact: "/contact",
   faq: "/sss",
   locations: "/lokasyonlar",

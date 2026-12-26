@@ -8,6 +8,7 @@ const STATIC_ROUTES = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/vehicles", changefreq: "daily", priority: "0.9" },
   { path: "/ticari-arac-kiralama", changefreq: "weekly", priority: "0.8" },
+  { path: "/cift-kabin-kamyonet-kiralama", changefreq: "weekly", priority: "0.8" },
   { path: "/uzun-donem-arac-kiralama", changefreq: "weekly", priority: "0.8" },
   { path: "/kurumsal-arac-kiralama", changefreq: "weekly", priority: "0.8" },
   { path: "/depozitosuz-arac-kiralama", changefreq: "weekly", priority: "0.8" },
@@ -133,6 +134,7 @@ const getSitemap = asyncHandler(async (req, res) => {
     "/vehicles": staticLastmod,
     // The service landing pages list fleet models (and their prices).
     "/ticari-arac-kiralama": staticLastmod,
+    "/cift-kabin-kamyonet-kiralama": staticLastmod,
     "/uzun-donem-arac-kiralama": staticLastmod,
     "/kurumsal-arac-kiralama": staticLastmod,
     "/depozitosuz-arac-kiralama": staticLastmod,

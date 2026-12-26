@@ -46,7 +46,9 @@
       {
         "icon": "truck",
         "title": "Double-Cab Pickups",
-        "text": "Carry the crew and the equipment together: a cabin with a second row of seats up front and a cargo bed behind. Suited to construction, maintenance and field work."
+        "text": "Carry the crew and the equipment together: a cabin with a second row of seats up front and a cargo bed behind. Suited to construction, maintenance and field work.",
+        "path": "/cift-kabin-kamyonet-kiralama",
+        "linkLabel": "Double-cab pickup rental"
       }
     ],
     "whyTitle": "Why Rentwin?",
@@ -459,5 +461,100 @@
     "ctaText": "Tell us your dates and the car you need, and we will get back to you with availability and the price.",
     "relatedLead": "For the daily and monthly prices of every model:",
     "relatedLabel": "Car Rental Prices"
+  },
+  "crewCab": {
+    "seoTitle": "Double-Cab Pickup Rental İzmir & Aliağa | Rentwin",
+    "seoDescription": "Double-cab pickup truck rental in İzmir and Aliağa: 7-seat Ford Transit with an open cargo bed, car licence. Clear daily and monthly prices, no deposit.",
+    "serviceType": "Double-cab pickup truck rental",
+    "pageTitle": "Double-Cab Pickup Rental",
+    "heading": "Double-Cab Pickup Truck Rental: İzmir and Aliağa",
+    "lead": "With seven seats and an open cargo bed, the Ford Transit Double Cab carries your crew and your load in one vehicle. You drive it yourself on a category B licence, by the day or by the month.",
+    "fleetTitle": "Double-Cab Transit and Panel Van Alternatives",
+    "fleetIntro": "We have more than one Transit Double Cab in the fleet. If your load needs a closed cargo area, look at the panel vans too. Prices are daily list prices excluding VAT; the monthly price is on each vehicle's page.",
+    "typesTitle": "What Is a Pickup Truck Good For?",
+    "types": [
+      {
+        "icon": "people",
+        "title": "Crew and Equipment Together",
+        "text": "Three people sit in the front and four in the back, with materials and equipment in the bed behind. Construction, maintenance and installation crews get to site in one vehicle."
+      },
+      {
+        "icon": "package",
+        "title": "Moving Goods for a Day",
+        "text": "Rent the truck for a single day to move furniture, appliances or materials. The bed is open, so come prepared to strap your load down and keep it dry."
+      },
+      {
+        "icon": "calendar",
+        "title": "Monthly, for the Length of a Project",
+        "text": "For work that lasts weeks or months, the monthly price is better value than the daily rate. If your crew is large, you can book several of the same model."
+      }
+    ],
+    "regionsTitle": "Where Do You Pick It Up?",
+    "regions": [
+      {
+        "title": "Aliağa",
+        "text": "Our main office is in Aliağa, on 356. Sokak in Atatürk Mahallesi. Pick the truck up here and bring it back to the same place when the job is done.",
+        "path": "/lokasyonlar/aliaga",
+        "linkLabel": "Aliağa office"
+      },
+      {
+        "title": "İzmir",
+        "text": "We have no office in central İzmir. Collect the vehicle from our Aliağa office, or ask for paid delivery at İzmir Adnan Menderes Airport.",
+        "path": "/lokasyonlar/izmir-havalimani",
+        "linkLabel": "İzmir Airport delivery"
+      },
+      {
+        "title": "Manisa",
+        "text": "Our Manisa office is in Yunusemre, in Muradiye Mahallesi. The vehicle is brought to this office to match your booking, and hand-over takes place in Manisa.",
+        "path": "/lokasyonlar/manisa",
+        "linkLabel": "Manisa office"
+      }
+    ],
+    "whyTitle": "Rental Conditions",
+    "why": [
+      "Minimum age 25, with a driving licence held for at least 3 years",
+      "No deposit, no hold on your card, no credit card required",
+      "Vehicles are rented without a driver",
+      "Maintained and insured vehicles",
+      "Invoices in your company's name; private customers welcome too",
+      "Mileage limit and excess fee stated clearly in the contract"
+    ],
+    "howTitle": "How to Rent",
+    "how": [
+      "Decide your dates and how many vehicles you need, and check availability on the vehicle page.",
+      "Book online. For several vehicles or a monthly rental, call us or ask for a quote.",
+      "Bring your ID and driving licence, sign the contract and collect the truck."
+    ],
+    "faqTitle": "Double-Cab Pickup Rental: Frequently Asked Questions",
+    "faq": [
+      {
+        "q": "Which licence do I need for the double-cab Transit?",
+        "a": "The Ford Transit Double Cab is driven on a category B licence. To rent it you must be at least 25 and have held your licence for at least 3 years."
+      },
+      {
+        "q": "How much does it cost to rent a pickup truck for a day?",
+        "a": "The current daily price is in the list on this page and the monthly price is on the vehicle's own page. Both exclude VAT. For jobs lasting a few weeks, compare the monthly price as well."
+      },
+      {
+        "q": "Can I rent the truck with a driver?",
+        "a": "No, we rent the trucks without a driver; you drive the vehicle yourself. We do not offer haulage, so loading and transport are up to you."
+      },
+      {
+        "q": "Can I rent it for one day to move furniture?",
+        "a": "Yes. Private customers can rent the truck by the day too. The bed is open, so we recommend strapping your load down and covering it if needed."
+      },
+      {
+        "q": "Do you have vehicles with a closed cargo area?",
+        "a": "The Transit Double Cabs have an open bed. If your load must travel in a closed space, you can rent one of our panel vans, such as the Fiorino, Doblo or Ducato."
+      },
+      {
+        "q": "Can we rent several double-cab pickups?",
+        "a": "Yes. We have more than one of the same model in the fleet. Send us the number of vehicles and your dates, and we will check availability and prepare a quote. For corporate rentals the invoice is issued to your company."
+      }
+    ],
+    "ctaTitle": "Need a pickup for your crew?",
+    "ctaText": "Tell us your dates, the number of vehicles and where you will be working, and we will get back to you with availability and a price.",
+    "relatedLead": "For panel vans and other commercial vehicles:",
+    "relatedLabel": "Commercial Vehicle Rental"
   }
 }

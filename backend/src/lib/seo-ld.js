@@ -21,6 +21,7 @@ const { SITE_URL, business, offices, slugify, localeFromPath, localizePath, stri
 const {
   getModelCopy,
   groupFleetByModel,
+  modelKey,
   prettyModelName,
   splitFleetByUse,
   summarizeFleetPrices,
@@ -1081,6 +1082,10 @@ const priceOrLast = (value) => (Number(value) > 0 ? Number(value) : Infinity);
 const byPrice = (field) => (a, b) =>
   priceOrLast(a[field]) - priceOrLast(b[field]) ||
   `${a.brand} ${a.model}`.localeCompare(`${b.brand} ${b.model}`, "tr");
+const isCrewCab = (m) => modelKey(m.brand, m.model).includes("CIFT KABIN");
+// The Isuzu NPR is filed as a van in the fleet, but it is an open truck.
+const isPanelVan = (m) =>
+  m.bodyTypes.includes("PANELVAN_MINIBUS") && !isCrewCab(m) && !modelKey(m.brand, m.model).includes("NPR");
 const LANDING_PAGES = {
   "/ticari-arac-kiralama": {
     key: "commercial",
@@ -1088,6 +1093,19 @@ const LANDING_PAGES = {
     relatedPath: "/uzun-donem-arac-kiralama",
     select: (models) =>
       models.filter((m) => m.bodyTypes.some((t) => COMMERCIAL_BODY_TYPES.includes(t))).sort(byPrice("dailyPrice")),
+  },
+  // The double-cab trucks first, then the panel vans for loads that need a
+  // closed cargo area; the "from" price is the truck's (priceOf).
+  "/cift-kabin-kamyonet-kiralama": {
+    key: "crewCab",
+    monthly: false,
+    relatedPath: "/ticari-arac-kiralama",
+    areaServed: ["Aliağa", "İzmir", "Manisa"],
+    priceOf: isCrewCab,
+    select: (models) => {
+      const priced = models.filter((m) => Number(m.dailyPrice) > 0).sort(byPrice("dailyPrice"));
+      return [...priced.filter(isCrewCab), ...priced.filter(isPanelVan)];
+    },
   },
   "/uzun-donem-arac-kiralama": {
     key: "longTerm",
@@ -1163,7 +1181,7 @@ const renderLandingBody = ({ page, canonicalPath, vehicles, priceRows = [] }, lo
   const card = CARD_COPY[locale];
   const prices = page.table
     ? priceRows.map((row) => row.daily?.min).filter(Boolean)
-    : vehicles.map((v) => landingPrice(page, v)).filter((p) => p > 0);
+    : vehicles.filter(page.priceOf || Boolean).map((v) => landingPrice(page, v)).filter((p) => p > 0);
   const from = prices.length
     ? shared[page.monthly ? "fromMonthly" : "fromDaily"].replace("{{price}}", formatTry(Math.min(...prices)))
     : null;
@@ -1193,7 +1211,12 @@ const renderLandingBody = ({ page, canonicalPath, vehicles, priceRows = [] }, lo
         : `<p>${htmlEsc(shared.fleetEmpty)}</p>`) +
     "</section>" +
     `<section><h2>${htmlEsc(copy.typesTitle)}</h2>` +
-    copy.types.map((t) => `<h3>${htmlEsc(t.title)}</h3><p>${htmlEsc(t.text)}</p>`).join("") +
+    copy.types
+      .map(
+        (t) =>
+          `<h3>${htmlEsc(t.title)}</h3><p>${htmlEsc(t.text)}</p>` + (t.path ? `<p>${link(t.path, t.linkLabel)}</p>` : "")
+      )
+      .join("") +
     "</section>" +
     (copy.regions && copy.regions.length
       ? `<section><h2>${htmlEsc(copy.regionsTitle)}</h2>` +
@@ -1705,6 +1728,7 @@ const FOOTER_LINKS = [
   ["/", "home"],
   ["/vehicles", "vehicles"],
   ["/ticari-arac-kiralama", "commercialRental"],
+  ["/cift-kabin-kamyonet-kiralama", "crewCabRental"],
   ["/uzun-donem-arac-kiralama", "longTermRental"],
   ["/kurumsal-arac-kiralama", "corporateRental"],
   ["/depozitosuz-arac-kiralama", "noDepositRental"],

@@ -99,6 +99,7 @@ const marketingRoutes = () => [
   { path: "contact", element: lazyRoute(<ContactPage />) },
   { path: "sss", element: lazyRoute(<FaqPage />) },
   { path: "ticari-arac-kiralama", element: lazyRoute(<LandingPage variant="commercial" />) },
+  { path: "cift-kabin-kamyonet-kiralama", element: lazyRoute(<LandingPage variant="crewCab" />) },
   { path: "uzun-donem-arac-kiralama", element: lazyRoute(<LandingPage variant="longTerm" />) },
   { path: "kurumsal-arac-kiralama", element: lazyRoute(<LandingPage variant="corporate" />) },
   { path: "depozitosuz-arac-kiralama", element: lazyRoute(<LandingPage variant="noDeposit" />) },

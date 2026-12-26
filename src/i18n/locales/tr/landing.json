@@ -46,7 +46,9 @@
       {
         "icon": "truck",
         "title": "Çift Kabin Kamyonet",
-        "text": "Ekibi ve ekipmanı aynı anda taşımak için: önde ikinci sıra koltuklu kabin, arkada yük kasası. Şantiye, bakım ve saha işleri için uygun."
+        "text": "Ekibi ve ekipmanı aynı anda taşımak için: önde ikinci sıra koltuklu kabin, arkada yük kasası. Şantiye, bakım ve saha işleri için uygun.",
+        "path": "/cift-kabin-kamyonet-kiralama",
+        "linkLabel": "Çift kabin kamyonet kiralama"
       }
     ],
     "whyTitle": "Neden Rentwin?",
@@ -459,5 +461,100 @@
     "ctaText": "Tarihlerinizi ve ihtiyacınız olan aracı iletin; müsaitliği ve fiyatı size bildirelim.",
     "relatedLead": "Bütün modellerin günlük ve aylık fiyatları için:",
     "relatedLabel": "Araç Kiralama Fiyatları"
+  },
+  "crewCab": {
+    "seoTitle": "Çift Kabin Kamyonet Kiralama İzmir, Aliağa | Rentwin",
+    "seoDescription": "İzmir ve Aliağa'da çift kabin kamyonet kiralama: 7 kişilik Ford Transit, açık kasa, B ehliyet. Günlük ve aylık fiyatlar açık, depozito yok.",
+    "serviceType": "Çift kabin kamyonet kiralama",
+    "pageTitle": "Çift Kabin Kamyonet Kiralama",
+    "heading": "Çift Kabin Kamyonet Kiralama: İzmir ve Aliağa",
+    "lead": "Ford Transit Çift Kabin, 7 kişilik kabini ve açık kasasıyla ekibi ve yükü tek araçta taşır. B sınıfı ehliyetle kendiniz kullanırsınız; günlük ya da aylık kiralayabilirsiniz.",
+    "fleetTitle": "Kiralık Çift Kabin Transit ve Panelvan Alternatifleri",
+    "fleetIntro": "Filomuzda birden fazla Transit Çift Kabin var. Yükünüz kapalı alanda taşınacaksa panelvanlara da bakın. Fiyatlar KDV hariç günlük liste fiyatıdır; aylık fiyat aracın sayfasında yazar.",
+    "typesTitle": "Kiralık Kamyonet Hangi İşler İçin Uygun?",
+    "types": [
+      {
+        "icon": "people",
+        "title": "Ekip ve Malzeme Birlikte",
+        "text": "Önde 3, arkada 4 kişi oturur; malzeme ve ekipman arkadaki kasada gider. Şantiye, bakım-onarım ve montaj ekipleri tek araçla sahaya çıkar."
+      },
+      {
+        "icon": "package",
+        "title": "Günlük Eşya ve Yük Taşıma",
+        "text": "Mobilya, beyaz eşya ya da malzeme taşımak için kamyoneti bir günlüğüne kiralayabilirsiniz. Kasanın üstü açıktır; yükünüzü bağlamak ve yağmurdan korumak için hazırlıklı gelin."
+      },
+      {
+        "icon": "calendar",
+        "title": "Proje Süresince Aylık",
+        "text": "Haftalar ya da aylar süren işlerde aylık fiyat, günlük tarifeye göre daha uygundur. Ekibiniz büyükse aynı modelden birden fazla araç ayırtabilirsiniz."
+      }
+    ],
+    "regionsTitle": "Kamyoneti Nereden Teslim Alırsınız?",
+    "regions": [
+      {
+        "title": "Aliağa",
+        "text": "Merkez ofisimiz Aliağa'da, Atatürk Mahallesi 356. Sokak'ta. Kamyoneti buradan teslim alır, iş bitince aynı yere bırakırsınız.",
+        "path": "/lokasyonlar/aliaga",
+        "linkLabel": "Aliağa ofisi"
+      },
+      {
+        "title": "İzmir",
+        "text": "İzmir merkezde ofisimiz yok. Aracı Aliağa ofisimizden alabilir ya da İzmir Adnan Menderes Havalimanı'nda ücretli teslim isteyebilirsiniz.",
+        "path": "/lokasyonlar/izmir-havalimani",
+        "linkLabel": "İzmir Havalimanı teslimi"
+      },
+      {
+        "title": "Manisa",
+        "text": "Manisa ofisimiz Yunusemre'de, Muradiye Mahallesi'nde. Araç, rezervasyonunuza göre bu ofise getirilir ve teslim Manisa'da yapılır.",
+        "path": "/lokasyonlar/manisa",
+        "linkLabel": "Manisa ofisi"
+      }
+    ],
+    "whyTitle": "Kiralama Şartları",
+    "why": [
+      "En az 25 yaş ve en az 3 yıllık sürücü belgesi",
+      "Depozito ve kart blokesi yok, kredi kartı şart değil",
+      "Araçlar şoförsüz kiralanır",
+      "Bakımlı ve sigortalı araçlar",
+      "Şirketlere ünvanına fatura; bireysel müşterilere de kiralama",
+      "Kilometre limiti ve aşım ücreti sözleşmede açıkça yazar"
+    ],
+    "howTitle": "Nasıl Kiralanır?",
+    "how": [
+      "Tarihlerinizi ve kaç araç gerektiğini belirleyin; araç sayfasından müsaitliği kontrol edin.",
+      "Online rezervasyon yapın. Birden fazla araç ya da aylık kiralama için bizi arayın veya teklif isteyin.",
+      "Kimliğiniz ve ehliyetinizle gelin, sözleşmeyi imzalayıp kamyoneti teslim alın."
+    ],
+    "faqTitle": "Çift Kabin Kamyonet Kiralama Hakkında Sık Sorulanlar",
+    "faq": [
+      {
+        "q": "Çift kabin Transit hangi ehliyetle kullanılır?",
+        "a": "Ford Transit Çift Kabin B sınıfı ehliyetle kullanılır. Kiralamak için en az 25 yaşında olmanız ve ehliyetinizin en az 3 yıllık olması gerekir."
+      },
+      {
+        "q": "Günlük kamyonet kiralama fiyatı ne kadar?",
+        "a": "Güncel günlük fiyat bu sayfadaki listede, aylık fiyat aracın kendi sayfasında yazar. İkisi de KDV hariçtir. Birkaç hafta sürecek işlerde aylık fiyatı da karşılaştırın."
+      },
+      {
+        "q": "Kamyoneti şoförlü kiralayabilir miyim?",
+        "a": "Hayır, kamyonetleri şoförsüz kiralıyoruz; aracı siz kullanırsınız. Nakliye hizmeti vermiyoruz, yükleme ve taşıma size aittir."
+      },
+      {
+        "q": "Ev eşyası taşımak için bir günlüğüne kiralayabilir miyim?",
+        "a": "Evet. Bireysel müşteriler de kamyoneti günlük kiralayabilir. Kasanın üstü açık olduğu için eşyanızı bağlamanızı ve gerekirse örtmenizi öneririz."
+      },
+      {
+        "q": "Kapalı kasalı aracınız var mı?",
+        "a": "Transit Çift Kabin'lerin kasası açıktır. Yükünüzün kapalı alanda taşınması gerekiyorsa Fiorino, Doblo ya da Ducato gibi panelvanlarımızı kiralayabilirsiniz."
+      },
+      {
+        "q": "Birden fazla çift kabin kamyonet kiralayabilir miyiz?",
+        "a": "Evet. Filomuzda aynı modelden birden fazla araç var. Araç sayısını ve tarihleri iletin, müsaitliği kontrol edip teklif hazırlayalım. Kurumsal kiralamalarda fatura şirket ünvanınıza düzenlenir."
+      }
+    ],
+    "ctaTitle": "Ekibiniz için kamyonet mi lazım?",
+    "ctaText": "Tarihleri, araç sayısını ve çalışacağınız yeri iletin; müsaitliği ve fiyatı size bildirelim.",
+    "relatedLead": "Panelvan ve diğer ticari araçlar için:",
+    "relatedLabel": "Ticari Araç Kiralama"
   }
 }

@@ -20,7 +20,7 @@ import { usePageMeta, SITE_URL } from "../../../hooks/use-page-meta";
 import { useLocale } from "../../../hooks/use-locale";
 import { localizePath } from "../../../i18n/locale-routing";
 import { breadcrumbLd, faqLd, itemListLd, serviceLd } from "../../../utils/seo";
-import { groupFleetByModel, summarizeFleetPrices } from "../../../utils/vehicle-model";
+import { groupFleetByModel, modelKey, summarizeFleetPrices } from "../../../utils/vehicle-model";
 import { services } from "../../../services";
 import { constants } from "../../../constants";
 import "./style.scss";
@@ -51,6 +51,10 @@ const priceOrLast = (value) => (Number(value) > 0 ? Number(value) : Infinity);
 const byPrice = (field) => (a, b) =>
   priceOrLast(a[field]) - priceOrLast(b[field]) ||
   `${a.brand} ${a.model}`.localeCompare(`${b.brand} ${b.model}`, "tr");
+const isCrewCab = (m) => modelKey(m.brand, m.model).includes("CIFT KABIN");
+// The Isuzu NPR is filed as a van in the fleet, but it is an open truck.
+const isPanelVan = (m) =>
+  m.bodyTypes.includes("PANELVAN_MINIBUS") && !isCrewCab(m) && !modelKey(m.brand, m.model).includes("NPR");
 const VARIANTS = {
   commercial: {
     path: routes.commercialRental,
@@ -58,6 +62,20 @@ const VARIANTS = {
     monthly: false,
     select: (models) =>
       models.filter((m) => m.bodyTypes.some((t) => COMMERCIAL_BODY_TYPES.includes(t))).sort(byPrice("dailyPrice")),
+  },
+  // /cift-kabin-kamyonet-kiralama: the double-cab trucks first, then the panel
+  // vans for loads that need a closed cargo area; the "from" price is the
+  // truck's (priceOf).
+  crewCab: {
+    path: routes.crewCabRental,
+    relatedPath: routes.commercialRental,
+    monthly: false,
+    areaServed: ["Aliağa", "İzmir", "Manisa"],
+    priceOf: isCrewCab,
+    select: (models) => {
+      const priced = models.filter((m) => Number(m.dailyPrice) > 0).sort(byPrice("dailyPrice"));
+      return [...priced.filter(isCrewCab), ...priced.filter(isPanelVan)];
+    },
   },
   longTerm: {
     path: routes.longTermRental,
@@ -146,7 +164,10 @@ const LandingPage = ({ variant }) => {
   const fromPrice = useMemo(() => {
     const prices = config.table
       ? priceRows.map((row) => row.daily?.min).filter(Boolean)
-      : vehicles.map((v) => Number(config.monthly ? v.monthlyPrice : v.dailyPrice)).filter((price) => price > 0);
+      : vehicles
+          .filter(config.priceOf || Boolean)
+          .map((v) => Number(config.monthly ? v.monthlyPrice : v.dailyPrice))
+          .filter((price) => price > 0);
     return prices.length ? Math.min(...prices) : null;
   }, [vehicles, priceRows, config]);
 
@@ -277,6 +298,11 @@ const LandingPage = ({ variant }) => {
                 <span className="landing__type-icon">{TYPE_ICONS[type.icon]}</span>
                 <h3>{type.title}</h3>
                 <p>{type.text}</p>
+                {type.path && (
+                  <AppLink to={type.path} className="landing__region-link">
+                    {type.linkLabel} <BsArrowRight aria-hidden="true" />
+                  </AppLink>
+                )}
               </article>
             ))}
           </div>

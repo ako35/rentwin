@@ -16,6 +16,7 @@
 - [Araçlar](https://rentwin.com.tr/vehicles): filodaki modeller, model başına bir sayfa
 - [Araç kiralama fiyatları](https://rentwin.com.tr/arac-kiralama-fiyatlari): tüm modellerin güncel günlük ve aylık fiyatları
 - [Ticari araç kiralama](https://rentwin.com.tr/ticari-arac-kiralama): panelvan ve çift kabin kamyonet
+- [Çift kabin kamyonet kiralama](https://rentwin.com.tr/cift-kabin-kamyonet-kiralama): 7 kişilik, açık kasalı Ford Transit; günlük ve aylık, şoförsüz
 - [Uzun dönem araç kiralama](https://rentwin.com.tr/uzun-donem-arac-kiralama): aylık kiralama, şirketler için
 - [Kurumsal araç kiralama](https://rentwin.com.tr/kurumsal-arac-kiralama): İzmir, Aliağa ve Manisa'daki şirketlere aylık binek ve ticari araç; şirkete fatura, ikame araç, araç değişimi
 - [Depozitosuz araç kiralama](https://rentwin.com.tr/depozitosuz-arac-kiralama): depozito ve kart blokesi yok, kredi kartı şart değil

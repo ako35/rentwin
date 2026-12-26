@@ -669,7 +669,7 @@ test("location pages use the words people search with, not only 'araç kiralama'
 test("search descriptions stay short enough for Google to show in full", () => {
   const pages = [
     ["/"], ["/vehicles"], ["/arac-kiralama-fiyatlari"], ["/ticari-arac-kiralama"],
-    ["/uzun-donem-arac-kiralama"], ["/kurumsal-arac-kiralama"], ["/depozitosuz-arac-kiralama"],
+    ["/cift-kabin-kamyonet-kiralama"], ["/uzun-donem-arac-kiralama"], ["/kurumsal-arac-kiralama"], ["/depozitosuz-arac-kiralama"],
     ["/sss"], ["/about"], ["/contact"], ["/kampanyalar"], ["/lokasyonlar"],
     ...["aliaga", "manisa", "izmir-havalimani", "bursa", "foca", "candarli"].map((slug) => [
       `/lokasyonlar/${slug}`,
@@ -683,4 +683,23 @@ test("search descriptions stay short enough for Google to show in full", () => {
       assert.ok(description.length <= 160, `${url}: ${description.length} characters`);
     }
   }
+});
+
+test("/cift-kabin-kamyonet-kiralama leads with the double cab, offers panel vans and leaves other trucks out", () => {
+  const fleet = [
+    { id: "v1", brand: "FİAT", model: "FİORİNO", bodyType: "PANELVAN_MINIBUS", dailyPrice: 2750, monthlyPrice: 40000, createdAt: "2026-09-02" },
+    { id: "k1", brand: "FORD", model: "TRANSİT ÇİFT KABİN", bodyType: "KAMYONET", dailyPrice: 4500, monthlyPrice: 80000, createdAt: "2026-09-02" },
+    { id: "k2", brand: "İSUZU", model: "NPR3D", bodyType: "PANELVAN_MINIBUS", dailyPrice: 9000, monthlyPrice: 110000, createdAt: "2026-09-02" },
+    { id: "b1", brand: "FİAT", model: "EGEA", bodyType: "BINEK", dailyPrice: 2500, monthlyPrice: 47500, createdAt: "2026-09-02" },
+  ];
+  const { bodyHtml, canonical } = buildHead({ path: "/cift-kabin-kamyonet-kiralama", fleet });
+  assert.equal(canonical, `${SITE_URL}/cift-kabin-kamyonet-kiralama`);
+  assert.ok(bodyHtml.indexOf("TRANSİT ÇİFT KABİN</a>") < bodyHtml.indexOf("FİORİNO</a>"));
+  assert.doesNotMatch(bodyHtml, /NPR3D|EGEA/);
+  // The "from" price is the truck's, not the cheaper van's.
+  assert.match(bodyHtml, /Günlük 4\.500 TL/);
+  assert.doesNotMatch(bodyHtml, /7\/24|24 saat|gece/i);
+  // The commercial page links here from its double-cab card.
+  assert.ok(buildHead({ path: "/ticari-arac-kiralama", fleet }).bodyHtml.includes(`href="${SITE_URL}/cift-kabin-kamyonet-kiralama"`));
+  assert.match(buildHead({ path: "/en/cift-kabin-kamyonet-kiralama", fleet }).bodyHtml, /<h1>Double-Cab Pickup Truck Rental/);
 });

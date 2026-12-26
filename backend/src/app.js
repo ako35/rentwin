@@ -163,6 +163,8 @@ app.get(
     "/en/sss",
     "/ticari-arac-kiralama",
     "/en/ticari-arac-kiralama",
+    "/cift-kabin-kamyonet-kiralama",
+    "/en/cift-kabin-kamyonet-kiralama",
     "/uzun-donem-arac-kiralama",
     "/en/uzun-donem-arac-kiralama",
     "/kurumsal-arac-kiralama",
