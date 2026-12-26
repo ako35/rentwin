@@ -665,3 +665,22 @@ test("location pages use the words people search with, not only 'araç kiralama'
   for (const term of common.slice(1, 3)) assert.match(body("/lokasyonlar/manisa", "Manisa"), term);
   assert.match(body("/en/lokasyonlar/bursa", "Bursa"), /car hire/i);
 });
+
+test("search descriptions stay short enough for Google to show in full", () => {
+  const pages = [
+    ["/"], ["/vehicles"], ["/arac-kiralama-fiyatlari"], ["/ticari-arac-kiralama"],
+    ["/uzun-donem-arac-kiralama"], ["/kurumsal-arac-kiralama"], ["/depozitosuz-arac-kiralama"],
+    ["/sss"], ["/about"], ["/contact"], ["/kampanyalar"], ["/lokasyonlar"],
+    ...["aliaga", "manisa", "izmir-havalimani", "bursa", "foca", "candarli"].map((slug) => [
+      `/lokasyonlar/${slug}`,
+      { slug, locationName: slug },
+    ]),
+  ];
+  for (const [path, extra] of pages) {
+    for (const url of [path, path === "/" ? "/en" : `/en${path}`]) {
+      const { description } = buildHead({ path: url, fleet: [], ...extra });
+      assert.ok(description, `${url} has a description`);
+      assert.ok(description.length <= 160, `${url}: ${description.length} characters`);
+    }
+  }
+});

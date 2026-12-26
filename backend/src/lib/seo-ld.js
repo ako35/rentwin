@@ -1275,7 +1275,7 @@ const STATIC_META = {
     "/vehicles": {
       title: "Kiralık Araçlar: Binek, Panelvan ve Kamyonet | Rentwin",
       description:
-        "Rentwin filosundaki kiralık araçlar: Egea, Clio ve Octavia gibi binek araçlar, Fiorino, Doblo ve Ducato panelvanlar, çift kabin kamyonet. Müsaitliği görün, online rezervasyon yapın.",
+        "Rentwin'in kiralık araçları: Egea, Clio ve Octavia gibi binek araçlar, Fiorino, Doblo ve Ducato panelvanlar, çift kabin kamyonet. Online rezervasyon yapın.",
       jsonLd: (locale) => [breadcrumbLd([{ name: NAV.tr.home, path: "/" }, { name: "Araçlarımız" }], locale)],
     },
     "/lokasyonlar": {
@@ -1352,7 +1352,7 @@ const STATIC_META = {
     "/vehicles": {
       title: "Rental Fleet: Cars, Panel Vans and Pickups | Rentwin",
       description:
-        "The vehicles in Rentwin's rental fleet: cars such as the Egea, Clio and Octavia, Fiorino, Doblo and Ducato panel vans, and a double-cab pickup. Check availability and book online.",
+        "Rentwin's rental vehicles: cars such as the Egea, Clio and Octavia, Fiorino, Doblo and Ducato panel vans, and a double-cab pickup. Book online.",
       jsonLd: (locale) => [breadcrumbLd([{ name: NAV.en.home, path: "/" }, { name: "Our Vehicles" }], locale)],
     },
     "/lokasyonlar": {

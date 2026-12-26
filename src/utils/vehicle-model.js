@@ -155,7 +155,7 @@ export const vehicleSeoText = ({ brand, model, variants = {}, dailyPrice, monthl
   const prices = [daily && `günlük ${tl(daily)} TL'den`, monthly && `aylık ${tl(monthly)} TL'den`].filter(Boolean).join(", ");
   return {
     title: daily ? `${name} Kiralama Aliağa | ${tl(daily)} TL+KDV/gün – Rentwin` : `${name} Kiralama Aliağa | Rentwin`,
-    description: `${name} kiralama Aliağa'da${spec ? `: ${spec}` : ""}.${prices ? ` ${prices.charAt(0).toLocaleUpperCase("tr")}${prices.slice(1)} (KDV hariç).` : ""} Depozito yok, havalimanı teslimi, online rezervasyon.`,
+    description: `${name} kiralama Aliağa'da${spec ? `: ${spec}` : ""}.${prices ? ` ${prices.charAt(0).toLocaleUpperCase("tr")}${prices.slice(1)} (KDV hariç).` : ""} Depozito yok, havalimanı teslimi.`,
   };
 };
 
