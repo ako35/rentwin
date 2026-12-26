@@ -611,3 +611,17 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 - Yeni test: sabit sayfalarda ve lokasyonlarda açıklama 160 karakteri geçemez.
 
 Sayfa açıklaması sıralamayı doğrudan etkilemez; sonuçta görünen metni, dolayısıyla tıklamayı etkiler.
+
+## 26 Aralık 2026: çift kabin kamyonet sayfası
+
+**Neden:** Transit Çift Kabin filonun en kalabalık modeli (45 aracın 14’ü), ama "çift kabin kamyonet kiralama" için ayrı sayfa yoktu. Search Console’da bu konudan 3 ayda yalnızca 7 gösterim vardı. Google ise "kiralık çift kabin transit", "çift kabin transit kiralama", "günlük kamyonet kiralama izmir", "şoförsüz kiralık kamyonet izmir" aramalarını öneriyor.
+
+**Yapılan (9fceebe):** `/cift-kabin-kamyonet-kiralama` ve `/en/cift-kabin-kamyonet-kiralama`.
+- Landing bileşeninin yeni varyantı (`crewCab`): önce Transit Çift Kabin, sonra kapalı alan isteyenler için panelvanlar. "Başlayan fiyat" yalnızca Transit’ten hesaplanır (`priceOf`).
+- Isuzu NPR bilerek listede yok: sahibi satacak (26 Aralık). Sistemde "panelvan" olarak kayıtlı, bu yüzden kodda adıyla dışarıda bırakıldı.
+- Bağlantılar: her sayfanın alt menüsü, ticari sayfadaki "Çift Kabin Kamyonet" kartı, ticari araç yazısı.
+- Sahibinin teyit ettiği bilgiler: şoförsüz kiralanır, bireysel müşteri bir günlüğüne eşya taşımak için kiralayabilir, kasa açık, 7 kişi (3 + 4), B sınıfı ehliyet.
+
+**Aynı gün fiyat:** Transit günlük 9.000 TL’den 4.500 TL’ye indi, aylıklar aynı kaldı; Taliant günlük 5.000 TL’den 3.000 TL’ye indi. Ticari araç yazısındaki Transit fiyatı ve 30 günlük hesap da güncellendi.
+
+**Ölçüm:** 25 Ocak’ta bu sayfanın gösterimleri ve "çift kabin / kamyonet / transit" aramaları.
