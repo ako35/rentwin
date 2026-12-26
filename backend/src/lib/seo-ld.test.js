@@ -149,7 +149,7 @@ test("crawler Manisa page lists cars and commercial vehicles with their lowest d
     { id: "courier-1", brand: "FORD", model: "COURİER", bodyType: "PANELVAN_MINIBUS", dailyPrice: null, createdAt: at(5) },
   ];
   const tr = buildHead({ path: "/lokasyonlar/manisa", locationName: "Manisa", slug: "manisa", fleet }).bodyHtml;
-  assert.ok(tr.includes("Manisa&#39;ya getirebileceğimiz araçlar ve fiyatlar") || tr.includes("Manisa'ya getirebileceğimiz araçlar ve fiyatlar"));
+  assert.ok(tr.includes("Manisa&#39;ya getirebileceğimiz kiralık araçlar ve fiyatlar") || tr.includes("Manisa'ya getirebileceğimiz kiralık araçlar ve fiyatlar"));
   assert.ok(tr.includes("Manisa rent a car"));
   // Egea is a car at its cheapest unit's price, linked to its canonical unit.
   assert.match(tr, /<h3>Binek araçlar<\/h3><ul><li><a href="[^"]*\/vehicles\/egea-1">Fiat Egea<\/a> günlük 2\.500 TL \+ KDV/);
@@ -650,4 +650,18 @@ test("a blog post ends with links to the other posts, on their TR URLs", () => {
   const en = buildHead({ path: "/en/blog/a", post }).bodyHtml;
   assert.match(en, /<h2>More posts<\/h2><ul><li><a href="https:\/\/rentwin\.com\.tr\/blog\/b">/);
   assert.doesNotMatch(buildHead({ path: "/blog/a", post: { ...post, otherPosts: [] } }).bodyHtml, /Diğer yazılar/);
+});
+
+test("location pages use the words people search with, not only 'araç kiralama'", () => {
+  const body = (path, locationName) =>
+    buildHead({ path, locationName, slug: path.split("/").pop(), fleet: [] }).bodyHtml;
+  const common = [/rent a car/i, /oto kiralama/i, /araba kiralama/i, /kiralık ara/i];
+  const airport = body("/lokasyonlar/izmir-havalimani", "İzmir Havalimanı");
+  // Checked without a fleet: the words must be in the copy, not only in the price list heading.
+  for (const term of [...common, /havaalan/i]) assert.match(airport, term);
+  for (const term of common.slice(0, 3)) {
+    assert.match(body("/lokasyonlar/bursa", "Bursa"), term);
+  }
+  for (const term of common.slice(1, 3)) assert.match(body("/lokasyonlar/manisa", "Manisa"), term);
+  assert.match(body("/en/lokasyonlar/bursa", "Bursa"), /car hire/i);
 });

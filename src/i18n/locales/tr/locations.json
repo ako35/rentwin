@@ -157,7 +157,7 @@
       "izmir-havalimani": {
         "title": "Adnan Menderes Havalimanı'nda araç teslimi",
         "lead": "İzmir'e uçakla geliyorsanız aracınızı İzmir Adnan Menderes Havalimanı'nda teslim alın. Havalimanı teslimini ve karşılamayı rezervasyon sırasında talep edersiniz; inişten sonra aracınızla doğrudan Aliağa'ya, İzmir merkezine ya da tatil yerinize yola çıkarsınız.",
-        "fleetTitle": "İzmir Havalimanı'nda teslim alabileceğiniz araçlar ve fiyatlar",
+        "fleetTitle": "İzmir Havalimanı'nda teslim alabileceğiniz kiralık araçlar ve fiyatlar",
         "fleetIntro": "İzmir Havalimanı araç kiralama fiyatlarımız araca göre değişir. Listedeki her aracı rezervasyonunuza göre havalimanına getiriyoruz. Fiyatlar KDV hariç günlük liste fiyatıdır; havalimanı teslim ücreti ayrıca bildirilir, aylık kiralama fiyatları fiyat listesindedir.",
         "why": [
           "İç hatlar ve dış hatlar terminalinde araç teslimi ve karşılama",
@@ -173,7 +173,7 @@
           "İnişten sonra kimlik ve ehliyetinizle aracınızı havalimanında teslim alın; depozito talep edilmez."
         ],
         "paragraphs": [
-          "Rentwin'in ofisi Aliağa'dadır; İzmir Adnan Menderes Havalimanı'na araç teslimi ve karşılama hizmetini rezervasyonla veriyoruz. Havalimanı ile Aliağa arası yaklaşık 85 km'dir ve trafiğe bağlı olarak araçla 1 saat civarı sürer.",
+          "Rentwin, ofisi Aliağa'da olan bir rent a car firmasıdır; İzmir havaalanına, yani Adnan Menderes Havalimanı'na araç teslimi ve karşılama hizmetini rezervasyonla veriyoruz. Havalimanı ile Aliağa arası yaklaşık 85 km'dir ve trafiğe bağlı olarak araçla 1 saat civarı sürer.",
           "Aracınızı uçuşunuza göre iç hatlar ya da dış hatlar terminalinde teslim ediyoruz; dönüşte de aracı havalimanında bırakıp uçağınıza geçebilirsiniz. Havalimanı teslimi ücretlidir, ücret rezervasyon teyidinde bildirilir.",
           "STAR Rafineri, Petkim ya da Aliağa limanındaki işler için gelenler, Foça ve Çandarlı'ya tatile gidenler aracını havalimanında teslim alıp doğrudan yola çıkabilir. Bölgede haftalarca çalışacaksanız aylık kiralama, günlük tarifeye göre belirgin şekilde daha avantajlıdır."
         ],
@@ -188,11 +188,11 @@
             "a": "İkisinde de. Aracınızı uçuşunuza göre İzmir Adnan Menderes Havalimanı'nın iç hatlar ya da dış hatlar terminalinde teslim ediyoruz. Rezervasyonda uçuş bilgilerinizi iletmeniz yeterli."
           },
           {
-            "q": "Aracı dönüşte havalimanında bırakabilir miyim?",
+            "q": "Kiralık arabayı dönüşte havalimanında bırakabilir miyim?",
             "a": "Evet. Dönüş uçuşunuzdan önce aracı havalimanında teslim alıyoruz. İade saatini uçuşunuza göre rezervasyonda belirtin."
           },
           {
-            "q": "Havalimanında aynı gün araç kiralayabilir miyim?",
+            "q": "İzmir havaalanında aynı gün araba kiralayabilir miyim?",
             "a": "Evet, araç müsaitse aynı gün havalimanı teslimi yapabiliyoruz. Aynı gün için 0507 350 31 35 ya da 0552 961 50 50 numarasını arayabilir ya da WhatsApp'tan yazabilirsiniz."
           },
           {
@@ -204,7 +204,7 @@
             "a": "Havalimanında teslim alırken geçerli sürücü belgenizi ve T.C. kimlik kartınızı (yabancı uyruklular için pasaport) yanınızda bulundurun; kredi kartı şart değildir. Kiralama için en az 25 yaş ve en az 3 yıllık ehliyet şartı aranır; depozito alınmaz."
           },
           {
-            "q": "İzmir Havalimanı'nda depozitosuz araç kiralama yapıyor musunuz?",
+            "q": "İzmir Havalimanı'nda depozitosuz oto kiralama yapıyor musunuz?",
             "a": "Evet. Depozito talep etmiyoruz; kimliğiniz ve ehliyetiniz yeterli, kredi kartı şart değil."
           },
           {
@@ -212,7 +212,7 @@
             "a": "İzmir Adnan Menderes Havalimanı ile Aliağa arası yaklaşık 85 km'dir; trafiğe bağlı olarak araçla 1 saat civarı sürer."
           },
           {
-            "q": "Havalimanı araç kiralama fiyatları ne kadar?",
+            "q": "İzmir Havalimanı araba kiralama fiyatları ne kadar?",
             "a": "Fiyatlar araca göre değişir ve KDV hariçtir. Tüm araçların güncel günlük ve aylık fiyatlarını Araç Kiralama Fiyatları sayfamızda karşılaştırabilirsiniz."
           },
           {
@@ -252,13 +252,13 @@
         "title": "Bursa'da aylık ve uzun dönem araç kiralama",
         "lead": "Bursa'da aylık ve uzun dönem araç kiralıyoruz; aracınızı Bursa'da sizinle belirlenen adrese teslim ediyoruz. Daha kısa süreli kiralamalarda araçlarımızı Aliağa ve Manisa ofislerimizden ya da İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz.",
         "fleetPeriod": "monthly",
-        "fleetTitle": "Bursa'da aylık kiralayabileceğiniz araçlar ve fiyatlar",
+        "fleetTitle": "Bursa'da aylık kiralık araçlar ve fiyatlar",
         "fleetIntro": "Bursa'da aylık araç kiralama fiyatlarımız araca göre değişir. Fiyatlar KDV hariç aylık liste fiyatıdır; aracın kiralama tarihlerinizde müsait olup olmadığını ekibimizle teyit edin.",
         "why": [
           "Aylık ve uzun dönem kiralamalarda araç, Bursa'da sizinle belirlenen adrese teslim edilir",
           "Binek araçlardan panelvan ve çift kabin kamyonete kadar seçenekler",
           "Depozito yok; kimlik ve ehliyet yeterli, kredi kartı şart değil",
-          "Şirketlere kurumsal fatura ve birden fazla araçla toplu kiralama",
+          "Şirketlere kurumsal fatura ve birden fazla araçla toplu oto kiralama",
           "Her aracın aylık fiyatı açıkça yazılı (KDV hariç)"
         ],
         "how": [
@@ -267,7 +267,7 @@
           "Araç belirlenen adrese getirildiğinde kimlik ve ehliyetinizle teslim alın; depozito talep edilmez."
         ],
         "paragraphs": [
-          "Rentwin'in Bursa'da ofisi yok; ofislerimiz Aliağa'da ve Manisa Yunusemre'de. Bursa'daki aylık ve uzun dönem kiralamalarda aracı biz getiriyoruz: teslimat adresini ve saatini önceden birlikte belirliyoruz.",
+          "Rentwin, Aliağa'da ve Manisa Yunusemre'de ofisi olan bir rent a car firmasıdır; Bursa'da ofisimiz yok. Bursa'daki aylık ve uzun dönem kiralamalarda aracı biz getiriyoruz: teslimat adresini ve saatini önceden birlikte belirliyoruz.",
           "Bursa'da proje ya da saha işi yürüten şirketler birden fazla aracı tek seferde kiralayabilir. Haftalarca sürecek işlerde aylık kiralama, aynı aracı günlük tarifeyle kiralamaya göre belirgin şekilde daha avantajlıdır."
         ],
         "faqTitle": "Bursa'da araç kiralama: sık sorulan sorular",
@@ -277,7 +277,7 @@
             "a": "Aylık ve uzun dönem kiralamalarda araç, Bursa'da sizinle belirlenen adrese teslim edilir. Teslimat adresini ve saatini rezervasyon sırasında birlikte netleştiriyoruz."
           },
           {
-            "q": "Bursa'da günlük araç kiralayabilir miyim?",
+            "q": "Bursa'da günlük araba kiralayabilir miyim?",
             "a": "Bursa'daki adrese teslim yalnızca aylık ve uzun dönem kiralamalar içindir. Günlük kiralamalarda aracınızı Aliağa ya da Manisa ofisimizden veya İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz."
           },
           {
@@ -289,7 +289,7 @@
             "a": "Evet. Araç tipini, adedini, süreyi ve kullanılacak yeri iletin; müsaitliği kontrol edip teklif hazırlayalım. Fatura şirket ünvanınıza düzenlenir."
           },
           {
-            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "q": "Bursa'da araba kiralamak için neler gerekiyor, depozito alıyor musunuz?",
             "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
@@ -314,7 +314,7 @@
         ]
       },
       "manisa": {
-        "fleetTitle": "Manisa'ya getirebileceğimiz araçlar ve fiyatlar",
+        "fleetTitle": "Manisa'ya getirebileceğimiz kiralık araçlar ve fiyatlar",
         "fleetIntro": "Manisa rent a car fiyatlarımız araca göre değişir. Listedeki her aracı rezervasyonunuza göre Manisa ofisine getiriyoruz. Fiyatlar KDV hariç günlük liste fiyatıdır; aylık kiralama fiyatları fiyat listesinde.",
         "title": "Manisa'da araç kiralama hakkında",
         "lead": "Rentwin'in Manisa ofisi Yunusemre'de, Muradiye Mahallesi'nde. Araçlarımızı çoğunlukla rezervasyonunuza göre ofise getiriyoruz; aracınızı seçtiğiniz gün ve saatte Manisa ofisimizden teslim alırsınız.",
@@ -323,7 +323,7 @@
           "Haftanın 7 günü, 24 saat açığız; telefon ve WhatsApp: 0507 350 31 35 · 0552 961 50 50",
           "Seçtiğiniz araç rezervasyonunuza göre Manisa ofisine getirilir",
           "Manisa OSB'deki işler için binek araçların yanında hafif ticari, panelvan ve çift kabin seçenekleri",
-          "Kısa süreli kiralamanın yanında aylık kiralama seçenekleri"
+          "Günlük oto kiralamanın yanında aylık kiralama seçenekleri"
         ],
         "how": [
           "Alış–bırakış tarih ve saatlerinizi seçin, alış yeri olarak Manisa'yı belirleyin.",
@@ -345,7 +345,7 @@
             "a": "Manisa'daki teslim noktamız Muradiye'deki ofisimizdir; ilçelerden gelen müşterilerimiz de aracını Muradiye Mah. 89 Sk. Tevfik Çiftçi No: 27A, Yunusemre adresindeki ofisten teslim alır."
           },
           {
-            "q": "Manisa'da aynı gün araç kiralayabilir miyim?",
+            "q": "Manisa'da aynı gün araba kiralayabilir miyim?",
             "a": "Araçlar çoğunlukla rezervasyona göre Manisa ofisine getirildiği için önceden rezervasyon yapmanızı öneririz. Aynı gün araç için 0507 350 31 35 ya da 0552 961 50 50 numarasını arayın veya WhatsApp'tan yazın; müsaitliğe göre yardımcı oluruz."
           },
           {
@@ -365,7 +365,7 @@
             "a": "Evet. Aracı Manisa'da teslim alıp farklı bir noktada, örneğin Aliağa ofisimizde ya da İzmir Adnan Menderes Havalimanı'nda bırakmak mümkündür; bu durumda sözleşmeye tek yön ücreti eklenir. Bırakmak istediğiniz yeri rezervasyonda belirtin."
           },
           {
-            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "q": "Manisa'da araba kiralamak için neler gerekiyor, depozito alıyor musunuz?",
             "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
@@ -434,7 +434,7 @@
             "a": "Evet. Süre dolmadan haber verin; aracın ilgili tarihlerde müsait olmasına bağlı olarak kiralamanızı uzatalım. Toplam süre 24 aya kadar çıkabilir."
           },
           {
-            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "q": "Foça'da araba kiralamak için neler gerekiyor, depozito alıyor musunuz?",
             "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
@@ -500,7 +500,7 @@
             "a": "Evet. Süre dolmadan haber verin; aracın ilgili tarihlerde müsait olmasına bağlı olarak kiralamanızı uzatalım. Toplam süre 24 aya kadar çıkabilir."
           },
           {
-            "q": "Kiralamak için neler gerekiyor, depozito alıyor musunuz?",
+            "q": "Çandarlı'da araba kiralamak için neler gerekiyor, depozito alıyor musunuz?",
             "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Geçerli sürücü belgesi ve T.C. kimlik kartı (yabancı uyruklular için pasaport) yeterlidir; kredi kartı şart değildir. Depozito talep etmiyoruz."
           }
         ],
