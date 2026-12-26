@@ -727,7 +727,8 @@ Sahibi: "Her şeyi senin kontrol edip senin yapmanı istiyorum."
   2. Haftada 3 çekim (§13 çekim kartı).
   3. Günün listesine onay.
   4. Uygulamadan yapılabilenler: biyografi bağlantısı ve öne çıkan hikâyeler.
-- **Zamanlanmış görev:** `rentwin-instagram-yonetim`, Pzt–Cmt 11:00. 2 Aralık'ta sahibi izin verdikten sonra kuruldu; ilk çalışma 3 Aralık. Görev metninin kopyası `C:\workspace\rentwin-sosyal-medya\gorevler\instagram-gunluk.md`. Sahibi araya "Instagram turu" derse aynı adımlar o an yapılır.
+- **27 Aralık 2026'dan itibaren geçerli görev:** `rentwin-sosyal-medya-ajani`, Sal/Per/Cmt 09:00 (yayın kontrolü, rakamlar, Reels taslağı, yanıt taslakları; Cumartesi haftalık rapor). Kılavuzu ve durum notu `C:\workspace\rentwin-sosyal-medya\ajan\`. Her yayın yine sahibinin onayıyla çıkar. Aşağıdaki eski görev artık kurulu değil.
+- **Eski görev:** `rentwin-instagram-yonetim`, Pzt–Cmt 11:00. 2 Aralık'ta sahibi izin verdikten sonra kuruldu; ilk çalışma 3 Aralık. Görev metninin kopyası `C:\workspace\rentwin-sosyal-medya\gorevler\instagram-gunluk.md`. Sahibi araya "Instagram turu" derse aynı adımlar o an yapılır.
 
 **Günlük sayılar**
 
