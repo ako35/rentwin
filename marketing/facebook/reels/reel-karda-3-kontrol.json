@@ -1,0 +1,23 @@
+{
+  "output": "C:/temp/rentwin-cekimler/2027-01-04/reel-kis-taslak.mp4",
+  "fps": 30,
+  "cover": { "at": 1.0, "output": "C:/temp/rentwin-cekimler/2027-01-04/reel-kis-kapak.jpg" },
+  "segments": [
+    { "src": "C:/temp/rentwin-cekimler/2027-01-04/k1.mp4", "from": 0, "to": 2.3, "layout": "crop",
+      "texts": [{ "text": "Karda yola çıkmadan\n3 kontrol", "from": 0, "to": 2.3, "pos": "top", "size": 72, "accent": "3 kontrol" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-04/k2.mp4", "from": 0, "to": 2.15, "layout": "crop",
+      "texts": [{ "text": "1. Cam ve kaputtaki\nkarı temizleyin", "from": 0, "to": 2.15, "pos": "top", "size": 68, "accent": "karı temizleyin" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-04/k3.mp4", "from": 0, "to": 1.9, "layout": "crop",
+      "texts": [{ "text": "2. Farlardaki\nkarı silin", "from": 0, "to": 1.9, "pos": "top", "size": 72, "accent": "karı silin" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-04/k4.mp4", "from": 0, "to": 2.0, "layout": "crop",
+      "texts": [{ "text": "3. Lastiğin dişine\nve havasına bakın", "from": 0, "to": 2.0, "pos": "top", "size": 68, "accent": "dişine" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-04/k5.mp4", "from": 0, "to": 2.2, "layout": "crop",
+      "texts": [{ "text": "Yolda mesafeyi açın,\nfrene yumuşak basın", "from": 0, "to": 2.2, "pos": "top", "size": 66, "accent": "mesafeyi açın" }] }
+  ],
+  "endCard": { "seconds": 2.6, "lines": [
+    { "text": "Rentwin Araç Kiralama", "size": 66 },
+    { "text": "Aliağa · Manisa · online rezervasyon", "size": 46, "color": "#3eb846" },
+    { "text": "0507 350 31 35", "size": 54 },
+    { "text": "rentwin.com.tr", "size": 44, "color": "#cfd8d2" } ] },
+  "voiceover": { "src": "C:/temp/rentwin-cekimler/2027-01-04/muzik.wav", "delay": 0 }
+}

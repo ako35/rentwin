@@ -33,7 +33,7 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 | 1 | Pzt 28 Ara | Araç kiralamak için ne gerekli? | "Araç kiralamak için ne gerekli?" | mevcut (Egea + benzinlik) | Onaylandı, üç hesapta 28 Aralık 19:30'a planlı (`reels/reel-ne-gerekli.json`) |
 | 2 | Çar 30 Ara | **1 Ocak'tan itibaren trafik cezaları: en sık 3 hata** (kırmızı ışık, seyir hâlinde telefon, emniyet kemeri) | "1 Ocak'tan itibaren cezalar değişiyor ⚠️" | sahibinin 23 Aralık sürüş videosu (yalnız yol) + mevcut Egea paneli | Taslak hazır (`reels/reel-trafik-cezalari.json`, 12,7 sn, müzikli); sahibi 26 Aralık'ta "bu hâliyle kalsın" dedi, ek çekim yok. **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** (30 Aralık 19:30, üç hesap); planlama rakam kontrolünden sonra, 29 Aralık'ta. Rakamlar hesaplandı (%27,83; Resmî Gazete 24 Kasım 2026): kırmızı ışık ve telefon 6.391 TL (tekrarı 12.783), kemer 3.195 TL. **29 Aralık'ta resmî listeyle karşılaştırılır.** Yerel sayfanın tablosu kaynak olarak kullanılmaz (yapay zekâ etiketli) |
 | 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | sahibinin WhatsApp'ından 11 Aralık tarihli gerçek Transit videosu | Taslak 26 Aralık'ta hazırlandı ve sahibine gösterildi (`reels/reel-transit-cift-kabin.json`, 13,4 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** ve **aynı gün üç hesapta 1 Ocak 19:30'a planlandı** (YouTube: NolOh3BNRfg). |
-| 4 | Pzt 4 Oca | Kış geldi, araçlarımız hazır mı? | "Kış geldi, araçlarımız hazır mı? ❄️" | kart A-2 | |
+| 4 | Pzt 4 Oca | Karda yola çıkmadan 3 kontrol (ilk fikir: "Kış geldi, araçlarımız hazır mı?") | "Karda yola çıkmadan 3 kontrol" | 11 Aralık tarihli karlı Transit videosu; kart A-2 çekilirse onunla değişir | Taslak 26 Aralık'ta hazırlandı (`reels/reel-karda-3-kontrol.json`, 13,2 sn, müzikli, plaka görünmüyor). **Sahibinin onayı bekleniyor, planlanmadı.** Lastik, kaput, antifriz çekimi olmadığı için "araçlarımız hazır" denmiyor. Google Fotoğraflar'da arandı, uygun kış kontrolü ya da Doblo videosu çıkmadı |
 | 5 | Çar 6 Oca | **Aliağa'dan havalimanına kaç dakika?** (yol dizisi 1) | "Aliağa → Havalimanı: kaç dakika? 🛫" | kart B (gerçek bir havalimanı teslimi) | Teslim olmazsa #8 öne alınır |
 | 6 | Cum 8 Oca | Bize böyle geliyor… size böyle gidiyor | "Bize böyle geliyor…" | kart A-5 | |
 | 7 | Pzt 11 Oca | **Sahibinin sesiyle:** "HGS ve köprü ücreti nasıl yansıyor?" | "Kiralık araçta HGS nasıl ödenir?" | kart C-1 | Yüz isteğe bağlı; eller + ses de olur |
@@ -72,6 +72,23 @@ Ford Transit Çift Kabin: önde 3, arkada 4 kişi, arkasında yük kasası. B eh
 
 Rezervasyon: rentwin.com.tr · 0507 350 31 35
 #fordtransit #çiftkabin #aliağa #araçkiralama #manisa
+```
+
+**4 Ocak, önerilen açıklama (onay bekliyor):**
+
+```
+Karda yola çıkmadan 3 kontrol ❄️
+
+1. Cam, kaput ve tavandaki karı temizleyin. Frende öne kayan kar ön camı kapatabilir.
+2. Farlardaki ve stoplardaki karı silin. Hem görün hem görünün.
+3. Lastiğin dişine ve havasına bakın.
+
+Yolda takip mesafesini açın, frene yumuşak basın.
+
+Aliağa'dan yol ve araç ipuçları için takip edin.
+📞 0507 350 31 35 · rentwin.com.tr
+
+#kışlastiği #güvenlisürüş #aliağa #araçkiralama #manisa
 ```
 
 ## Çekim kartları (sahibi ya da bir çalışan)
