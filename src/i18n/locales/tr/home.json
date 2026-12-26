@@ -32,7 +32,7 @@
   "sections": {
     "popularCars": {
       "title1": "Popüler",
-      "title2": "Araçlar",
+      "title2": "Kiralık Araçlar",
       "desc": "En çok tercih edilen modeller: ekonomik binek araçlardan panelvan ve çift kabin kamyonetlere, Aliağa ofisimizden hemen kiralayabileceğiniz bakımlı araçlar."
     },
     "bestOffers": {
@@ -53,7 +53,7 @@
   },
   "offers": [
     {
-      "title": "Günlük Binek Araç",
+      "title": "Günlük Araba Kiralama",
       "desc": "Fiat Egea, Renault Clio, Citroen C3 ve Fiat Panda gibi yakıt tasarruflu binek araçlar. Aliağa içindeki işleriniz, İzmir yolu ve kısa seyahatler için günlük kiralayın.",
       "direction": ""
     },
@@ -121,10 +121,8 @@
   "localGuide": {
     "title": "Aliağa'da Araç Kiralama",
     "paragraphs": [
-      "Rentwin, Aliağa merkezde Atatürk Mahallesi 356. Sokak'taki ofisinden günlük, haftalık ve aylık araç kiralar. Filomuzda binek araçların yanında panelvanlar ve çift kabin kamyonet bulunur; aracınızı ofisimizden teslim alıp işiniz bitince yine ofisimize bırakabilirsiniz.",
-      "Aliağa'da araç ihtiyacının büyük kısmı sanayi bölgesinden gelir. STAR Rafineri, Petkim, ALOSBİ ve Nemrut Körfezi'ndeki limanlarda çalışan ekipler ile bu tesislerde iş yapan firmalar için aylık binek ve ticari araç kiralıyor, şirket adına fatura kesiyoruz.",
-      "İzmir'e uçakla gelip Aliağa'ya geçecekseniz aracınızı İzmir Adnan Menderes Havalimanı'nda teslim alabilirsiniz. Foça, Yeni Foça, Çandarlı, Menemen ve Bergama yönündeki yolculuklarınız için de aracı Aliağa ofisimizden alabilirsiniz.",
-      "Kiralamak için en az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması yeterlidir; depozito istemiyoruz. Haftanın 7 günü, 24 saat açığız. Fiyatlarımız KDV hariçtir ve her model için fiyat listesinde yer alır."
+      "Rentwin, Aliağa merkezde Atatürk Mahallesi 356. Sokak'taki ofisiyle hizmet veren yerel bir rent a car firmasıdır. Günlük, haftalık ve aylık araç kiralıyoruz; filomuzda kiralık arabaların yanında panelvanlar ve çift kabin kamyonetler var. Aracınızı ofisimizden alıp Foça, Yeni Foça, Çandarlı, Menemen ya da Bergama yönüne doğrudan yola çıkabilirsiniz.",
+      "Aliağa'da araç ihtiyacının büyük kısmı sanayi bölgesinden gelir. STAR Rafineri, Petkim, ALOSBİ ve Nemrut Körfezi'ndeki limanlarda çalışan ekipler ile bu tesislerde iş yapan firmalar için aylık binek ve ticari araç kiralıyor, şirket adına fatura kesiyoruz."
     ],
     "linksTitle": "Aliağa'da kiralama için",
     "links": [
@@ -134,6 +132,25 @@
       { "route": "commercialRental", "label": "Aliağa'da ticari araç, panelvan ve kamyonet kiralama" },
       { "route": "noDepositRental", "label": "Depozitosuz araç kiralama" },
       { "route": "airport", "label": "İzmir Havalimanı'nda araç teslimi" }
+    ],
+    "faqTitle": "Aliağa rent a car: sık sorulanlar",
+    "faq": [
+      {
+        "q": "Aliağa'da araba kiralamak için ne gerekir?",
+        "a": "En az 25 yaşında olmanız ve en az 3 yıllık sürücü belgeniz olması gerekir. Kimliğiniz ve sürücü belgenizle gelmeniz yeterli; kredi kartı şart değil, depozito istemiyoruz."
+      },
+      {
+        "q": "Aliağa rent a car fiyatları ne kadar?",
+        "a": "Fiyat araca ve kiralama süresine göre değişir. Her modelin günlük ve aylık fiyatı, KDV hariç olarak fiyat listemizde yazar."
+      },
+      {
+        "q": "Kiralık arabayı nereden teslim alırım?",
+        "a": "Aliağa ya da Manisa ofisimizden; talep ederseniz İzmir Adnan Menderes Havalimanı'nda. En az 1 aylık kiralamalarda aracı Bursa, Foça ve Çandarlı'daki adresinize getiriyoruz."
+      },
+      {
+        "q": "Oto kiralama süresi ne kadar olabilir?",
+        "a": "Günlük, haftalık ya da aylık kiralayabilirsiniz; uzun dönemde süre 24 aya kadar çıkar. 3 aya kadar olan kiralamaları siteden rezerve edebilir, daha uzun süreler için teklif isteyebilirsiniz."
+      }
     ]
   },
   "followUs": {

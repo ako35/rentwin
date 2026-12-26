@@ -564,3 +564,26 @@ Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları i
 - Opel Combo yeniden yayında olduğu için eklendi: günlük 3.500, aylık 47.500 TL + KDV.
 
 **Dikkat:** fiyat ya da filo değişirse bu yazı elle güncellenmeli (Fiorino, Combo, Doblo, Ducato, Transit Çift Kabin, NPR fiyatları yazıyor). Başlık 28 Aralık’ta zamanlanmış görevle değişecek. Ölçüm 25 Ocak.
+
+## 26 Aralık 2026: ana sayfaya "rent a car / oto kiralama / araba kiralama"
+
+**Canlı arama (26 Aralık, oturumsuz Google, uygulamanın tarayıcısı):**
+
+| Arama | Haritalar kutusu | Organik |
+|---|---|---|
+| aliağa araç kiralama | 3. (Ensar 34 yorum, Gümüş 9, Rentwin 10) | 6. (fiyat sayfası) |
+| aliağa rent a car | kutuda yok | ilk 9 sonuçta yok |
+
+**Neden:** Ana sayfanın görünen metninde "rent a car", "oto kiralama", "araba kiralama", "kiralık araba" ve "kiralık araç" hiç geçmiyordu; "rent a car" yalnızca başlık etiketindeydi. Aynı aramada üstte çıkan aliagarentacar.com ve sairturizm.com bu kelimeleri ara başlıklarında kullanıyor. 28 Kas–24 Ara’da bu kelimelerle ana sayfa: rent a car 57 gösterim (1 tıklama, sıra 6), oto kiralama 19 (0), araba kiralama 18 (1), kiralık araba 11 (1).
+
+**Yapılan (TR + EN, `home.json` → `localGuide`):**
+- "Aliağa’da Araç Kiralama" bölümü iki paragrafa indi; altına "Aliağa rent a car: sık sorulanlar" (4 soru) geldi. Yaş, ehliyet, havalimanı bilgisi paragraflardan cevaplara taşındı, tekrar yok.
+- "Popüler Araçlar" → "Popüler Kiralık Araçlar"; "Günlük Binek Araç" → "Günlük Araba Kiralama".
+- Bir test bu kelimelerin botlara giden ana sayfada bulunduğunu kontrol ediyor.
+- Başlık etiketine dokunulmadı; 28 Aralık’ta zaten değişecek. İki değişiklik iki gün arayla olduğu için etkileri ayrı ayrı ölçülemez.
+
+**Dizinler:** 8 Aralık’taki Yandex düzeltmesi yayında (ad, "Oto kiralama", yeni adres, 24 saat açık). Bing’de "rentwin" aramasında site, Aliağa sayfası, Yandex, Facebook, Instagram ve YouTube çıkıyor.
+
+**Hız:** PageSpeed günlük kotası doluydu, ölçülemedi. Ana paket 1.006 KB (sıkıştırılmış ~320 KB); en kolay kazanç yalnızca tanıtım ve lokasyon sayfalarının kullandığı metinleri (sıkıştırılmış ~23 KB) o sayfalarla birlikte yüklemek. Sıralamaya etkisi yok (gerçek kullanıcı verisi yok), acele değil.
+
+**Ölçüm:** 10 Ocak ara bakış, 25 Ocak karşılaştırma ("aliağa rent a car", "oto kiralama", "araba kiralama", "kiralık araba").

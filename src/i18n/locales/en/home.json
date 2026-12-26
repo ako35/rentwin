@@ -32,7 +32,7 @@
   "sections": {
     "popularCars": {
       "title1": "Popular",
-      "title2": "Cars",
+      "title2": "Rental Cars",
       "desc": "Our most-booked models: from economical cars to panel vans and double-cab pickups, well-maintained vehicles you can rent today from our Aliağa office."
     },
     "bestOffers": {
@@ -53,7 +53,7 @@
   },
   "offers": [
     {
-      "title": "Everyday Cars",
+      "title": "Daily Car Rental",
       "desc": "Fuel-efficient cars such as the Fiat Egea, Renault Clio, Citroen C3 and Fiat Panda. Rent by the day for errands in Aliağa, the drive to İzmir and short trips.",
       "direction": ""
     },
@@ -121,10 +121,8 @@
   "localGuide": {
     "title": "Car Rental in Aliağa",
     "paragraphs": [
-      "Rentwin rents cars by the day, week and month from its office on 356. Sokak in Atatürk Mahallesi, central Aliağa. Besides cars, the fleet has panel vans and a double-cab pickup; pick your vehicle up at our office and bring it back there when you are done.",
-      "Most of the demand for rental vehicles in Aliağa comes from the industrial zone. We rent cars and commercial vehicles by the month to crews working at the STAR Refinery, Petkim, ALOSBİ and the Nemrut Bay ports, and to the companies working at these sites, with invoices in the company's name.",
-      "If you fly into İzmir on your way to Aliağa, you can collect your car at İzmir Adnan Menderes Airport. For trips towards Foça, Yeni Foça, Çandarlı, Menemen and Bergama, you can pick the car up from our Aliağa office.",
-      "To rent, you need to be at least 25 and have held a driving licence for at least 3 years; we do not take a deposit. We're open 24 hours a day, 7 days a week. Our prices exclude VAT and are listed for every model on the price list."
+      "Rentwin is a local rent a car company with an office on 356. Sokak in Atatürk Mahallesi, central Aliağa. We rent vehicles by the day, week and month; besides cars, the fleet has panel vans and double-cab pickups. Pick your vehicle up at our office and set off straight for Foça, Yeni Foça, Çandarlı, Menemen or Bergama.",
+      "Most of the demand for rental vehicles in Aliağa comes from the industrial zone. We rent cars and commercial vehicles by the month to crews working at the STAR Refinery, Petkim, ALOSBİ and the Nemrut Bay ports, and to the companies working at these sites, with invoices in the company's name."
     ],
     "linksTitle": "Renting in Aliağa",
     "links": [
@@ -134,6 +132,25 @@
       { "route": "commercialRental", "label": "Commercial vehicle, panel van and pickup rental in Aliağa" },
       { "route": "noDepositRental", "label": "Car rental without a deposit" },
       { "route": "airport", "label": "Car delivery at İzmir Airport" }
+    ],
+    "faqTitle": "Rent a car in Aliağa: common questions",
+    "faq": [
+      {
+        "q": "What do I need to rent a car in Aliağa?",
+        "a": "You need to be at least 25 and have held a driving licence for at least 3 years. Bring your ID or passport and your licence; a credit card is not required and we do not take a deposit."
+      },
+      {
+        "q": "How much does car hire in Aliağa cost?",
+        "a": "It depends on the vehicle and the rental period. The daily and monthly price of every model, excluding VAT, is on our price list."
+      },
+      {
+        "q": "Where do I pick up my rental car?",
+        "a": "At our Aliağa or Manisa office or, on request, at İzmir Adnan Menderes Airport. On rentals of at least 1 month we also bring the vehicle to your address in Bursa, Foça or Çandarlı."
+      },
+      {
+        "q": "How long can I rent for?",
+        "a": "By the day, week or month; long-term rentals run up to 24 months. You can book rentals of up to 3 months online and ask us for a quote for longer periods."
+      }
     ]
   },
   "followUs": {

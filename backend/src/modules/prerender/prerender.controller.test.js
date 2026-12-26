@@ -29,6 +29,11 @@ test("bare / keeps the hero snapshot and appends the rest of the homepage", () =
   for (const paragraph of trHomeCopy.localGuide.paragraphs) {
     assert.ok(root.includes(paragraph.replace(/"/g, "&quot;")), paragraph);
   }
+  for (const { q } of trHomeCopy.localGuide.faq) assert.ok(root.includes(`<h3>${q}</h3>`), q);
+  // The words half of the local searches use must be in the visible text.
+  for (const term of [/rent a car/i, /oto kiralama/i, /araba kiralama/i, /kiralık araba/i, /kiralık araç/i]) {
+    assert.match(root, term);
+  }
   assert.ok(root.includes(`href="${SITE_URL}/lokasyonlar/aliaga"`));
   assert.ok(root.includes(`href="${SITE_URL}/arac-kiralama-fiyatlari"`));
   assert.ok(root.endsWith("</div>"), "appended content stays inside #root");

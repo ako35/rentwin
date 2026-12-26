@@ -7,7 +7,8 @@ import "./local-guide.scss";
 // Homepage "Aliağa'da Araç Kiralama" block: the homepage is the page Google
 // ranks (and the Google Business Profile links to) for "aliağa araç kiralama",
 // so it carries real local copy plus descriptive links to the pages that
-// cover each sub-topic. Copy lives in home.json `localGuide`; the bot
+// cover each sub-topic. The questions use the other words people search with
+// (rent a car, araba / oto kiralama, kiralık araba). Copy lives in home.json `localGuide`; the bot
 // prerender renders the same keys (backend/src/lib/seo-ld.js renderHomeBody).
 const LINK_TARGETS = {
   ...constants.routes,
@@ -17,7 +18,7 @@ const LINK_TARGETS = {
 
 const LocalGuide = () => {
   const { t } = useTranslation("home");
-  const { title, paragraphs, linksTitle, links } = t("localGuide", { returnObjects: true });
+  const { title, paragraphs, linksTitle, links, faqTitle, faq } = t("localGuide", { returnObjects: true });
 
   return (
     <Container as="section" className="local-guide" aria-labelledby="local-guide-title">
@@ -39,6 +40,17 @@ const LocalGuide = () => {
             ))}
         </ul>
       </nav>
+      <div className="local-guide__faq">
+        <h2 className="local-guide__title">{faqTitle}</h2>
+        <div className="local-guide__qa">
+          {faq.map(({ q, a }) => (
+            <div key={q} className="local-guide__qa-item">
+              <h3>{q}</h3>
+              <p>{a}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </Container>
   );
 };

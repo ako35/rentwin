@@ -980,6 +980,8 @@ const renderHomeBody = (locale = "tr", { includeHero = true } = {}) => {
       .map((link) => htmlLink(`${SITE_URL}${localizePath(HOME_LINK_PATHS[link.route], locale)}`, link.label))
       .join("") +
     "</ul>" +
+    `<h2>${htmlEsc(guide.faqTitle)}</h2>` +
+    guide.faq.map(({ q, a }) => `<h3>${htmlEsc(q)}</h3><p>${htmlEsc(a)}</p>`).join("") +
     `<p><a href="${htmlEsc(localizePath("/vehicles", locale))}">${htmlEsc(c.hero.browseCta)}</a></p>`;
   return includeHero ? `<main>${hero}${sections}</main>` : `<section>${sections}</section>`;
 };
