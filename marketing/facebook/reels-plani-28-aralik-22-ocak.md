@@ -40,7 +40,7 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 | 8 | Çar 13 Oca | Hangi iş için hangi araç? Egea / Doblo / Transit | "Hangi iş için hangi araç?" | kart C-2 | |
 | 9 | Cum 15 Oca | Manisa ofisimiz | "Manisa'dayız 📍" | kart C-3 | |
 | 10 | Pzt 18 Oca | Kiralık aracı teslim alırken bu 4 yere bakın | "Teslim alırken bu 4 yere bakın 👇" | kart A-3 | |
-| 11 | Çar 20 Oca | **Ortak Reels:** yerel bir kafe, oto yıkama ya da MyVista ile ("yola çıkmadan son durak") | işletmeye göre | kart D | İşletmeyle anlaşma gerekir. Olmazsa yol dizisi 2 (Aliağa → Foça / Manisa) |
+| 11 | Çar 20 Oca | **Aliağa'dan Manisa'ya kaç dakika?** (yol dizisi 2) | "Aliağa → Manisa: kaç dakika? 🚗" | kart B gibi, Manisa'ya giden gerçek bir yolculuk | Ortak Reels yerine kondu (sahibi, 27 Aralık) |
 | 12 | Cum 22 Oca | Bugünkü teslimat (POV teslim) | "Bugünkü teslimat: …" | kart B'den bir teslim | |
 
 Çekim gelmeyen gün boş geçer, tasarım içerikle doldurulmaz (§15). Her video ve metin yayından önce sahibine gösterilir.
@@ -116,10 +116,7 @@ Genel kurallar:
 2. Üç araç (Egea, Doblo, Transit), her biri için 5 sn yavaş yürüyüş.
 3. Manisa ofisi: sokaktan tabelaya ve kapıdan içeri tek çekim, 15–20 sn. Tabela görünsün.
 
-**D. Ortak Reels (en geç 13 Ocak'a kadar anlaşma)**
-- Yerel bir işletmeyle (oto yıkama, kafe, MyVista) o işletmenin kendi işini gösteren kısa bir çekim yapılır, örneğin "kirliden temize 9 dakika" ya da "yola çıkmadan son durak". Adrese teslim gösterilmez ve söylenmez: adrese teslim yalnızca 1 ay ve üstü kiralamada var.
-- Instagram'da "Ortak çalışan davet et" seçilir. Video iki hesabın takipçilerine birden gider; takipçiyi en hızlı getiren organik yol budur.
-- İşletme ücret isterse karar sahibinindir.
+**D. Ortak Reels: plandan çıkarıldı** (sahibi 27 Aralık'ta "şimdilik çok mantıklı gelmiyor" dedi). Sahibi açmadıkça yeniden önerilmez.
 
 ## Her Reels'te (takip getiren ayrıntılar)
 
