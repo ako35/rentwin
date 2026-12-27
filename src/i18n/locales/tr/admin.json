@@ -1319,6 +1319,8 @@
       "price": "Fiyat"
     },
     "contactMessage": {
+      "date": "Tarih",
+      "phone": "Telefon",
       "senderName": "Gönderen Adı",
       "senderEmail": "Gönderen E-postası",
       "subject": "Konu"
@@ -1530,6 +1532,7 @@
     "announcements": "Duyurular",
     "campaigns": "Kampanyalar",
     "blog": "Blog",
+    "contactMessages": "İletişim Mesajları",
     "reviews": "Yorumlar",
     "googleReviews": "Google Yorumu İste",
     "backToWebsite": "Web Sitesine Dön",

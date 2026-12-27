@@ -3,7 +3,7 @@ import { useDispatch } from "react-redux";
 import { useTranslation } from "react-i18next";
 import { Container, Form, Nav, NavDropdown, Navbar } from "react-bootstrap";
 import { AiOutlineHome } from "react-icons/ai";
-import { BsListUl, BsPlusLg, BsTag, BsMegaphone, BsGift, BsFileText, BsStar, BsGoogle, BsGlobe2, BsBoxArrowRight, BsImages, BsSun, BsMoonStars, BsGrid3X3Gap, BsGeoAlt, BsBell } from "react-icons/bs";
+import { BsListUl, BsPlusLg, BsTag, BsMegaphone, BsGift, BsFileText, BsStar, BsGoogle, BsGlobe2, BsBoxArrowRight, BsImages, BsSun, BsMoonStars, BsGrid3X3Gap, BsGeoAlt, BsBell, BsEnvelope } from "react-icons/bs";
 import { utils } from "../../../utils";
 import { logout } from "../../../store";
 import { services } from "../../../services";
@@ -152,6 +152,7 @@ const AdminTopNav = () => {
                 pathname.startsWith(routes.adminAnnouncements) ||
                 pathname.startsWith(routes.adminCampaigns) ||
                 pathname.startsWith(routes.adminBlog) ||
+                pathname.startsWith(routes.adminContactMessages) ||
                 pathname.startsWith(routes.adminReviews)
               }
             >
@@ -163,6 +164,9 @@ const AdminTopNav = () => {
               </NavDropdown.Item>
               <NavDropdown.Item as={Link} to={routes.adminBlog}>
                 <BsFileText className="admin-top-nav__item-icon" /> {t("topNav.blog")}
+              </NavDropdown.Item>
+              <NavDropdown.Item as={Link} to={routes.adminContactMessages}>
+                <BsEnvelope className="admin-top-nav__item-icon" /> {t("topNav.contactMessages")}
               </NavDropdown.Item>
               <NavDropdown.Item as={Link} to={routes.adminReviews}>
                 <BsStar className="admin-top-nav__item-icon" /> {t("topNav.reviews")}

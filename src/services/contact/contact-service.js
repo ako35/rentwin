@@ -16,7 +16,7 @@ export const sendMessage = async (message) => {
 export const getMessagesByPage = async (
   page = 0,
   size = 20,
-  sort = "id",
+  sort = "createdAt",
   direction = "DESC"
 ) => {
   const response = await axios.get(

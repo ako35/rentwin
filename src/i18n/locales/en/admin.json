@@ -1319,6 +1319,8 @@
       "price": "Price"
     },
     "contactMessage": {
+      "date": "Date",
+      "phone": "Phone",
       "senderName": "Sender Name",
       "senderEmail": "Sender Email",
       "subject": "Subject"
@@ -1530,6 +1532,7 @@
     "announcements": "Announcements",
     "campaigns": "Campaigns",
     "blog": "Blog",
+    "contactMessages": "Contact Messages",
     "reviews": "Reviews",
     "googleReviews": "Ask for Google Reviews",
     "backToWebsite": "Back To Website",

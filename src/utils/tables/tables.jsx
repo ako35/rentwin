@@ -1,3 +1,4 @@
+import { formatDateTime } from "../functions/functions";
 const API_URL = import.meta.env.VITE_APP_API_URL;
 
 export const getAdminReservationsColumns = (t) => [
@@ -21,6 +22,12 @@ export const getAdminReservationsColumns = (t) => [
 
 export const getAdminContactMessagesColumns = (t) => [
     {
+        name: t("table.contactMessage.date"),
+        selector: (row) => row?.createdAt,
+        format: (row) => formatDateTime(row?.createdAt),
+        sortable: true,
+    },
+    {
         name: t("table.contactMessage.senderName"),
         selector: (row) => row?.name,
         sortable: true,
@@ -29,6 +36,10 @@ export const getAdminContactMessagesColumns = (t) => [
         name: t("table.contactMessage.senderEmail"),
         selector: (row) => row?.email,
         sortable: true,
+    },
+    {
+        name: t("table.contactMessage.phone"),
+        selector: (row) => row?.phone || "—",
     },
     {
         name: t("table.contactMessage.subject"),

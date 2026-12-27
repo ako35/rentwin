@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { services } from "../../../services";
@@ -55,10 +55,10 @@ const AdminContactMessagesPage = () => {
     navigate(`${routes.adminContactMessages}/${row.id}`);
   };
 
-  // useEffect(() => {
-  //   loadData(0);
-  //   // eslint-disable-next-line react-hooks/exhaustive-deps
-  // }, []);
+  useEffect(() => {
+    loadData(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   return (
     <div className="admin-contact-messages-page">
