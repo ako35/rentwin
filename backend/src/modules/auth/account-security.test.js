@@ -174,6 +174,50 @@ test("a token from before the password stamp keeps working until it expires", as
   assert.equal(result.req.user.id, user.id);
 });
 
+const lifetimeDays = (token) => {
+  const { iat, exp } = jwt.decode(token);
+  return (exp - iat) / 86400;
+};
+
+test("only a login with remember: true gets the long, renewable session", async () => {
+  resetDb();
+  await addUser({ email: "hatirla@example.test" }, "bir-sifre-789");
+  const login = async (extra) =>
+    (await call(auth.login, { body: { email: "hatirla@example.test", password: "bir-sifre-789", ...extra } })).body.token;
+  const renew = async (token) => {
+    const { req } = await call(authenticate, { headers: { authorization: `Bearer ${token}` } });
+    return (await call(auth.renewSession, req)).body.token;
+  };
+
+  for (const extra of [{}, { remember: false }, { remember: "true" }]) {
+    const token = await login(extra);
+    assert.ok(lifetimeDays(token) < 30);
+    assert.equal(await renew(token), null);
+  }
+
+  const remembered = await login({ remember: true });
+  assert.equal(lifetimeDays(remembered), 30);
+  assert.equal(lifetimeDays(await renew(remembered)), 30);
+});
+
+test("a renewed session still ends when the password changes", async () => {
+  resetDb();
+  const user = await addUser({ email: "yenile@example.test" }, "ilk-sifre-123");
+  const { body } = await call(auth.login, {
+    body: { email: "yenile@example.test", password: "ilk-sifre-123", remember: true },
+  });
+  const { req } = await call(authenticate, { headers: { authorization: `Bearer ${body.token}` } });
+  const renewed = (await call(auth.renewSession, req)).body.token;
+  const headers = { authorization: `Bearer ${renewed}` };
+  assert.equal((await call(authenticate, { headers })).next, true);
+
+  await call(usersController.changePassword, {
+    user: { id: user.id },
+    body: { oldPassword: "ilk-sifre-123", newPassword: "ikinci-sifre-456" },
+  });
+  assert.equal((await call(authenticate, { headers })).status, 401);
+});
+
 test("a token with someone else's stamp is refused", async () => {
   resetDb();
   const user = await addUser({}, "bir-sifre-789");

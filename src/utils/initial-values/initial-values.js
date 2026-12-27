@@ -5,6 +5,7 @@ import { constants } from "../../constants";
 export const loginFormInitialValues = {
     email: "",
     password: "",
+    remember: false,
 };
 
 // REGISTER FORM

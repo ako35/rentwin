@@ -7,6 +7,10 @@ export const login = async (payload) => {
     const response = await axios.post(`${API_URL}/login`, payload);
     return response.data;
 };
+export const renewSession = async () => {
+    const response = await axios.post(`${API_URL}/session/renew`, null, services.authHeader());
+    return response.data;
+};
 export const register = async (payload) => {
     const response = await axios.post(`${API_URL}/register`, payload);
     return response.data;

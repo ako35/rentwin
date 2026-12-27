@@ -145,7 +145,8 @@
     "cancel": "Vazgeç"
   },
   "session": {
-    "expired": "Oturumunuzun süresi doldu. Lütfen tekrar giriş yapın; giriş yaptıktan sonra bu sayfaya döneceksiniz."
+    "expired": "Oturumunuzun süresi doldu. Lütfen tekrar giriş yapın; giriş yaptıktan sonra bu sayfaya döneceksiniz.",
+    "unreachable": "Sunucuya ulaşılamadı. Girişiniz duruyor; birazdan sayfayı yenileyin."
   },
   "options": {
     "fuelTypes": {

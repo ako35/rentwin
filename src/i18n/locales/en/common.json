@@ -145,7 +145,8 @@
     "cancel": "Cancel"
   },
   "session": {
-    "expired": "Your session has expired. Please sign in again; you will be brought back to this page."
+    "expired": "Your session has expired. Please sign in again; you will be brought back to this page.",
+    "unreachable": "The server could not be reached. You are still signed in; please reload the page in a moment."
   },
   "options": {
     "fuelTypes": {

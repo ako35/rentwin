@@ -5,6 +5,14 @@
         height: 50px;
     }
 
+    &__remember{
+        margin-bottom: 15px;
+
+        input{
+            height: 1em;
+        }
+    }
+
     button.btn{
         width: 100%;
         text-transform: uppercase;

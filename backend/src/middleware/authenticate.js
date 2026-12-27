@@ -27,6 +27,7 @@ const authenticate = asyncHandler(async (req, res, next) => {
 
   const { passwordHash, ...safeUser } = user;
   req.user = safeUser;
+  req.tokenPayload = payload;
   next();
 });
 

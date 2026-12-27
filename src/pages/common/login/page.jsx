@@ -86,6 +86,13 @@ const LoginPage = () => {
                 label={t("login.passwordLabel")}
                 placeholder={t("login.passwordPlaceholder")}
             />
+            <Form.Check
+                type="checkbox"
+                id="login-remember"
+                className="login-form__remember"
+                label={t("login.remember")}
+                {...formik.getFieldProps({ name: "remember", type: "checkbox" })}
+            />
             <Button
                 type="submit"
                 disabled={!(formik.dirty && formik.isValid) || loading}>

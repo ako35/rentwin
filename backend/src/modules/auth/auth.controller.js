@@ -1,7 +1,7 @@
 const prisma = require("../../lib/prisma");
 const HttpError = require("../../lib/http-error");
 const { hashPassword, comparePassword, assertUsablePassword } = require("../../lib/password");
-const { signToken } = require("../../lib/jwt");
+const { signToken, renewToken } = require("../../lib/jwt");
 const asyncHandler = require("../../middleware/async-handler");
 
 const register = asyncHandler(async (req, res) => {
@@ -37,7 +37,7 @@ const register = asyncHandler(async (req, res) => {
 });
 
 const login = asyncHandler(async (req, res) => {
-  const { email, password } = req.body;
+  const { email, password, remember } = req.body;
 
   // Email is no longer unique (admin-created customers may share one). Log in
   // whichever account with this email the supplied password actually matches.
@@ -57,7 +57,12 @@ const login = asyncHandler(async (req, res) => {
     throw new HttpError(401, "Invalid email or password.");
   }
 
-  res.json({ token: signToken(user) });
+  res.json({ token: signToken(user, { remember: remember === true }) });
 });
 
-module.exports = { register, login };
+// Answers { token: null } for sessions opened without "Beni hatırla".
+const renewSession = asyncHandler(async (req, res) => {
+  res.json({ token: renewToken(req.tokenPayload) });
+});
+
+module.exports = { register, login, renewSession };
