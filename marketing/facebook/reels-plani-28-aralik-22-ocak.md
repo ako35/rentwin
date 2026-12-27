@@ -62,7 +62,7 @@ Kaydedin, lazım olur. Aliağa'dan yol ve araç ipuçları için takip edin.
 #trafikcezası #aliağa #araçkiralama #izmir #manisa
 ```
 
-**1 Ocak, onaylı açıklama** (27 Aralık'ta kasa bilgisi eklendi; Instagram ve YouTube'da güncel, Facebook'ta aylık bağlantı sınırı yüzünden henüz eski metin var):
+**1 Ocak, onaylı açıklama** (27 Aralık'ta kasa bilgisi eklendi; Instagram ve YouTube'da güncel, Facebook'ta aylık bağlantı sınırı yüzünden sahibinin kararıyla eski metin kalıyor):
 
 ```
 Ekip de sığıyor, malzeme de 👷
