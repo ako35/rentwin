@@ -62,11 +62,12 @@ Kaydedin, lazım olur. Aliağa'dan yol ve araç ipuçları için takip edin.
 #trafikcezası #aliağa #araçkiralama #izmir #manisa
 ```
 
-**1 Ocak, onaylı açıklama:**
+**1 Ocak, onaylı açıklama** (27 Aralık'ta kasa bilgisi eklendi; Instagram ve YouTube'da güncel, Facebook'ta aylık bağlantı sınırı yüzünden henüz eski metin var):
 
 ```
 Ekip de sığıyor, malzeme de 👷
-Ford Transit Çift Kabin: önde 3, arkada 4 kişi, arkasında yük kasası. B ehliyetle kullanılıyor.
+Ford Transit Çift Kabin: önde 3, arkada 4 kişi, arkasında açık yük kasası. B ehliyetle kullanılıyor.
+ℹ️ Videodaki araç brandalı, kiralık araçlarımız açık kasadır.
 📅 Günlük ve aylık kiralık
 📍 Aliağa ve Manisa
 
