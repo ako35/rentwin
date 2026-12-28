@@ -252,12 +252,13 @@ test("home and vehicle metadata target local rental searches in both languages",
   assert.equal(trVehicles.description, trVehiclesCopy.seoDescription);
   assert.equal(enVehicles.description, enVehiclesCopy.seoDescription);
   assert.match(trHome.title, /Aliağa Araç Kiralama/);
-  assert.match(enHome.title, /Car Rental in Aliağa/);
-  for (const page of [trHome, enHome]) {
-    // The 24/7 + no-deposit + airport-delivery hook (CTR, 25 Nov 2026).
-    assert.match(page.description, /havalimanı teslimi|Airport delivery/);
-    assert.match(page.description, /7\/24|24\/7/);
-  }
+  assert.match(enHome.title, /Aliağa Car Rental/);
+  // Airport delivery + no deposit in both; the Turkish copy dropped "7/24" on 28 Dec 2026.
+  assert.match(trHome.description, /Havalimanı teslimi/);
+  assert.match(trHome.description, /Depozito yok/);
+  assert.doesNotMatch(trHome.title + trHome.description, /7\/24/);
+  assert.match(enHome.description, /Airport delivery/);
+  assert.match(enHome.description, /24\/7/);
 });
 
 // Google kept swapping "/" and "/vehicles" for "aliağa araç kiralama"

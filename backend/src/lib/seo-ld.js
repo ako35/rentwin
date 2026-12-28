@@ -1290,9 +1290,9 @@ const buildLandingHead = ({ head, page, canonicalPath, fleet, locale }) => {
 const STATIC_META = {
   tr: {
     "/": {
-      title: "Aliağa Araç Kiralama & Rent a Car | 7/24, Depozitosuz – Rentwin",
+      title: "Aliağa Araç Kiralama | Depozitosuz Rent a Car – Rentwin",
       description:
-        "Aliağa'da günlük ve aylık araç kiralama: binek, panelvan, kamyonet. 7/24 açık ofis, depozito yok, havalimanı teslimi. Fiyatları görün, online rezervasyon yapın.",
+        "Aliağa rent a car: Egea, Clio, Octavia, Fiorino ve çift kabin Transit. Depozito yok, günlük ve aylık fiyatlar açık. İzmir Havalimanı teslimi, online rezervasyon",
       jsonLd: (locale) => [webSiteLd(locale)],
     },
     "/vehicles": {
@@ -1367,7 +1367,7 @@ const STATIC_META = {
       jsonLd: (locale) => [breadcrumbLd([{ name: NAV.en.home, path: "/" }, { name: "Reviews" }], locale)],
     },
     "/": {
-      title: "Car Rental in Aliağa | 24/7, No Deposit – Rentwin",
+      title: "Aliağa Car Rental | Rent a Car, No Deposit – Rentwin",
       description:
         "Daily and monthly car rental in Aliağa: cars, panel vans and pickups. Office open 24/7, no deposit, İzmir Airport delivery. See prices and book online.",
       jsonLd: (locale) => [webSiteLd(locale)],
