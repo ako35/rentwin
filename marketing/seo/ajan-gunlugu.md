@@ -33,9 +33,10 @@ Başlangıç değerleri (26 Kasım – 23 Aralık, tıklama / gösterim / sıra)
 
 Sırası değişebilir; önce veriye bak.
 
-1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). 11 Ocak’ta `/en/lokasyonlar/candarli` hâlâ "noindex", `/en/depozitosuz-arac-kiralama` hâlâ "Soft 404" ise nedenini ayrıntılı araştır.
+1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). `/en/lokasyonlar/candarli` ve `/en/depozitosuz-arac-kiralama` için neden araştırıldı, düzeltildi (aşağıda); 11 Ocak’ta yeni tarama tarihine bak.
 2. Ticari araç yazısının özeti 170 karakter (25 Ocak’tan sonra).
-3. SSS sayfasında "HGS / OGS" yazıyor; OGS kaldırıldı, "HGS" yeterli (TR ve EN).
+
+Panelden yazı ya da fiyat değişince Google’a giden sayfa bir saate kadar eski kalabilir. Dizine ekleme istemeden önce sayfayı Googlebot kimliğiyle parametresiz aç, yeni metni gördüğünden emin ol.
 
 Her hafta bak: "günlük mü uzun dönem mi" yazısı üç aracın Aralık 2026 fiyatını yazıyor (C3 2.500 / 45.000, Clio 3.000 / 47.500, Fiorino 2.750 / 40.000 TL). `/arac-kiralama-fiyatlari` ile uyuşmuyorsa yazıyı güncelle; ticari araç yazısındaki Transit fiyatı için de aynısı geçerli.
 
@@ -62,4 +63,5 @@ En yeni üstte.
 - **Aynı gün, sahibinin isteğiyle:** Isuzu NPR3D satıldı; panelde "satıldı" işaretlendi (araç sayfası artık 404) ve ticari araç yazısından Isuzu bölümü çıkarıldı. Fiyat ve araç listeleri kendiliğinden güncellenir. 25 Ocak’ta yazıyı ölçerken bunu hesaba kat.
 - **Aynı gün akşam, sahibinin onayıyla (7c07929):** sitenin alt menüsüne "Araç Kiralama Bölgeleri" eklendi (Aliağa, İzmir Havalimanı, Manisa, Bursa, Foça, Çandarlı; TR ve EN). Manisa, Bursa, Foça ve Çandarlı’ya 4–5 sayfa bağlantı veriyordu, artık aynı dildeki her sayfa veriyor. 25 Ocak’ta bu sayfalardaki değişimi 26 Aralık’taki metinden ayırmak mümkün olmayacak.
 - **Aynı akşam, sahibinin isteğiyle iki yazı güçlendirildi (panelden):** "günlük mü uzun dönem mi" 200 → 572 kelime (aylığın kaç günde kazandırdığı, üç fiyat örneği, süreye göre teslim yerleri), "10 nokta" 240 → 551 kelime (her maddede Rentwin’deki uygulama, teslim kontrol listesi). Başlık, adres ve özet aynı. Başlangıç: ikisinin de 85 günde Google’da gösterimi yok.
+- **Dizin sorunu araştırıldı ve düzeltildi (352897a):** Google sayfayı tarayıcı gibi de çalıştırıyor. `index.html`’deki betik, uygulama yüklenmeden önce hazır metni siliyordu; uygulama dosyası o an yüklenemezse sayfa bomboş kalıyordu (yerelde denendi: 0 kelime, şimdi 691). "Soft 404"ün en olası nedeni bu, ama kanıtlanamaz: 28 Aralık’ta Google’ın canlı testi aynı sayfayı eski sürümde de sorunsuz gördü. Ayrıca olmayan `/assets` dosyası artık 404 veriyor, 404 sayfaları önbellekte bir gün değil bir dakika kalıyor, yayından sonra açık kalan sekme sayfayı bir kez yeniliyor. SSS’de "HGS / OGS" → "HGS".
 - **Ölçüm sırasında yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
