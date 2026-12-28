@@ -13,7 +13,7 @@ Değiştirilen sayfa ölçülmeden yeniden değiştirilmez (hata düzeltmesi har
 | Sayfa | Son değişiklik | Şu tarihe kadar dokunma |
 |---|---|---|
 | Ana sayfa (TR, EN) | metin 26 Ara, başlık 28 Ara | 25 Ocak 2027 |
-| Ticari araç yazısı | metin 26 Ara, başlık 28 Ara | 25 Ocak 2027 |
+| Ticari araç yazısı | metin 26 ve 28 Ara (Isuzu çıktı), başlık 28 Ara | 25 Ocak 2027 |
 | Havalimanı sayfası ve havalimanı yazısı | 26 Ara | 25 Ocak 2027 |
 | Manisa, Bursa, Foça, Çandarlı sayfaları | 26 Ara | 25 Ocak 2027 |
 | Kurumsal, uzun dönem, depozitosuz sayfaları | 20–26 Ara | 25 Ocak 2027 |
@@ -40,7 +40,6 @@ Sırası değişebilir; önce veriye bak.
 ## Sahibine sorulacaklar
 
 - Ford Courier’in fiyatı boş; sitede fiyatsız listeleniyor.
-- Isuzu NPR3D satılınca panelde "satıldı" işaretlenmeli; sonra ticari araç yazısından çıkarılacak.
 
 ## Haftalık kayıtlar
 
@@ -56,4 +55,5 @@ En yeni üstte.
 - EN Çandarlı "noindex": Google 24 Ara 20:01’de, sayfanın commit’inden 11 dakika sonra taramış. Büyük olasılıkla sayfa o an hazır değildi; şimdi canlıda "index".
 - EN depozitosuz "Soft 404" (27 Ara taraması): canlıda 200 ve dolu; nedeni belirsiz.
 - EN havalimanı: Google Aliağa sayfasının kopyası sayıyor, ama son taraması 30 Ekim, yani eski metin.
-- **Yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
+- **Aynı gün, sahibinin isteğiyle:** Isuzu NPR3D satıldı; panelde "satıldı" işaretlendi (araç sayfası artık 404) ve ticari araç yazısından Isuzu bölümü çıkarıldı. Fiyat ve araç listeleri kendiliğinden güncellenir. 25 Ocak’ta yazıyı ölçerken bunu hesaba kat.
+- **Ölçüm sırasında yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
