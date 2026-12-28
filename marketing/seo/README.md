@@ -519,7 +519,7 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 
 **24 Aralık, iç bağlantılar:** Aliağa sayfasına (TR + EN) "İlgili sayfalar" bölümü eklendi; "Gezilecek yerler" yazısına Foça ve Çandarlı sayfalarının bağlantısı kondu (yönetim panelinden). Havalimanı rehberindeki adrese teslim cümlesine "en az 1 aylık kiralamalarda" şartı yazıldı.
 
-## 28 Aralık için başlık önerileri (sahibi 24 Aralık'ta onayladı; 28 Aralık'ta uygulanacak)
+## 28 Aralık için başlık önerileri (sahibi 24 Aralık'ta onayladı; 28 Aralık 2026'da uygulandı, commit 7ed5b79)
 
 **Veri (23 Kas–20 Ara, yalnızca ana sayfa):** "aliağa araç kiralama" 95 gösterim, 5 tıklama, sıra 5,5; "aliağa rent a car" 59 gösterim, 1 tıklama, sıra 4,1. Sayılar küçük; Haritalar kutusu ve reklamlar organik sonuçların üstünde olduğu için düşük tıklamanın tek nedeni başlık değil.
 
@@ -529,7 +529,7 @@ Sahibi: "Google'da 'manisa araç kiralama' diye aradığımda orada da üstlerde
 | Ana sayfa (EN) | Car Rental in Aliağa \| 24/7, No Deposit – Rentwin | **Aliağa Car Rental \| Rent a Car, No Deposit – Rentwin** |
 | Ticari araç yazısı | Hangi Ticari Araç İşinize Uygun? Panelvan, Çift Kabin ve Yolcu Vanı Rehberi | **Hafif Ticari Araç Nedir? Panelvan ve Çift Kabin Seçme Rehberi** |
 
-Ana sayfa açıklaması (TR): "Aliağa rent a car: Egea, Clio, Octavia, Fiorino ve çift kabin Transit. Depozito yok, günlük ve aylık fiyatlar açık. İzmir Havalimanı teslimi, online rezervasyon."
+Ana sayfa açıklaması (TR): "Aliağa rent a car: Egea, Clio, Octavia, Fiorino ve çift kabin Transit. Depozito yok, günlük ve aylık fiyatlar açık. İzmir Havalimanı teslimi, online rezervasyon" (sondaki nokta, 160 karakter sınırı için uygulamada kaldırıldı).
 
 Yazının adresi (slug) değişmez. Ana sayfa başlıkları ve açıklamaları iki yerde: `src/i18n/locales/{tr,en}/home.json` ve `backend/src/lib/seo-ld.js`. EN açıklama değişmez. Yazının başlığı yönetim panelinden değişir (`/admin/blog`). Değişiklikten sonra dört hafta başlıklara dokunulmaz; ölçüm 25 Ocak.
 
