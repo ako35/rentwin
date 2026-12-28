@@ -32,7 +32,7 @@ Başlangıç değerleri (26 Kasım – 23 Aralık, tıklama / gösterim / sıra)
 
 Sırası değişebilir; önce veriye bak.
 
-1. Clio sayfasının açıklaması 163 karakter; model açıklaması kalıbını (`vehicleSeoText`, iki yerde) 160’a sığdır.
+1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). 11 Ocak’ta `/en/lokasyonlar/candarli` hâlâ "noindex", `/en/depozitosuz-arac-kiralama` hâlâ "Soft 404" ise nedenini ayrıntılı araştır.
 2. En az iç bağlantı alan sayfalar: Bursa, Foça, Çandarlı, Manisa (TR 4–5, EN 4–5).
 3. Ticari araç yazısının özeti 170 karakter (25 Ocak’tan sonra).
 4. Araç modeli sayfaları kısa (120–130 kelime). Yalnızca teyitli bilgiyle güçlendirilebilir.
@@ -45,3 +45,15 @@ Sırası değişebilir; önce veriye bak.
 ## Haftalık kayıtlar
 
 En yeni üstte.
+
+### 28 Aralık 2026 (yalnızca ölçüm; siteye dokunulmadı)
+
+- **28 gün (28 Kas–25 Ara, önceki 28 güne göre):** tıklama 45 (45), gösterim 1.208 (560), sıra 18,5 (16,3). Yeni gösterimlerin çoğu alt sıralarda; tıklama artmadı.
+- **7 gün (19–25 Ara, önceki 7 güne göre):** tıklama 10 (17), gösterim 339 (298), sıra 11,6 (13,5). Tıklama %41 az, ama günlük tıklama zaten 0–5 arasında oynuyor, gösterim artmış, denetimde bozukluk yok. Kesin nedeni belli değil; geri alma gerekmedi.
+- **Ana sayfa, 28 gün:** "aliağa araç kiralama" 4 / 110 / 5,3; "aliağa rent a car" 1 / 58 / 6,0; "aliağa oto kiralama" 0 / 19 / 5,8; "aliağa araba kiralama" 1 / 18 / 3,6.
+- **Denetim:** 61 sayfa, hepsi açılıyor, kırık bağlantı yok. Tek uyarı ticari araç yazısının özeti (170 karakter, 25 Ocak’tan sonra). Clio açıklaması artık uyarı vermiyor, listeden çıktı.
+- **Dizin:** 51 / 61. Dışarıda: çift kabin (TR, EN; 27 Ara’da tarandı, henüz alınmadı) ve EN ticari, kurumsal, depozitosuz, blog, iletişim, havalimanı, Foça, Çandarlı.
+- EN Çandarlı "noindex": Google 24 Ara 20:01’de, sayfanın commit’inden 11 dakika sonra taramış. Büyük olasılıkla sayfa o an hazır değildi; şimdi canlıda "index".
+- EN depozitosuz "Soft 404" (27 Ara taraması): canlıda 200 ve dolu; nedeni belirsiz.
+- EN havalimanı: Google Aliağa sayfasının kopyası sayıyor, ama son taraması 30 Ekim, yani eski metin.
+- **Yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
