@@ -15,7 +15,7 @@ Değiştirilen sayfa ölçülmeden yeniden değiştirilmez (hata düzeltmesi har
 | Ana sayfa (TR, EN) | metin 26 Ara, başlık 28 Ara | 25 Ocak 2027 |
 | Ticari araç yazısı | metin 26 ve 28 Ara (Isuzu çıktı), başlık 28 Ara | 25 Ocak 2027 |
 | Havalimanı sayfası ve havalimanı yazısı | 26 Ara | 25 Ocak 2027 |
-| Manisa, Bursa, Foça, Çandarlı sayfaları | 26 Ara | 25 Ocak 2027 |
+| Manisa, Bursa, Foça, Çandarlı sayfaları | metin 26 Ara, alt menü bağlantısı 28 Ara | 25 Ocak 2027 |
 | Kurumsal, uzun dönem, depozitosuz sayfaları | 20–26 Ara | 25 Ocak 2027 |
 | Çift kabin kamyonet sayfası | yeni, 26 Ara | 25 Ocak 2027 |
 | Bütün başlıklar | 28 Ara | 25 Ocak 2027 |
@@ -33,9 +33,10 @@ Başlangıç değerleri (26 Kasım – 23 Aralık, tıklama / gösterim / sıra)
 Sırası değişebilir; önce veriye bak.
 
 1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). 11 Ocak’ta `/en/lokasyonlar/candarli` hâlâ "noindex", `/en/depozitosuz-arac-kiralama` hâlâ "Soft 404" ise nedenini ayrıntılı araştır.
-2. En az iç bağlantı alan sayfalar: Bursa, Foça, Çandarlı, Manisa (TR 4–5, EN 4–5).
+2. İki kısa blog yazısı: "günlük mü uzun dönem mi" (200 kelime) ve "dikkat edilmesi gereken 10 nokta" (240 kelime). Yalnızca teyitli bilgiyle güçlendirilebilir.
 3. Ticari araç yazısının özeti 170 karakter (25 Ocak’tan sonra).
-4. Araç modeli sayfaları kısa (120–130 kelime). Yalnızca teyitli bilgiyle güçlendirilebilir.
+
+Şimdilik yapma: araç modeli sayfalarını uzatmak. 28 Aralık’ta bakıldı: 85 günde "egea", "clio", "taliant", "doblo", "ducato", "courier" içeren aramalarda gösterim yok, "fiorino" 2, "transit" 3.
 
 ## Sahibine sorulacaklar
 
@@ -56,4 +57,5 @@ En yeni üstte.
 - EN depozitosuz "Soft 404" (27 Ara taraması): canlıda 200 ve dolu; nedeni belirsiz.
 - EN havalimanı: Google Aliağa sayfasının kopyası sayıyor, ama son taraması 30 Ekim, yani eski metin.
 - **Aynı gün, sahibinin isteğiyle:** Isuzu NPR3D satıldı; panelde "satıldı" işaretlendi (araç sayfası artık 404) ve ticari araç yazısından Isuzu bölümü çıkarıldı. Fiyat ve araç listeleri kendiliğinden güncellenir. 25 Ocak’ta yazıyı ölçerken bunu hesaba kat.
+- **Aynı gün akşam, sahibinin onayıyla (7c07929):** sitenin alt menüsüne "Araç Kiralama Bölgeleri" eklendi (Aliağa, İzmir Havalimanı, Manisa, Bursa, Foça, Çandarlı; TR ve EN). Manisa, Bursa, Foça ve Çandarlı’ya 4–5 sayfa bağlantı veriyordu, artık aynı dildeki her sayfa veriyor. 25 Ocak’ta bu sayfalardaki değişimi 26 Aralık’taki metinden ayırmak mümkün olmayacak.
 - **Ölçüm sırasında yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
