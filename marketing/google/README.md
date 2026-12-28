@@ -65,7 +65,7 @@ Sahibinin 3 Aralık'ta gönderdiği Transit Çift Kabin fotoğrafının (`gercek
 ```
 Aliağa'da ticari araç kiralama 🚚
 
-Saha işleri, sevkiyat ve ekip taşıma için panelvan ve kamyonet kiralıyoruz: Fiorino, Doblo, Combo, Ducato, Transit Çift Kabin ve Isuzu NPR3D. Günlük 2.750 TL + KDV'den başlayan fiyatlarla kiralayabilir, aylık kiralamada daha avantajlı tarifeden yararlanabilirsiniz.
+Saha işleri, sevkiyat ve ekip taşıma için panelvan ve kamyonet kiralıyoruz: Fiorino, Doblo, Combo, Ducato ve Transit Çift Kabin. Günlük 2.750 TL + KDV'den başlayan fiyatlarla kiralayabilir, aylık kiralamada daha avantajlı tarifeden yararlanabilirsiniz.
 
 • Depozito yok
 • Kurumsal kiralamada şirket ünvanına fatura
@@ -141,6 +141,8 @@ Araçları ve şartları görmek için "Daha fazla bilgi" düğmesine dokunun.
 Düğme: **Daha fazla bilgi** → https://rentwin.com.tr/depozitosuz-arac-kiralama?utm_source=google&utm_medium=business_profile&utm_campaign=depozitosuz
 
 **25 Aralık profil kontrolü (sahibinin onayıyla aynı gün düzeltildi; hizmet ve kategori değişiklikleri Google incelemesinde, 1 güne kadar sürebilir; 5. gönderi düzeltilmiş haliyle yayında). Bulunanlar:** 5. gönderide "kendi adınıza kredi kartı"; "Minibüs Kiralama Acentesi" kategorisi ve "Minibüs ve yolcu vanı kiralama" hizmeti; "Ticari araç kiralama" hizmetinde "minibüs"; "Uzun dönem" hizmetinde adrese teslim için en az 1 ay şartı yok; "Binek" hizmetinde listede olmayan Fiat Panda; "Kamyonet" hizmetinde aylık 85.000 (sitede 80.000'den başlıyor).
+
+**28 Aralık, Isuzu NPR3D satıldı (sahibinin onayıyla):** "Kamyonet kiralama" hizmetinden ve 3. gönderiden (ticari araç) Isuzu çıkarıldı; gönderi Google incelemesinde. Yeniden eklenmez. Açık kalan: aynı hizmette "Günlük 9.000 TL + KDV" yazıyor, sitede Transit 4.500 TL + KDV; sahibine soruldu.
 
 ## Sıradaki adaylar
 
