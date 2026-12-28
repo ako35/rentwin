@@ -102,6 +102,18 @@ const Footer = () => {
           </Col>
 
           <Col lg={6} xl={3}>
+            <h2>{t("areas.title")}</h2>
+            <ul className="site-footer__links">
+              {t("areas.items", { returnObjects: true }).map(({ slug, name }) => (
+                <QuickLink
+                  key={slug}
+                  pathname={pathname}
+                  direct={`${locations}/${slug}`}
+                  text={name}
+                />
+              ))}
+            </ul>
+
             <h2>{t("workingHours")}</h2>
             <ul className="site-footer__hours">
               <li>{t("hours.everyDay")}</li>

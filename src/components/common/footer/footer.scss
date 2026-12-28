@@ -26,6 +26,12 @@ $breakpoint: 992px;
         @include m.flexbox(column, flex-start, flex-start, 0.85rem);
     }
 
+    // A second block in the same column (locations, then working hours) keeps
+    // the gap that separates stacked columns (gy-5).
+    ul + h2 {
+        margin-top: 3rem;
+    }
+
     // --- brand column ------------------------------------------------------
     &__brand {
         @include m.flexbox(column, flex-start, flex-start, 0.6rem);

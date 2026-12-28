@@ -1743,12 +1743,19 @@ const FOOTER_LINKS = [
   ["/privacy-policy", "privacyPolicy"],
 ];
 
+const footerLink = (path, text, locale) =>
+  `<li><a href="${SITE_URL}${localizePath(path, locale)}">${htmlEsc(text)}</a></li>`;
+
+// Quick links, then the location pages. footer.json names those plainly
+// ("Manisa"): "araç kiralama" in every link would compete with the homepage
+// for Aliağa searches.
 const renderSiteFooter = (locale = "tr") =>
   `<footer><nav><h2>${htmlEsc(FOOTER_COPY[locale].quickLinks)}</h2><ul>` +
-  FOOTER_LINKS.map(
-    ([path, key]) =>
-      `<li><a href="${SITE_URL}${localizePath(path, locale)}">${htmlEsc(NAV_COPY[locale][key])}</a></li>`
-  ).join("") +
+  FOOTER_LINKS.map(([path, key]) => footerLink(path, NAV_COPY[locale][key], locale)).join("") +
+  `</ul><h2>${htmlEsc(FOOTER_COPY[locale].areas.title)}</h2><ul>` +
+  FOOTER_COPY[locale].areas.items
+    .map(({ slug, name }) => footerLink(`/lokasyonlar/${slug}`, name, locale))
+    .join("") +
   "</ul></nav></footer>";
 
 module.exports = {

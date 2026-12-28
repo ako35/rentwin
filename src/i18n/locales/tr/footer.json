@@ -1,5 +1,16 @@
 {
  "quickLinks": "Hızlı Bağlantılar",
+ "areas": {
+  "title": "Araç Kiralama Bölgeleri",
+  "items": [
+   { "slug": "aliaga", "name": "Aliağa" },
+   { "slug": "izmir-havalimani", "name": "İzmir Havalimanı" },
+   { "slug": "manisa", "name": "Manisa" },
+   { "slug": "bursa", "name": "Bursa" },
+   { "slug": "foca", "name": "Foça" },
+   { "slug": "candarli", "name": "Çandarlı" }
+  ]
+ },
  "workingHours": "Çalışma Saatleri",
  "contactUs": "İletişim",
  "followUs": "Bizi takip edin",

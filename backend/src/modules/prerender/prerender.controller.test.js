@@ -9,6 +9,9 @@ const trHomeCopy = require("../../../../src/i18n/locales/tr/home.json");
 const enHomeCopy = require("../../../../src/i18n/locales/en/home.json");
 const trCommon = require("../../../../src/i18n/locales/tr/common.json");
 const enCommon = require("../../../../src/i18n/locales/en/common.json");
+const trFooter = require("../../../../src/i18n/locales/tr/footer.json");
+const enFooter = require("../../../../src/i18n/locales/en/footer.json");
+const trLocations = require("../../../../src/i18n/locales/tr/locations.json");
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
@@ -53,19 +56,24 @@ test("every page closes with the site footer's links, in its own language", () =
     "utf8"
   );
   const keys = [...footerJsx.matchAll(/direct: \w+, key: "(\w+)"/g)].map((m) => m[1]);
-  for (const [pagePath, prefix, nav] of [
-    ["/", "", trCommon.nav],
-    ["/yorumlar", "", trCommon.nav],
-    ["/en/about", "/en", enCommon.nav],
+  // Every location with its own page copy is listed, in both languages.
+  const pageSlugs = Object.keys(trLocations.detail.local).sort();
+  for (const { areas } of [trFooter, enFooter]) {
+    assert.deepEqual(areas.items.map((a) => a.slug).sort(), pageSlugs);
+  }
+  for (const [pagePath, prefix, nav, { areas }] of [
+    ["/", "", trCommon.nav, trFooter],
+    ["/yorumlar", "", trCommon.nav, trFooter],
+    ["/en/about", "/en", enCommon.nav, enFooter],
   ]) {
     const root = rootOf(inject(SHELL, buildHead({ path: pagePath })));
     const footer = root.slice(root.lastIndexOf("<footer>"));
     // Same entries, in the same order, as the footer visitors see.
     assert.deepEqual(
       [...footer.matchAll(/<a href="[^"]*">([^<]*)<\/a>/g)].map((m) => m[1]),
-      keys.map((key) => nav[key])
+      [...keys.map((key) => nav[key]), ...areas.items.map((a) => a.name)]
     );
-    for (const target of ["/blog", "/lokasyonlar", "/kampanyalar", "/about", "/yorumlar"]) {
+    for (const target of ["/blog", "/lokasyonlar", "/kampanyalar", "/about", "/yorumlar", "/lokasyonlar/manisa"]) {
       assert.ok(footer.includes(`href="${SITE_URL}${prefix}${target}"`), `${pagePath} → ${target}`);
     }
   }
