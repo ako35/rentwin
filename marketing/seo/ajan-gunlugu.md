@@ -18,6 +18,7 @@ Değiştirilen sayfa ölçülmeden yeniden değiştirilmez (hata düzeltmesi har
 | Manisa, Bursa, Foça, Çandarlı sayfaları | metin 26 Ara, alt menü bağlantısı 28 Ara | 25 Ocak 2027 |
 | Kurumsal, uzun dönem, depozitosuz sayfaları | 20–26 Ara | 25 Ocak 2027 |
 | Çift kabin kamyonet sayfası | yeni, 26 Ara | 25 Ocak 2027 |
+| "Günlük mü uzun dönem mi" ve "10 nokta" yazıları | metin 28 Ara | 25 Ocak 2027 |
 | Bütün başlıklar | 28 Ara | 25 Ocak 2027 |
 
 ## Ölçüm tarihleri
@@ -33,8 +34,10 @@ Başlangıç değerleri (26 Kasım – 23 Aralık, tıklama / gösterim / sıra)
 Sırası değişebilir; önce veriye bak.
 
 1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). 11 Ocak’ta `/en/lokasyonlar/candarli` hâlâ "noindex", `/en/depozitosuz-arac-kiralama` hâlâ "Soft 404" ise nedenini ayrıntılı araştır.
-2. İki kısa blog yazısı: "günlük mü uzun dönem mi" (200 kelime) ve "dikkat edilmesi gereken 10 nokta" (240 kelime). Yalnızca teyitli bilgiyle güçlendirilebilir.
-3. Ticari araç yazısının özeti 170 karakter (25 Ocak’tan sonra).
+2. Ticari araç yazısının özeti 170 karakter (25 Ocak’tan sonra).
+3. SSS sayfasında "HGS / OGS" yazıyor; OGS kaldırıldı, "HGS" yeterli (TR ve EN).
+
+Her hafta bak: "günlük mü uzun dönem mi" yazısı üç aracın Aralık 2026 fiyatını yazıyor (C3 2.500 / 45.000, Clio 3.000 / 47.500, Fiorino 2.750 / 40.000 TL). `/arac-kiralama-fiyatlari` ile uyuşmuyorsa yazıyı güncelle; ticari araç yazısındaki Transit fiyatı için de aynısı geçerli.
 
 Şimdilik yapma: araç modeli sayfalarını uzatmak. 28 Aralık’ta bakıldı: 85 günde "egea", "clio", "taliant", "doblo", "ducato", "courier" içeren aramalarda gösterim yok, "fiorino" 2, "transit" 3.
 
@@ -58,4 +61,5 @@ En yeni üstte.
 - EN havalimanı: Google Aliağa sayfasının kopyası sayıyor, ama son taraması 30 Ekim, yani eski metin.
 - **Aynı gün, sahibinin isteğiyle:** Isuzu NPR3D satıldı; panelde "satıldı" işaretlendi (araç sayfası artık 404) ve ticari araç yazısından Isuzu bölümü çıkarıldı. Fiyat ve araç listeleri kendiliğinden güncellenir. 25 Ocak’ta yazıyı ölçerken bunu hesaba kat.
 - **Aynı gün akşam, sahibinin onayıyla (7c07929):** sitenin alt menüsüne "Araç Kiralama Bölgeleri" eklendi (Aliağa, İzmir Havalimanı, Manisa, Bursa, Foça, Çandarlı; TR ve EN). Manisa, Bursa, Foça ve Çandarlı’ya 4–5 sayfa bağlantı veriyordu, artık aynı dildeki her sayfa veriyor. 25 Ocak’ta bu sayfalardaki değişimi 26 Aralık’taki metinden ayırmak mümkün olmayacak.
+- **Aynı akşam, sahibinin isteğiyle iki yazı güçlendirildi (panelden):** "günlük mü uzun dönem mi" 200 → 572 kelime (aylığın kaç günde kazandırdığı, üç fiyat örneği, süreye göre teslim yerleri), "10 nokta" 240 → 551 kelime (her maddede Rentwin’deki uygulama, teslim kontrol listesi). Başlık, adres ve özet aynı. Başlangıç: ikisinin de 85 günde Google’da gösterimi yok.
 - **Ölçüm sırasında yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
