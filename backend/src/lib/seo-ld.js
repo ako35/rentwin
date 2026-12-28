@@ -309,8 +309,8 @@ const FAQ_ITEMS = {
       a: "Araçlar, deposu ne kadar dolu teslim edildiyse aynı seviyede iade edilmelidir. Eksik yakıt, sözleşmedeki birim fiyat üzerinden faturaya yansıtılır.",
     },
     {
-      q: "Köprü ve otoyol (HGS / OGS) geçişleri nasıl ücretlendirilir?",
-      a: "Kiralama süresi boyunca yapılan HGS / OGS geçişleri, araç iadesinden sonra sistem üzerinden sorgulanır ve tespit edilen tutar tarafınıza fatura edilir.",
+      q: "Köprü ve otoyol (HGS) geçişleri nasıl ücretlendirilir?",
+      a: "Kiralama süresi boyunca yapılan HGS geçişleri, araç iadesinden sonra sistem üzerinden sorgulanır ve tespit edilen tutar tarafınıza fatura edilir.",
     },
     {
       q: "Aracı başka bir şehirde teslim edebilir miyim?",
@@ -363,7 +363,7 @@ const FAQ_ITEMS = {
       a: "Return the car with the fuel at the same level it was handed over. Any shortfall is billed at the unit price stated in the rental agreement.",
     },
     {
-      q: "How are bridge and motorway (HGS / OGS) tolls charged?",
+      q: "How are bridge and motorway (HGS) tolls charged?",
       a: "Tolls incurred during the rental are queried through the system after the car is returned, and the amount found is invoiced to you.",
     },
     {

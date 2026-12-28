@@ -367,7 +367,14 @@ const renderPage = async (req, res) => {
     const statusCode =
       data.vehicleMissing || data.locationMissing || data.postMissing ? 404 : 200;
     res.set("Content-Type", "text/html; charset=utf-8");
-    res.set("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+    // A missing page may exist a minute later (a new post, car or location), so
+    // its 404 must not be served stale for a day.
+    res.set(
+      "Cache-Control",
+      statusCode === 404
+        ? "public, s-maxage=60"
+        : "public, s-maxage=3600, stale-while-revalidate=86400"
+    );
     return res.status(statusCode).send(inject(shell, head));
   } catch (err) {
     console.error("prerender failed:", err);

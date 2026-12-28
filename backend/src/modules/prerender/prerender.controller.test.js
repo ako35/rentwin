@@ -2,6 +2,8 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const vm = require("node:vm");
+const prisma = require("../../lib/prisma");
 const { renderPage, renderHeadTags, renderLd, inject } = require("./prerender.controller");
 const { buildHead } = require("../../lib/seo-ld");
 const { SITE_URL } = require("../../lib/site");
@@ -176,6 +178,47 @@ test("prerender failures return 503 instead of an empty page with 200", async (t
   assert.match(response.body, /noindex, nofollow/);
   assert.equal(errors.length, 1);
   assert.match(errors[0][1].message, /shell unavailable/);
+});
+
+test("a missing page is a 404 that caches only briefly", async (t) => {
+  t.mock.method(global, "fetch", async () => ({ ok: true, text: async () => SHELL }));
+  const { findMany } = prisma.location;
+  prisma.location.findMany = async () => [];
+  t.after(() => {
+    prisma.location.findMany = findMany;
+  });
+
+  const headers = {};
+  let statusCode;
+  const response = {
+    set: (name, value) => void (headers[name] = value),
+    status: (code) => {
+      statusCode = code;
+      return { send: () => {} };
+    },
+  };
+  await renderPage({ path: "/lokasyonlar/yeni-sehir" }, response);
+
+  assert.equal(statusCode, 404);
+  assert.equal(headers["Cache-Control"], "public, s-maxage=60");
+});
+
+test("the shell script drops only the homepage snapshot, never a prerendered body", () => {
+  const indexHtml = fs.readFileSync(path.join(__dirname, "../../../../index.html"), "utf8");
+  const [, script] = indexHtml.match(/<script>(if\(location\.pathname[\s\S]*?)<\/script>/);
+  const run = (pathname, snapshot) =>
+    vm.runInNewContext(script, {
+      location: { pathname },
+      // The only lookup it may do: anything wider would throw here.
+      document: { querySelector: (sel) => (sel === "#root > .home-hero" ? snapshot : assert.fail(sel)) },
+    });
+  let removed = 0;
+  const snapshot = { remove: () => void (removed += 1) };
+  run("/", snapshot);
+  assert.equal(removed, 0);
+  run("/vehicles", snapshot);
+  assert.equal(removed, 1);
+  run("/en/sss", null);
 });
 
 test("JSON-LD from a visitor review cannot close its script tag", () => {

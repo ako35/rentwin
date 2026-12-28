@@ -1,6 +1,7 @@
-import { lazy, Suspense } from "react";
+import { Suspense } from "react";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import { loadAdminTranslations } from "../i18n";
+import { lazyPage } from "./lazy-page";
 
 // Only the layout, the homepage and the error/loading screens are in the
 // entry bundle. Every other public page is its own chunk: crawlers get each
@@ -13,71 +14,71 @@ import ErrorPage from "../pages/common/error/page";
 import HomePage from "../pages/common/home/page";
 import LoadingPage from "../pages/common/loading/page";
 
-const AboutPage = lazy(() => import("../pages/common/about/page"));
-const BlogPage = lazy(() => import("../pages/common/blog/page"));
-const BlogDetailPage = lazy(() => import("../pages/common/blog/details/page"));
-const CampaignsPage = lazy(() => import("../pages/common/campaigns/page"));
-const ContactPage = lazy(() => import("../pages/common/contact/page"));
-const FaqPage = lazy(() => import("../pages/common/faq/page"));
-const LandingPage = lazy(() => import("../pages/common/landing/page"));
-const LocationsPage = lazy(() => import("../pages/common/locations/page"));
-const LocationDetailPage = lazy(() => import("../pages/common/locations/details/page"));
-const PrivacyPolicyPage = lazy(() => import("../pages/common/privacy-policy/page"));
-const ReviewsPage = lazy(() => import("../pages/common/reviews/page"));
-const VehiclesPage = lazy(() => import("../pages/common/vehicles/page"));
-const VehicleDetailsPage = lazy(() => import("../pages/common/vehicles/details/page"));
+const AboutPage = lazyPage(() => import("../pages/common/about/page"));
+const BlogPage = lazyPage(() => import("../pages/common/blog/page"));
+const BlogDetailPage = lazyPage(() => import("../pages/common/blog/details/page"));
+const CampaignsPage = lazyPage(() => import("../pages/common/campaigns/page"));
+const ContactPage = lazyPage(() => import("../pages/common/contact/page"));
+const FaqPage = lazyPage(() => import("../pages/common/faq/page"));
+const LandingPage = lazyPage(() => import("../pages/common/landing/page"));
+const LocationsPage = lazyPage(() => import("../pages/common/locations/page"));
+const LocationDetailPage = lazyPage(() => import("../pages/common/locations/details/page"));
+const PrivacyPolicyPage = lazyPage(() => import("../pages/common/privacy-policy/page"));
+const ReviewsPage = lazyPage(() => import("../pages/common/reviews/page"));
+const VehiclesPage = lazyPage(() => import("../pages/common/vehicles/page"));
+const VehicleDetailsPage = lazyPage(() => import("../pages/common/vehicles/details/page"));
 
 // The admin translations are fetched alongside the layout chunk, so every
 // admin page (all rendered inside AdminLayout) finds its namespace ready.
-const AdminLayout = lazy(() =>
+const AdminLayout = lazyPage(() =>
   Promise.all([import("../layouts/admin/layout"), loadAdminTranslations()]).then(([layout]) => layout)
 );
-const AuthLayout = lazy(() => import("../layouts/auth/layout"));
-const UserLayout = lazy(() => import("../layouts/user/layout"));
+const AuthLayout = lazyPage(() => import("../layouts/auth/layout"));
+const UserLayout = lazyPage(() => import("../layouts/user/layout"));
 
-const LoginPage = lazy(() => import("../pages/common/login/page"));
-const RegisterPage = lazy(() => import("../pages/common/register/page"));
-const UserProfilePage = lazy(() => import("../pages/common/user/profile/page"));
-const UserReservationsPage = lazy(() => import("../pages/common/user/reservations/page"));
-const UserReservationDetailsPage = lazy(() => import("../pages/common/user/reservations/details/page"));
+const LoginPage = lazyPage(() => import("../pages/common/login/page"));
+const RegisterPage = lazyPage(() => import("../pages/common/register/page"));
+const UserProfilePage = lazyPage(() => import("../pages/common/user/profile/page"));
+const UserReservationsPage = lazyPage(() => import("../pages/common/user/reservations/page"));
+const UserReservationDetailsPage = lazyPage(() => import("../pages/common/user/reservations/details/page"));
 
-const AdminAnnouncementsPage = lazy(() => import("../pages/admin/announcements/page"));
-const AdminBlogPage = lazy(() => import("../pages/admin/blog/page"));
-const AdminCampaignsPage = lazy(() => import("../pages/admin/campaigns/page"));
-const AdminComingSoonPage = lazy(() => import("../pages/admin/coming-soon/page"));
-const AdminContactMessagesPage = lazy(() => import("../pages/admin/contact-messages/page"));
-const AdminContactMessageDetailsPage = lazy(() => import("../pages/admin/contact-messages/details/page"));
-const AdminDashboard = lazy(() => import("../pages/admin/dashboard/page"));
-const AdminExtrasPage = lazy(() => import("../pages/admin/extras/page"));
-const AdminPriceListPage = lazy(() => import("../pages/admin/price-list/page"));
-const AdminSettingsPage = lazy(() => import("../pages/admin/settings/page"));
-const AdminFinancePage = lazy(() => import("../pages/admin/finance/page"));
-const AdminCariLedgerPage = lazy(() => import("../pages/admin/finance/cari/page"));
-const AdminCariStatementPrintPage = lazy(() => import("../pages/admin/finance/cari/print"));
-const AdminBranchesPage = lazy(() => import("../pages/admin/branches/page"));
-const AdminRentalLocationsPage = lazy(() => import("../pages/admin/rental-locations/page"));
-const AdminContractsPage = lazy(() => import("../pages/admin/contracts/page"));
-const AdminContractDetailsPage = lazy(() => import("../pages/admin/contracts/details/page"));
-const AdminContractPrintPage = lazy(() => import("../pages/admin/contracts/print/page"));
+const AdminAnnouncementsPage = lazyPage(() => import("../pages/admin/announcements/page"));
+const AdminBlogPage = lazyPage(() => import("../pages/admin/blog/page"));
+const AdminCampaignsPage = lazyPage(() => import("../pages/admin/campaigns/page"));
+const AdminComingSoonPage = lazyPage(() => import("../pages/admin/coming-soon/page"));
+const AdminContactMessagesPage = lazyPage(() => import("../pages/admin/contact-messages/page"));
+const AdminContactMessageDetailsPage = lazyPage(() => import("../pages/admin/contact-messages/details/page"));
+const AdminDashboard = lazyPage(() => import("../pages/admin/dashboard/page"));
+const AdminExtrasPage = lazyPage(() => import("../pages/admin/extras/page"));
+const AdminPriceListPage = lazyPage(() => import("../pages/admin/price-list/page"));
+const AdminSettingsPage = lazyPage(() => import("../pages/admin/settings/page"));
+const AdminFinancePage = lazyPage(() => import("../pages/admin/finance/page"));
+const AdminCariLedgerPage = lazyPage(() => import("../pages/admin/finance/cari/page"));
+const AdminCariStatementPrintPage = lazyPage(() => import("../pages/admin/finance/cari/print"));
+const AdminBranchesPage = lazyPage(() => import("../pages/admin/branches/page"));
+const AdminRentalLocationsPage = lazyPage(() => import("../pages/admin/rental-locations/page"));
+const AdminContractsPage = lazyPage(() => import("../pages/admin/contracts/page"));
+const AdminContractDetailsPage = lazyPage(() => import("../pages/admin/contracts/details/page"));
+const AdminContractPrintPage = lazyPage(() => import("../pages/admin/contracts/print/page"));
 // Customer signing page (opened by the Saha app); needs the admin namespace
 // for the printed documents' texts.
-const ContractSignPage = lazy(() =>
+const ContractSignPage = lazyPage(() =>
   Promise.all([import("../pages/sign/page"), loadAdminTranslations()]).then(([page]) => page)
 );
-const AdminReservationsPage = lazy(() => import("../pages/admin/reservations/page"));
-const AdminReservationFormPage = lazy(() => import("../pages/admin/reservations/form/page"));
-const AdminReviewsPage = lazy(() => import("../pages/admin/reviews/page"));
-const AdminGoogleReviewsPage = lazy(() => import("../pages/admin/reviews/google/page"));
-const AdminUsersPage = lazy(() => import("../pages/admin/users/page"));
-const AdminUserDetailsPage = lazy(() => import("../pages/admin/users/details/page"));
-const AdminVehiclesPage = lazy(() => import("../pages/admin/vehicles/page"));
-const AdminVehicleDetailsPage = lazy(() => import("../pages/admin/vehicles/details/page"));
-const AdminNewVehiclePage = lazy(() => import("../pages/admin/vehicles/new/page"));
-const AdminVehicleModelImagesPage = lazy(() => import("../pages/admin/vehicles/model-images/page"));
-const AdminVehicleStatusBoardPage = lazy(() => import("../pages/admin/vehicles/status-board/page"));
-const AdminFleetMapPage = lazy(() => import("../pages/admin/vehicles/fleet-map/page"));
-const AdminGpsAlertsPage = lazy(() => import("../pages/admin/vehicles/gps-alerts/page"));
-const AdminNewCustomerPage = lazy(() => import("../pages/admin/users/new/page"));
+const AdminReservationsPage = lazyPage(() => import("../pages/admin/reservations/page"));
+const AdminReservationFormPage = lazyPage(() => import("../pages/admin/reservations/form/page"));
+const AdminReviewsPage = lazyPage(() => import("../pages/admin/reviews/page"));
+const AdminGoogleReviewsPage = lazyPage(() => import("../pages/admin/reviews/google/page"));
+const AdminUsersPage = lazyPage(() => import("../pages/admin/users/page"));
+const AdminUserDetailsPage = lazyPage(() => import("../pages/admin/users/details/page"));
+const AdminVehiclesPage = lazyPage(() => import("../pages/admin/vehicles/page"));
+const AdminVehicleDetailsPage = lazyPage(() => import("../pages/admin/vehicles/details/page"));
+const AdminNewVehiclePage = lazyPage(() => import("../pages/admin/vehicles/new/page"));
+const AdminVehicleModelImagesPage = lazyPage(() => import("../pages/admin/vehicles/model-images/page"));
+const AdminVehicleStatusBoardPage = lazyPage(() => import("../pages/admin/vehicles/status-board/page"));
+const AdminFleetMapPage = lazyPage(() => import("../pages/admin/vehicles/fleet-map/page"));
+const AdminGpsAlertsPage = lazyPage(() => import("../pages/admin/vehicles/gps-alerts/page"));
+const AdminNewCustomerPage = lazyPage(() => import("../pages/admin/users/new/page"));
 
 const lazyRoute = (element) => <Suspense fallback={<LoadingPage />}>{element}</Suspense>;
 

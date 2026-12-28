@@ -25,8 +25,8 @@
       "a": "Araçlar, deposu ne kadar dolu teslim edildiyse aynı seviyede iade edilmelidir. Eksik yakıt, sözleşmedeki birim fiyat üzerinden faturaya yansıtılır."
     },
     {
-      "q": "Köprü ve otoyol (HGS / OGS) geçişleri nasıl ücretlendirilir?",
-      "a": "Kiralama süresi boyunca yapılan HGS / OGS geçişleri, araç iadesinden sonra sistem üzerinden sorgulanır ve tespit edilen tutar tarafınıza fatura edilir."
+      "q": "Köprü ve otoyol (HGS) geçişleri nasıl ücretlendirilir?",
+      "a": "Kiralama süresi boyunca yapılan HGS geçişleri, araç iadesinden sonra sistem üzerinden sorgulanır ve tespit edilen tutar tarafınıza fatura edilir."
     },
     {
       "q": "Aracı başka bir şehirde teslim edebilir miyim?",
