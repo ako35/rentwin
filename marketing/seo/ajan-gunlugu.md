@@ -33,7 +33,7 @@ Başlangıç değerleri (26 Kasım – 23 Aralık, tıklama / gösterim / sıra)
 
 Sırası değişebilir; önce veriye bak.
 
-1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). `/en/lokasyonlar/candarli` ve `/en/depozitosuz-arac-kiralama` için neden araştırıldı, düzeltildi (aşağıda); 11 Ocak’ta yeni tarama tarihine bak.
+1. Dizine girmeyen sayfaları izle (28 Aralık kaydındaki liste). `/en/lokasyonlar/candarli` ve `/en/depozitosuz-arac-kiralama` için neden araştırıldı, düzeltildi (aşağıda). 28–29 Aralık’ta sahibinin onayıyla 8 sayfa için dizine ekleme istendi; aynı sayfalar için yeniden isteme (Google’a göre sırayı değiştirmez). 11 Ocak’ta yeni tarama tarihine bak.
 2. Ticari araç yazısının özeti 170 karakter (25 Ocak’tan sonra).
 
 Panelden yazı ya da fiyat değişince Google’a giden sayfa bir saate kadar eski kalabilir. Dizine ekleme istemeden önce sayfayı Googlebot kimliğiyle parametresiz aç, yeni metni gördüğünden emin ol.
@@ -64,4 +64,5 @@ En yeni üstte.
 - **Aynı gün akşam, sahibinin onayıyla (7c07929):** sitenin alt menüsüne "Araç Kiralama Bölgeleri" eklendi (Aliağa, İzmir Havalimanı, Manisa, Bursa, Foça, Çandarlı; TR ve EN). Manisa, Bursa, Foça ve Çandarlı’ya 4–5 sayfa bağlantı veriyordu, artık aynı dildeki her sayfa veriyor. 25 Ocak’ta bu sayfalardaki değişimi 26 Aralık’taki metinden ayırmak mümkün olmayacak.
 - **Aynı akşam, sahibinin isteğiyle iki yazı güçlendirildi (panelden):** "günlük mü uzun dönem mi" 200 → 572 kelime (aylığın kaç günde kazandırdığı, üç fiyat örneği, süreye göre teslim yerleri), "10 nokta" 240 → 551 kelime (her maddede Rentwin’deki uygulama, teslim kontrol listesi). Başlık, adres ve özet aynı. Başlangıç: ikisinin de 85 günde Google’da gösterimi yok.
 - **Dizin sorunu araştırıldı ve düzeltildi (352897a):** Google sayfayı tarayıcı gibi de çalıştırıyor. `index.html`’deki betik, uygulama yüklenmeden önce hazır metni siliyordu; uygulama dosyası o an yüklenemezse sayfa bomboş kalıyordu (yerelde denendi: 0 kelime, şimdi 691). "Soft 404"ün en olası nedeni bu, ama kanıtlanamaz: 28 Aralık’ta Google’ın canlı testi aynı sayfayı eski sürümde de sorunsuz gördü. Ayrıca olmayan `/assets` dosyası artık 404 veriyor, 404 sayfaları önbellekte bir gün değil bir dakika kalıyor, yayından sonra açık kalan sekme sayfayı bir kez yeniliyor. SSS’de "HGS / OGS" → "HGS".
+- **Dizine ekleme istendi (28–29 Aralık, 8 / 8 kabul):** dizinde olmayan 6 sayfa: `/cift-kabin-kamyonet-kiralama`, EN depozitosuz, ticari, kurumsal, havalimanı, Çandarlı. Zaten dizinde olup metni yenilenen 2 yazı: "günlük mü uzun dönem mi", "10 nokta". İstenmeyen 4 sayfa: EN çift kabin, blog, iletişim, Foça.
 - **Ölçüm sırasında yapılan:** yok. **Sıradaki:** 4 Ocak haftalık bakış, 11 Ocak ara bakış.
