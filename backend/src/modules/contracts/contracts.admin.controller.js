@@ -1,7 +1,7 @@
 const prisma = require("../../lib/prisma");
 const { deletePrivateFile } = require("../../lib/storage");
 const HttpError = require("../../lib/http-error");
-const { parseFrontendDateTime, resolveWindow } = require("../../lib/dates");
+const { parseFrontendDateTime, resolveWindow, wallDayStart } = require("../../lib/dates");
 const {
   serializeScheduleRow,
   serializeVehicle,
@@ -14,7 +14,13 @@ const {
 const { parsePageParams, buildPageResponse } = require("../../lib/pagination");
 const asyncHandler = require("../../middleware/async-handler");
 const { ALLOWED_SORT_FIELDS } = require("./contracts.shared");
-const { nextContractNo, num, hgsRangesCoverPeriod, hgsCoverageReach } = require("./contract-fields");
+const {
+  nextContractNo,
+  num,
+  hgsRangesCoverPeriod,
+  hgsCoverageReach,
+  openInvoiceDueDay,
+} = require("./contract-fields");
 const { recomputeContractFinancials } = require("./contract-financials");
 const { round2 } = require("../../lib/dates");
 const { syncContractDebit, voidContractLedger, restoreContractLedger } = require("../../lib/ledger");
@@ -590,11 +596,12 @@ const getHgsPendingContracts = asyncHandler(async (req, res) => {
 // Contracts missing an invoice that covers the days actually rented:
 //   - closed (DONE) contracts with zero Invoice rows at all, same as before.
 //   - still-open MONTHLY contracts (not cancelled) whose logged invoice
-//     periods don't reach today yet — a long-running corporate rental used
-//     to hide from this panel entirely until it was finally returned, which
-//     could be months away. DAILY contracts are invoiced once at return, so
-//     an open one isn't "missing" an invoice yet — that's exactly the first
-//     bullet's job once it closes.
+//     periods don't reach today yet, or stop today although the rental was
+//     extended past it (see openInvoiceDueDay) — a long-running corporate
+//     rental used to hide from this panel entirely until it was finally
+//     returned, which could be months away. DAILY contracts are invoiced once
+//     at return, so an open one isn't "missing" an invoice yet — that's
+//     exactly the first bullet's job once it closes.
 // Coverage is the same union-of-ranges test the HGS panel runs against its
 // check log, run here against Invoice.periodFrom/periodTo instead.
 const getInvoicePendingContracts = asyncHandler(async (req, res) => {
@@ -614,7 +621,7 @@ const getInvoicePendingContracts = asyncHandler(async (req, res) => {
     }),
   ]);
 
-  const now = new Date();
+  const today = wallDayStart();
 
   // A closed contract is pending if:
   //   (a) it has zero invoices, OR
@@ -644,7 +651,7 @@ const getInvoicePendingContracts = asyncHandler(async (req, res) => {
     return !hgsRangesCoverPeriod(
       dated.map((i) => ({ rangeFrom: i.periodFrom, rangeTo: i.periodTo })),
       c.pickUpTime,
-      now
+      openInvoiceDueDay(c.dropOffTime, today)
     );
   });
 
