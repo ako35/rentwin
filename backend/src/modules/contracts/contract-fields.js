@@ -190,19 +190,13 @@ const hgsRangesCoverPeriod = (rows, pickUp, dropOff) => {
   return !!reach && reach >= end;
 };
 
-// Last day the invoices of a still-open MONTHLY contract must reach. Months are
-// billed at their start, so a rental that runs on past tomorrow already owes
-// the period that begins today — an invoice ending today (28.11 – 28.12) does
-// not cover it. Without this, a contract extended on its last day only showed
-// up as "invoice missing" the day after. The one-day margin keeps a rental that
-// ends today or tomorrow off the list. Mirrored in the frontend's
-// contract-helpers.isInvoicePending.
-const openInvoiceDueDay = (dropOff, today) => {
-  const day = isoDay(today);
-  const tomorrow = isoDayAfter(day);
-  const end = isoDay(dropOff);
-  return end && end > tomorrow ? tomorrow : day;
-};
+// Last day the invoices of a still-open MONTHLY contract must reach: tomorrow.
+// Months are billed at their start, so on the very day the invoiced period ends
+// (28.11 – 28.12, today the 28th) the next one is due, whether or not the
+// contract has been extended yet — the owner wants it listed on that day, not
+// the day after. Closing the contract takes it off again. Mirrored in the
+// frontend's contract-helpers.isInvoicePending.
+const openInvoiceDueDay = (today) => isoDayAfter(isoDay(today));
 
 module.exports = {
   CONTRACT_NOTE_FIELDS,

@@ -303,9 +303,8 @@ export const hgsRangesCoverPeriod = (rows, startStr, endStr) => {
 //     is an automatic miss; ad-hoc invoices without periodFrom/periodTo are
 //     ignored in the coverage check (assumed intentional).
 //   • MONTHLY still-open: pending whenever the invoiced periods
-//     (union of periodFrom/periodTo) don't yet cover pick-up → today, or stop
-//     today although the rental runs on past tomorrow (months are billed at
-//     their start, so an extension owes its invoice on its first day).
+//     (union of periodFrom/periodTo) end today or earlier (months are billed
+//     at their start, so the next one is due the day the last one ends).
 //   • CANCELLED is never pending.
 // Feeds the "Fatura" tab's red flag on the contract detail screen.
 export const isInvoicePending = (values, invoices = []) => {
@@ -325,12 +324,11 @@ export const isInvoicePending = (values, invoices = []) => {
 
   if (values.rentalType !== "MONTHLY") return false;
   const dated = invoices.filter((i) => i.periodFrom && i.periodTo);
-  const today = moment().format("YYYY-MM-DD");
   const tomorrow = moment().add(1, "day").format("YYYY-MM-DD");
   return !hgsRangesCoverPeriod(
     dated.map((i) => ({ rangeFrom: i.periodFrom, rangeTo: i.periodTo })),
     values.pickUpDate,
-    values.dropOffDate > tomorrow ? tomorrow : today
+    tomorrow
   );
 };
 
