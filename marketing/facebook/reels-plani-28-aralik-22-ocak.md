@@ -34,7 +34,7 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 | 2 | Çar 30 Ara | **1 Ocak'tan itibaren trafik cezaları: en sık 3 hata** (kırmızı ışık, seyir hâlinde telefon, emniyet kemeri) | "1 Ocak'tan itibaren cezalar değişiyor ⚠️" | sahibinin 23 Aralık sürüş videosu (yalnız yol) + mevcut Egea paneli | Taslak hazır (`reels/reel-trafik-cezalari.json`, 12,7 sn, müzikli); sahibi 26 Aralık'ta "bu hâliyle kalsın" dedi, ek çekim yok. **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** (30 Aralık 19:30, üç hesap); planlama rakam kontrolünden sonra, 29 Aralık'ta. Rakamlar hesaplandı (%27,83; Resmî Gazete 24 Kasım 2026): kırmızı ışık ve telefon 6.391 TL (tekrarı 12.783), kemer 3.195 TL. 29 Aralık'ta Emniyet'in 2027 rehberi henüz yayımlanmamıştı; **sahibi aynı gün bu rakamlarla planlamayı onayladı** ve video **üç hesapta 30 Aralık 19:30'a planlandı** (YouTube HavvhvXBGFM). Yerel sayfanın tablosu kaynak olarak kullanılmaz (yapay zekâ etiketli) |
 | 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | sahibinin WhatsApp'ından 11 Aralık tarihli gerçek Transit videosu | Taslak 26 Aralık'ta hazırlandı ve sahibine gösterildi (`reels/reel-transit-cift-kabin.json`, 13,4 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** ve **aynı gün üç hesapta 1 Ocak 19:30'a planlandı** (YouTube: NolOh3BNRfg). |
 | 4 | Pzt 4 Oca | Karda yola çıkmadan 3 kontrol (ilk fikir: "Kış geldi, araçlarımız hazır mı?") | "Karda yola çıkmadan 3 kontrol" | 11 Aralık tarihli karlı Transit videosu | Taslak 26 Aralık'ta hazırlandı (`reels/reel-karda-3-kontrol.json`, 13,2 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı; üç hesapta 4 Ocak 19:30'a planlandı** (YouTube 5u3Gx6FydXo). Lastik, kaput, antifriz çekimi olmadığı için "araçlarımız hazır" denmiyor. Google Fotoğraflar'da arandı, uygun kış kontrolü ya da Doblo videosu çıkmadı |
-| 5 | Çar 6 Oca | **Kiralık aracı teslim alırken bu 4 yere bakın** (#10 öne alındı) | "Kiralık aracı teslim alırken bu 4 yere bak 👇" | Pexels hazır videoları (20751089, 41272385, 41420641, 6817078, 5787612, 7154239) | Sahibi 29 Aralık'ta çekim yapılmamasını, ücretsiz hazır videoların kullanılmasını istedi. Taslak 29 Aralık'ta hazır (`reels/reel-teslim-4-yer.json`, 19,6 sn, müzikli); **sahibinin onayını bekliyor.** Havalimanı videosu (eski #5) gerçek yolculuk gerektirdiği için çıkarıldı |
+| 5 | Çar 6 Oca | **Kiralık aracı teslim alırken bu 4 yere bakın** (#10 öne alındı) | "Kiralık aracı teslim alırken bu 4 yere bak 👇" | Pexels hazır videoları (20751089, 41272385, 41420641, 6817078, 5787612, 7154239) | Sahibi 29 Aralık'ta çekim yapılmamasını, ücretsiz hazır videoların kullanılmasını istedi. Taslak 29 Aralık'ta hazırlandı (`reels/reel-teslim-4-yer.json`, 19,6 sn, müzikli). **Sahibi video ve açıklamayı 29 Aralık'ta onayladı; üç hesapta 6 Ocak 19:30'a planlandı** (YouTube JT23D5QAdcI). Havalimanı videosu (eski #5) gerçek yolculuk gerektirdiği için çıkarıldı |
 | 6 | Cum 8 Oca | Bize böyle geliyor… size böyle gidiyor | "Bize böyle geliyor…" | kart A-5 | |
 | 7 | Pzt 11 Oca | **Sahibinin sesiyle:** "HGS ve köprü ücreti nasıl yansıyor?" | "Kiralık araçta HGS nasıl ödenir?" | kart C-1 | Yüz isteğe bağlı; eller + ses de olur |
 | 8 | Çar 13 Oca | Hangi iş için hangi araç? Egea / Doblo / Transit | "Hangi iş için hangi araç?" | kart C-2 | |
@@ -92,7 +92,24 @@ Aliağa'dan yol ve araç ipuçları için takip edin.
 #kışlastiği #güvenlisürüş #aliağa #araçkiralama #manisa
 ```
 
+**6 Ocak, onaylı açıklama** (site adresi yok, Facebook bağlantı sınırı):
+
+```
+Kiralık aracı teslim alırken bu 4 yere bakın 👇
+1️⃣ Kaporta: çizik ve göçük
+2️⃣ Lastikler: diş derinliği ve jant
+3️⃣ Aynalar ve camlar: çatlak, kırık
+4️⃣ Gösterge: yakıt seviyesi ve km
+
+Gördüğünüz hasarı teslimden önce fotoğraflayın. Kaydedin, lazım olur.
+Aliağa'dan yol ve araç ipuçları için takip edin.
+📞 0507 350 31 35
+#araçkiralama #kiralıkaraç #aliağa #manisa #izmir
+```
+
 ## Çekim kartları (sahibi ya da bir çalışan)
+
+**29 Aralık 2026'dan beri kullanılmıyor:** sahibi "artık benden video isteme" dedi; Reels'ler Pexels/Pixabay'deki ücretsiz hazır videolardan üretiliyor. Kartlar yalnızca sahibi kendiliğinden çekim yapmak isterse diye duruyor.
 
 Genel kurallar:
 - Telefonla, dikey, 1x lens, gün ışığında çekilir. Her sahne en az 5 saniye sabit tutulur.

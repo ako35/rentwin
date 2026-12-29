@@ -39,6 +39,7 @@
 | 25 Ara 2026, 19:30 | Depozito alıyor musunuz? 🚗 Aliağa · Manisa araç kiralama #shorts | sessiz, yazılı depozito Reels'i (`reel-depozito.json`, dosya `C:\temp`) | https://youtube.com/shorts/G4GjJNVsJ50 (yayınlandı) |
 | 28 Ara 2026, 19:30 | Araç kiralamak için ne gerekli? 🚗 Aliağa · Manisa araç kiralama #shorts | sessiz, yazılı (`reel-ne-gerekli.json`, dosya `C:\temp`) | https://youtube.com/shorts/kJzhHkw06wE (Studio'da planlı) |
 | 30 Ara 2026, 19:30 | 1 Ocak 2027'den itibaren trafik cezaları ⚠️ Aliağa · Manisa araç kiralama #shorts | müzikli, yazılı (`reel-trafik-cezalari.json`, dosya `C:\temp`) | https://youtube.com/shorts/HavvhvXBGFM (Studio'da planlı) |
+| 6 Oca 2027, 19:30 | Kiralık aracı teslim alırken bu 4 yere bakın 👇 Aliağa · Manisa araç kiralama #shorts | Pexels hazır videoları, müzikli (`reel-teslim-4-yer.json`, dosya `C:\temp`) | https://youtube.com/shorts/JT23D5QAdcI (Studio'da planlı) |
 | 1 Oca 2027, 19:30 | Ford Transit Çift Kabin: 7 kişi + yük kasası 🚚 Aliağa · Manisa araç kiralama #shorts | müzikli, yazılı (`reel-transit-cift-kabin.json`, dosya `C:\temp`) | https://youtube.com/shorts/NolOh3BNRfg (Studio'da planlı) |
 | 4 Oca 2027, 19:30 | Karda yola çıkmadan 3 kontrol ❄️ Aliağa · Manisa araç kiralama #shorts | müzikli, yazılı (`reel-karda-3-kontrol.json`, dosya `C:\temp`) | https://youtube.com/shorts/5u3Gx6FydXo (Studio'da planlı) |
 
