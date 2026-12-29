@@ -1,0 +1,24 @@
+{
+  "output": "C:/temp/rentwin-cekimler/2027-01-06-stok/reel-teslim-4-yer-taslak.mp4",
+  "fps": 30,
+  "cover": { "at": 0.9, "output": "C:/temp/rentwin-cekimler/2027-01-06-stok/reel-teslim-4-yer-kapak.jpg" },
+  "segments": [
+    { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/pexels-20751089-arac-yani.mp4", "from": 0.5, "to": 3.0, "layout": "crop",
+      "texts": [{ "text": "Kiralık aracı\nteslim alırken\nbu 4 yere bak 👇", "from": 0, "to": 2.5, "pos": "top", "size": 78, "style": "hook", "accent": "bu 4 yere bak 👇" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/pexels-41272385-kapi.mp4", "from": 1.0, "to": 4.0, "layout": "crop",
+      "texts": [{ "text": "1/4 Kaporta\nÇizik ve göçük var mı?", "from": 0, "to": 3.0, "pos": "top", "size": 68, "accent": "1/4 Kaporta" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/pexels-41420641-lastik.mp4", "from": 2.0, "to": 5.0, "layout": "crop",
+      "texts": [{ "text": "2/4 Lastikler\nDiş derinliği ve jant", "from": 0, "to": 3.0, "pos": "top", "size": 68, "accent": "2/4 Lastikler" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/pexels-6817078-ayna.mp4", "from": 5.0, "to": 8.0, "layout": "crop",
+      "texts": [{ "text": "3/4 Aynalar ve camlar\nÇatlak, kırık var mı?", "from": 0, "to": 3.0, "pos": "top", "size": 66, "accent": "3/4 Aynalar ve camlar" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/pexels-5787612-gosterge-yavas.mp4", "from": 0.0, "to": 3.1, "layout": "crop",
+      "texts": [{ "text": "4/4 Gösterge\nYakıt seviyesi ve km", "from": 0, "to": 3.1, "pos": "top", "size": 68, "accent": "4/4 Gösterge" }] },
+    { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/pexels-7154239-anahtar.mp4", "from": 1.0, "to": 4.0, "layout": "crop",
+      "texts": [{ "text": "Hasarı teslimden önce\nfotoğrafla 📸\nKaydet, lazım olur", "from": 0, "to": 3.0, "pos": "top", "size": 62, "accent": "fotoğrafla 📸" }] }
+  ],
+  "endCard": { "seconds": 2.0, "lines": [
+    { "text": "Rentwin Araç Kiralama", "size": 66 },
+    { "text": "Aliağa · Manisa", "size": 46, "color": "#3eb846" },
+    { "text": "rentwin.com.tr", "size": 44, "color": "#cfd8d2" } ] },
+  "voiceover": { "src": "C:/temp/rentwin-cekimler/2027-01-06-stok/muzik.wav", "delay": 0 }
+}
