@@ -391,7 +391,7 @@ Gönderim kaydı:
 **Metin:** 14 Aralık metninin İzmir uyarlaması. Uzun dönem kiralama öne çıkıyor, ofis Aliağa, fiyat ve 7/24 vaadi yok, çıkma cümlesi var. UTM: `izmir-osb`.
 
 **Takvim (sahibi 16 Aralık'ta "Evet, planla" dedi):** 17, 18, 19, 22, 23 ve 24 Aralık'ta günde 130 e-posta.
-- Zamanlanmış görev `rentwin-izmir-osb` her gün 11:00'de çalışır. 17–19 Aralık'ta 09:30'daki Manisa hatırlatmalarından sonraya denk gelir.
+- (Görev, kampanya bittiği için 29 Aralık’ta silindi.) Zamanlanmış görev `rentwin-izmir-osb` her gün 11:00'de çalışır. 17–19 Aralık'ta 09:30'daki Manisa hatırlatmalarından sonraya denk gelir.
 - Önce gelen kutusuna (geri dönen, yanıt veren, çıkmak isteyen) ve arama listesine bakar. Geri dönenler çoğalırsa ya da kara liste uyarısı gelirse durmayı önerir.
 - O günün sayısını ve iki örnek metni gösterir, **sahibinin o günkü açık onayını bekler**.
 - Önce tek bir e-postayla dener. Sonra yaklaşık bir saat arayla ~43'lük 3 partide gönderir (saatte en fazla ~45) ve Gönderilenler'den doğrular.
