@@ -35,7 +35,7 @@ Rakip araştırmasında (§15) en çok etkileşim alan videoların ortak noktas�
 | 3 | Cum 1 Oca | Ford Transit Çift Kabin: 7 kişi + yük kasası | "7 kişi + yük kasası, B ehliyetle" | sahibinin WhatsApp'ından 11 Aralık tarihli gerçek Transit videosu | Taslak 26 Aralık'ta hazırlandı ve sahibine gösterildi (`reels/reel-transit-cift-kabin.json`, 13,4 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı** ve **aynı gün üç hesapta 1 Ocak 19:30'a planlandı** (YouTube: NolOh3BNRfg). |
 | 4 | Pzt 4 Oca | Karda yola çıkmadan 3 kontrol (ilk fikir: "Kış geldi, araçlarımız hazır mı?") | "Karda yola çıkmadan 3 kontrol" | 11 Aralık tarihli karlı Transit videosu | Taslak 26 Aralık'ta hazırlandı (`reels/reel-karda-3-kontrol.json`, 13,2 sn, müzikli, plaka görünmüyor). **Sahibi video ve açıklamayı 26 Aralık'ta onayladı; üç hesapta 4 Ocak 19:30'a planlandı** (YouTube 5u3Gx6FydXo). Lastik, kaput, antifriz çekimi olmadığı için "araçlarımız hazır" denmiyor. Google Fotoğraflar'da arandı, uygun kış kontrolü ya da Doblo videosu çıkmadı |
 | 5 | Çar 6 Oca | **Kiralık aracı teslim alırken bu 4 yere bakın** (#10 öne alındı) | "Kiralık aracı teslim alırken bu 4 yere bak 👇" | Pexels hazır videoları (20751089, 41272385, 41420641, 6817078, 5787612, 7154239) | Sahibi 29 Aralık'ta çekim yapılmamasını, ücretsiz hazır videoların kullanılmasını istedi. Taslak 29 Aralık'ta hazırlandı (`reels/reel-teslim-4-yer.json`, 19,6 sn, müzikli). **Sahibi video ve açıklamayı 29 Aralık'ta onayladı; üç hesapta 6 Ocak 19:30'a planlandı** (YouTube JT23D5QAdcI). Havalimanı videosu (eski #5) gerçek yolculuk gerektirdiği için çıkarıldı |
-| 6 | Cum 8 Oca | Bize böyle geliyor… size böyle gidiyor | "Bize böyle geliyor…" | kart A-5 | |
+| 6 | Cum 8 Oca | **Gösterge ışıkları: hangisinde hemen durmalısın?** (kirli/temiz videosunun yerine) | "Hangi ışıkta hemen durmalısın? 🚨" | Pexels hazır videoları (35585186, 35585184, 35585177) | 19,9 sn, müzikli (`reels/reel-gosterge-isiklari.json`). **Sahibi video ve açıklamayı 29 Aralık'ta onayladı; üç hesapta 8 Ocak 19:30'a planlandı** (YouTube 7ED6zyb04P0) |
 | 7 | Pzt 11 Oca | **Sahibinin sesiyle:** "HGS ve köprü ücreti nasıl yansıyor?" | "Kiralık araçta HGS nasıl ödenir?" | kart C-1 | Yüz isteğe bağlı; eller + ses de olur |
 | 8 | Çar 13 Oca | Hangi iş için hangi araç? Egea / Doblo / Transit | "Hangi iş için hangi araç?" | kart C-2 | |
 | 9 | Cum 15 Oca | Manisa ofisimiz | "Manisa'dayız 📍" | kart C-3 | |
@@ -105,6 +105,21 @@ Gördüğünüz hasarı teslimden önce fotoğraflayın. Kaydedin, lazım olur.
 Aliağa'dan yol ve araç ipuçları için takip edin.
 📞 0507 350 31 35
 #araçkiralama #kiralıkaraç #aliağa #manisa #izmir
+```
+
+**8 Ocak, onaylı açıklama:**
+
+```
+Gösterge ışıkları: hangisinde hemen durmalısınız? 🚨
+Kontağı açınca bütün ışıkların kısa süre yanması normaldir, motor çalışınca sönmeleri gerekir.
+🔴 Kırmızı: güvenli bir yerde durun, motoru kapatın.
+🟡 Sarı: kısa sürede servise gidin.
+🟢🔵 Yeşil ve mavi: yalnızca bilgi (far, sinyal).
+Kiralık araçta bir uyarı ışığı yanarsa bizi arayın.
+
+Kaydedin, lazım olur. Aliağa'dan yol ve araç ipuçları için takip edin.
+📞 0507 350 31 35
+#araçipucu #göstergeışıkları #aliağa #araçkiralama #manisa
 ```
 
 ## Çekim kartları (sahibi ya da bir çalışan)
