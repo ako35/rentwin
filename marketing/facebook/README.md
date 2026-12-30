@@ -980,6 +980,85 @@ Video ayarı `reels/reel-depozito.json` (sessiz sürüm). Dosyalar `C:\temp\rent
 
 **Pzt 28 Aralık videosu:** `reels/reel-ne-gerekli.json` → "Araç kiralamak için ne gerekli?" sessiz, yazılı, 16,2 sn (25 yaş / en az 3 yıllık ehliyet / kimlik / depozito yok). Dosya `C:\temp\rentwin-cekimler\2026-12-28\`. Sahibi 25 Aralık'ta onayladı, üç hesapta 19:30'a planlandı.
 
+## 17. Reels kalitesi: çok izlenen videoları kendi aracımızda yeniden çekmek (29 Aralık 2026)
+
+Sahibi: "Takipçi sayısını artırmak için Reels'leri daha kaliteli hale getirmemiz gerekiyor. Reels'leri internetten bulalım, üzerinde oynama yaparak, edit'leyerek kendimize uyarlayalım."
+
+### Başkasının videosu neden kullanılmaz (§15'in devamı)
+
+- Videonun hakkı çekene ait. Telif şikâyetinde Instagram videoyu kaldırır, tekrarında hesabı kısıtlar.
+- Instagram 2024'ten beri başkasından alınıp yeniden yüklenen videoları önerilerden çıkarıyor, yerine orijinalini gösteriyor. Bunu sürekli yapan hesaplar önerilerin tamamından çıkarılıyor. Çerçeve, yazı ya da logo eklemek "değişiklik" sayılmıyor.
+- İzleyen başka bir aracı ve başka bir şehri görür; Rentwin'e güven oluşmaz.
+- Örnek: aşağıdaki @araba_ogrenin videolarında Çince tabela ve Çin plakaları görünüyor. Büyük ihtimalle başka platformdan alınmış videolar Türkçe yazıyla yeniden yüklenmiş. Bireysel bir sayfa bu riski alabilir, kısıtlı bir Google profili olan bir işletme alamaz.
+
+**Yapılacak olan:** çok izlenen videonun **fikri, kancası, sahne sırası ve kurgu tarzı** alınır; görüntü bizim aracımızda yeniden çekilir. "Uyarlamak" budur.
+
+### Ne bulundu (Instagram araması, 29 Aralık; sayılar beğeni)
+
+| Hesap | Video | Beğeni / yorum | Kalıp |
+|---|---|---|---|
+| otovitrin1 | "Çoğu kişi bozuk sanıyor ama…" | 152 B / 893 | Gizli özellik |
+| araba_ogrenin | "Yan aynada saklı 4 püf noktası" | 38 B / 384 | Sürücü koltuğundan çekim, üstte büyük sarı yazı |
+| otorotatr | "Arabanızda çoğu kişinin bilmediği 6 gizli özellik" | 29 B / 823 | Liste, "Kaydet hepsini dene" |
+| practicalpoints | Kiralık araçta 40 dk gecikmeye tam gün ücreti | 26 B | Kiralayan için tüketici bilgisi |
+| araba_ogrenin | "Yan aynadaki araç sana ne kadar uzak?" | 25 B / 1.240 | Sürücü koltuğundan çekim |
+| surucuegitmeniemma | Gösterge panelindeki ışıklar | 24 B / 212 | Anlatım |
+| semigaraj / ibrahimkamayy / mekanik.musa | Egea'nın bilinmeyen özellikleri | 3,7 B / 3,3 B / 1,7 B | Tek araç modeli |
+| aracnotlari | "130 yerine 110'la gitsen ne kazanırsın?" | 2,3 B / 253 | Rakamla bilgi |
+| **Kiralama firmaları** (Gri, Otokiram, Rentgo, Everyday, Sesa, Carking…) | Kampanya, araç tanıtımı, yılbaşı mesajı | **3–154** | Reklam |
+| **rentwin_tr** | Octavia 1.710 izlenme; son iki bilgi videosu 193 ve 209 izlenme | 3–16 | |
+
+**Ders:** İnsanlar kiralama reklamını takip etmiyor. Kendi arabası hakkında bir şey öğreten hesabı takip ediyor ("daha fazlası gelsin"). Bizim filomuz Türkiye'de en yaygın araçlardan oluşuyor (Egea, Octavia, Doblo, Transit). Bu araçların sahipleri "Egea gizli özellik" diye arıyor ve bu videoları kaydedip paylaşıyor.
+
+### Yeni dizi: "Araç ipucu" (haftada 2, mevcut takvime ek)
+
+Her ipucu önce **bizim araçta denenir**. Araçta yoksa ya da çalışmıyorsa çekilmez; yanlış bilgi verilmez.
+
+| # | İlk karedeki yazı | Araç | Çekim |
+|---|---|---|---|
+| 1 | "Depo kapağı hangi tarafta? Bakmadan bil ⛽" | Egea | Gösterge paneli yakın çekim, yakıt simgesinin yanındaki ok, sonra aracın o tarafı |
+| 2 | "Yan aynayı yanlış ayarlıyorsun 👀" | Octavia | Koltuktan ayna ayarı, aynada kendi aracının kenarı kaybolana kadar dışa çevirme; yanından geçen bir aracın kör noktada görünmesi |
+| 3 | "Octavia'da çoğu kişinin bilmediği 3 özellik" | Octavia | Yakıt kapağının içindeki buz kazıyıcı, ön camdaki bilet tutucu, üçüncüsü araçta varsa (şemsiye, bagaj kancası) |
+| 4 | "Camların buğusu 30 saniyede gitsin ❄️" | herhangi biri | Buğulu ön cam, klima açık + dış hava + ön cam modu, camın açılması (hızlandırılmış) |
+| 5 | "Lastik basıncı kaç olmalı? Cevap aracında yazıyor" | Egea | Sürücü kapısı direğindeki ya da yakıt kapağındaki etiket |
+| 6 | "Transit'te yük varken farları bu düğmeyle indir" | Transit Çift Kabin | Far yükseklik ayar düğmesi; yalnızca araçta varsa |
+| 7 | "Kumandanın pili bitti, kapı nasıl açılır? 🔑" | Egea | Anahtarın içindeki mekanik anahtar, kapı kolundaki kilit |
+| 8 | "Gösterge ışıkları: hangisinde durmalısın? 🚨" | Egea | Kontak açılınca yanan ışıklar; kırmızı dur, sarı servis, yeşil ve mavi bilgi |
+
+İkinci dizi, **kiralayan için bilgi** (sahibinin sesiyle, practicalpoints kalıbı): "Kiralık aracı geç iade edersen ne olur?", "Teslim alırken 30 saniyelik video çek", "Yakıt: aldığın gibi teslim et". Bu videolar için sahibinin gerçek kuralları (gecikme toleransı, yakıt politikası) önce sorulur.
+
+### Kurguda neyi kopyalıyoruz (her ipucu videosunda)
+
+- **İlk kare:** üstte büyük, kalın, sarı zeminli 3–6 kelime. Video ilk karesinden itibaren bu yazıyla açılır; kapak da aynı kare.
+- **Görüntü:** sürücü koltuğundan, el kadrajda, tek hareket. Her 1–2 saniyede bir kesme. Adımlar ekranda numaralı (1/3, 2/3, 3/3).
+- **Süre:** 15–25 sn. İpucu videoları reklam videolarından uzun izleniyor, çünkü cevabı merak ediliyor.
+- **Ses:** sahibinin 15–20 saniyelik sesi en iyisi. Yoksa yazılı anlatım ve Instagram uygulamasından popüler bir ses.
+- **Son:** "Senin arabanda var mı? Yoruma yaz" (yorum getirir) ve "Kaydet, lazım olur" (kaydetme getirir). Kapanış kartı 1 sn: "Rentwin · Aliağa araç ipuçları".
+- **Açıklama:** model adı ve "gizli özellik" kelimeleri; Instagram aramasında bulunur. Takip çağrısı: "Her hafta yeni araç ipucu için takip et." Fiyat yok.
+- Plaka, yüz ve belge kuralları (§11, §16) aynen geçerli.
+
+### Instagram'ın kendi uyarlama araçları (izinli yol)
+
+- **Şablonu kullan:** çok izlenen bir Reels'in altında "Şablonu kullan" varsa, o videonun kesme zamanları ve sesi alınır, içine bizim çekimlerimiz konur. Telif sorunu yoktur, Instagram bunu öne çıkarır. Yalnızca telefondaki uygulamada var; sahibi 2 dakikada yapar, klipler hazır gelir.
+- **Remix:** başka bir videonun yanına sahibinin kısa cevabı eklenir ("Bizde böyle bir ücret yok"). Orijinal sahibi otomatik olarak etiketlenir. Sahibinin yüzü ya da sesi gerekir; isteğe bağlı.
+
+### Sahibinin işi: tek seferde 30 dakika
+
+Bir gün ışığında Egea, Octavia ve Transit'in içinde kartlardaki 8 çekim yapılır. Telefon dikey, 1x lens, 4K ya da 1080p 30 fps (§14). Her sahne en az 5 sn. Videolar WhatsApp'tan **Belge** olarak gönderilir ya da `C:\temp\rentwin-cekimler\<tarih>\` klasörüne konur. Bu, 4 haftalık ipucu dizisini karşılar.
+
+**Ölçüm:** her ipucu videosu 48. saatte okunur (izlenme, ortalama izlenme süresi, kaydetme, paylaşım, Reels'ten gelen takip) ve §16 takvimindeki bilgi videolarıyla karşılaştırılır. Hedef: ilk 4 ipucu videosundan en az birinin 3.000 izlenmeyi geçmesi.
+
+### Karar (29 Aralık 2026): çekim yok, lisanslı hazır videolar
+
+Sahibi çekim yapılmayacağını, videoların hazır görüntülerden üretilmesini istedi. Başkalarının Instagram videolarını izinsiz kullanmak yerine **ücretsiz lisanslı videolar** seçildi; sahibi onayladı.
+- **Kaynak:** Pexels (lisans 29 Aralık'ta kontrol edildi: ücretsiz, ticari kullanım ve düzenleme serbest, kaynak göstermek zorunlu değil) ve Pixabay.
+- **Lisans sınırları:** videodaki kişi ya da araç markası Rentwin'i öneriyormuş gibi gösterilmez; görüntüler logo ya da marka adının parçası olmaz.
+- **§11 istisnası:** "yalnızca gerçek çekim" kuralı **yalnızca bu ipucu dizisi için** kalkar. Hazır videodaki araç "bizim filomuz" diye sunulmaz; video ipucunu anlatır, Rentwin yalnızca kapanış kartında yer alır.
+- Başkalarının Instagram/TikTok videoları, sahibinden yazılı izin alınmadan kullanılmaz.
+- İndirilecek her dosyanın adı, adresi ve boyutu indirmeden önce sahibine gösterilir. Dosyalar `C:\temp\rentwin-cekimler\<tarih>-pexels\` klasörüne konur (git'e girmez).
+- **İlk video:** "Gösterge ışıkları: hangisinde durmalısın?" (Pexels 35585186, 35585184, 35585177; dikey 1080×1920).
+- **Planlandı (30 Aralık):** sahibi video ve açıklamayı onayladı. `reels/reel-gosterge-isiklari.json` → 19,9 sn, telifsiz müzik. Facebook + Instagram Business Suite'te, YouTube Shorts (youtube.com/shorts/e-YWPuVXO_A) Studio'da **Cmt 2 Ocak 2027 19:30**. Yan tarayıcının dosya yükleme aracı bu oturumda onay isteyemediği için dosyayı sahibi "Video ekle" / "Dosya seç" ile kendisi seçti; açıklama, tarih ve saati Claude girdi.
+
 ## İkinci telefon numarası (14 Aralık 2026)
 
 Sahibinin isteğiyle 0552 961 50 50 ikinci numara olarak eklendi. İkisi de arama ve WhatsApp hattı; birincil numara 0507 350 31 35 olarak kaldı. Sitedeki WhatsApp düğmeleri 0507'yi açar.

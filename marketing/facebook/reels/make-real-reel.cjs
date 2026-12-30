@@ -14,13 +14,16 @@
 //   "segments": [
 //     { "src": "clip.mp4", "from": 1.2, "to": 7.0,
 //       "layout": "auto" | "crop" | "fit",   // default "auto" (see below)
-//       "cropX": 0.5,                          // crop: 0 = left, 1 = right
-//       "zoom": 1.25,                          // fit: >1 fills more of the screen
+//       "cropX": 0.5, "cropY": 0.5,            // crop: 0 = left/top, 1 = right/bottom
+//       "zoom": 1.25,                          // fit: >1 fills more of the screen;
+//                                              // crop: >1 zooms in around cropX/cropY
 //       "audio": "keep" | "mute",              // keep = original sound, levelled
 //       "stabilize": false,                    // true for shaky walkarounds
 //       "texts": [ { "text": "Line 1\nLine 2", "from": 0, "to": 2.5,
 //                    "pos": "top" | "middle" | "bottom" | "sub",
-//                    "size": "big" | "small" | <px>, "accent": "word" } ] }
+//                    "size": "big" | "small" | <px>, "accent": "word",
+//                    "accentColor": "#ff4d4d",           // optional
+//                    "style": "hook" } ] }               // hook = yellow box, dark text (tip videos' first line)
 //   ],
 //   "endCard": { "seconds": 2.2, "lines": [ { "text": "...", "size": 60, "color": "#3eb846" } ] },
 //   "voiceover": { "src": "ses.mp3", "delay": 0.3 }  // optional; replaces the clips' sound
@@ -105,19 +108,22 @@ const renderPng = (html, name) => {
   );
   return `${name}.png`;
 };
-const textPng = ({ text, pos = "top", size = "big", accent, color }) => {
+const textPng = ({ text, pos = "top", size = "big", accent, color, accentColor, style }) => {
   const px = typeof size === "number" ? size : size === "small" ? 46 : pos === "sub" ? 50 : 76;
   let body = escapeHtml(text).replace(/\n/g, "<br>");
   if (accent) body = body.split(escapeHtml(accent)).join(`<span class="a">${escapeHtml(accent)}</span>`);
   const isSub = pos === "sub";
+  // "hook": the big yellow box with dark text that the most-watched car-tip Reels open with.
+  const hook = style === "hook";
+  const bg = hook ? "#ffd400" : `rgba(8,14,26,${isSub ? 0.62 : 0.72})`;
   const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8">${FONT_LINK}<style>
     html,body{margin:0;width:${W}px;height:${H}px;background:transparent;overflow:hidden}
     .w{position:absolute;left:90px;right:170px;${POS[pos] || POS.top};text-align:center}
     .t{display:inline-block;font-family:"Plus Jakarta Sans",sans-serif;font-weight:${isSub ? 700 : 800};
-       font-size:${px}px;line-height:1.18;letter-spacing:-0.01em;color:${color || "#fff"};
+       font-size:${px}px;line-height:1.18;letter-spacing:-0.01em;color:${color || (hook ? "#111" : "#fff")};
        padding:${isSub ? "14px 26px" : "22px 34px"};border-radius:${isSub ? 18 : 28}px;
-       background:rgba(8,14,26,${isSub ? 0.62 : 0.72});box-shadow:0 8px 30px rgba(0,0,0,.35)}
-    .a{color:#3eb846}
+       background:${bg};box-shadow:0 8px 30px rgba(0,0,0,.35)}
+    .a{color:${accentColor || (hook ? "#c1121f" : "#3eb846")}}
   </style></head><body><div class="w"><div class="t">${body}</div></div></body></html>`;
   return renderPng(html, `text${artNo++}`);
 };
@@ -176,10 +182,11 @@ spec.segments.forEach((seg, index) => {
   }
   let layout = seg.layout === "blurfill" ? "fit" : seg.layout || "auto";
   if (layout === "auto") layout = cropUpscale <= MAX_UPSCALE ? "crop" : "fit";
-  if (layout === "crop" && cropUpscale > MAX_UPSCALE) {
+  const cropZoom = layout === "crop" && seg.zoom > 1 ? seg.zoom : 1;
+  if (layout === "crop" && cropUpscale * cropZoom > MAX_UPSCALE) {
     console.warn(
       `Uyarı: parça ${index + 1} (${path.basename(src)}, ${info.width}x${info.height}) dikey kırpılınca ` +
-        `${cropUpscale.toFixed(1)} kat büyüyor ve bulanık görünür. "layout": "fit" daha net olur.`
+        `${(cropUpscale * cropZoom).toFixed(1)} kat büyüyor ve bulanık görünür. "layout": "fit" ya da daha az "zoom" daha net olur.`
     );
   }
 
@@ -210,8 +217,9 @@ spec.segments.forEach((seg, index) => {
     );
   } else {
     const x = seg.cropX == null ? 0.5 : seg.cropX;
+    const y = seg.cropY == null ? 0.5 : seg.cropY;
     chains.push(
-      `${trim},crop='min(iw\\,ih*9/16)':'min(ih\\,iw*16/9)':'(iw-ow)*${x}':'(ih-oh)/2',scale=${W}:${H}:flags=lanczos,${SHARPEN},setsar=1[l]`
+      `${trim},crop='min(iw\\,ih*9/16)/${cropZoom}':'min(ih\\,iw*16/9)/${cropZoom}':'(iw-ow)*${x}':'(ih-oh)*${y}',scale=${W}:${H}:flags=lanczos,${SHARPEN},setsar=1[l]`
     );
   }
 
@@ -242,7 +250,7 @@ spec.segments.forEach((seg, index) => {
     chains.push(`[${n}:a]anull[aout]`);
   }
   encodePart(inputs, chains.join(";"), dur);
-  console.log(`parça ${index + 1}: ${layout}${layout === "crop" ? ` (${cropUpscale.toFixed(1)}x)` : ""}, ${dur.toFixed(1)} sn`);
+  console.log(`parça ${index + 1}: ${layout}${layout === "crop" ? ` (${(cropUpscale * cropZoom).toFixed(1)}x)` : ""}, ${dur.toFixed(1)} sn`);
 });
 
 if (spec.endCard) {
