@@ -2,6 +2,7 @@ const dayjs = require("dayjs");
 const prisma = require("../../lib/prisma");
 const asyncHandler = require("../../middleware/async-handler");
 const { getRentedVehicleIds } = require("./vehicles.shared");
+const { nextServiceKm } = require("../../lib/maintenance");
 const { readSettings } = require("../settings/settings.controller");
 
 // Vehicles due for maintenance/inspection within this many days count toward
@@ -124,6 +125,8 @@ const getExpiryAlerts = asyncHandler(async (req, res) => {
         trackTax: true,
         trackInspection: true,
         trackMaintenance: true,
+        currentKm: true,
+        maintenanceIntervalKm: true,
       },
     }),
     prisma.vehicleInsurance.findMany({
@@ -142,12 +145,11 @@ const getExpiryAlerts = asyncHandler(async (req, res) => {
     // a Tamir/Lastik/Diğer row's nextOdometer (if one was ever entered) isn't
     // a service plan the dashboard should be nagging about.
     prisma.vehicleMaintenance.findMany({
-      where: { vehicle: vehicleWhere, type: "Periodic", nextOdometer: { not: null } },
+      where: { vehicle: vehicleWhere, type: "Periodic" },
       select: {
         vehicleId: true,
         date: true,
         nextOdometer: true,
-        vehicle: { select: { id: true, licensePlate: true, brand: true, model: true, currentKm: true } },
       },
     }),
   ]);
@@ -222,24 +224,20 @@ const getExpiryAlerts = asyncHandler(async (req, res) => {
   }
   categories.inspection.push(...missingItemsFor(new Set(inspections.map((r) => r.vehicleId)), "trackInspection"));
 
-  // Purely km-based: how far the vehicle's current odometer is from its most
-  // recent Periyodik record's planned next-service reading.
-  for (const row of latestPerVehicle(maintenances, "date")) {
-    if (vehicleById.get(row.vehicleId)?.trackMaintenance === false) continue;
-    const kmLeft =
-      row.nextOdometer != null && row.vehicle.currentKm != null
-        ? row.nextOdometer - row.vehicle.currentKm
-        : null;
-    if (kmLeft != null && kmLeft <= maintenanceThresholdKm) {
-      categories.maintenance.push({
-        vehicleId: row.vehicle.id,
-        plate: row.vehicle.licensePlate,
-        name: [row.vehicle.brand, row.vehicle.model].filter(Boolean).join(" "),
-        km: row.nextOdometer,
-        kmLeft,
-        missing: false,
-      });
-    }
+  // Purely km-based: how far the current odometer is from the next periodic
+  // service (the interval itself until the first service is recorded).
+  for (const v of allVehicles) {
+    if (v.trackMaintenance === false || v.currentKm == null) continue;
+    const km = nextServiceKm(v, maintenances.filter((r) => r.vehicleId === v.id));
+    if (km == null || km - v.currentKm > maintenanceThresholdKm) continue;
+    categories.maintenance.push({
+      vehicleId: v.id,
+      plate: v.licensePlate,
+      name: [v.brand, v.model].filter(Boolean).join(" "),
+      km,
+      kmLeft: km - v.currentKm,
+      missing: false,
+    });
   }
 
   // MTV: earliest unpaid instalment still due within the window, one row per vehicle.

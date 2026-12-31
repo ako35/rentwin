@@ -2,6 +2,7 @@ const prisma = require("../../lib/prisma");
 const traccar = require("../../lib/traccar");
 const { readSettings } = require("../settings/settings.controller");
 const { computeAllowedKm } = require("../contracts/contract-fields");
+const { nextServiceKm } = require("../../lib/maintenance");
 const { wallToInstant, haversineKm } = require("./telematics.shared");
 const { gpsSettings, timeBucket, kmLimitLevel, createAlert, flushAlertEmails } = require("./telematics.alerts");
 
@@ -154,6 +155,7 @@ const runTick = async ({ now = new Date() } = {}) => {
       outOfService: true,
       passiveAt: true,
       trackMaintenance: true,
+      maintenanceIntervalKm: true,
       trackerImei: true,
       trackerLastSeenAt: true,
       trackerAtOffice: true,
@@ -325,29 +327,24 @@ const runTick = async ({ now = new Date() } = {}) => {
     }
   }
 
-  // Maintenance, from the latest Periyodik record (same rule as the dashboard).
+  // Maintenance (same rule as the dashboard, lib/maintenance.js).
   const maintenanceCars = vehicles.filter((v) => v.trackMaintenance !== false && v.currentKm != null);
   if (maintenanceCars.length) {
     const rows = await prisma.vehicleMaintenance.findMany({
-      where: { vehicleId: { in: maintenanceCars.map((v) => v.id) }, type: "Periodic", nextOdometer: { not: null } },
+      where: { vehicleId: { in: maintenanceCars.map((v) => v.id) }, type: "Periodic" },
       select: { vehicleId: true, date: true, nextOdometer: true },
     });
-    const latest = new Map();
-    for (const r of rows) {
-      const cur = latest.get(r.vehicleId);
-      if (!cur || new Date(r.date) > new Date(cur.date)) latest.set(r.vehicleId, r);
-    }
     for (const v of maintenanceCars) {
-      const row = latest.get(v.id);
-      if (!row) continue;
-      const kmLeft = row.nextOdometer - v.currentKm;
+      const nextKm = nextServiceKm(v, rows.filter((r) => r.vehicleId === v.id));
+      if (nextKm == null) continue;
+      const kmLeft = nextKm - v.currentKm;
       if (kmLeft > cfg.maintenanceWindowKm) continue;
       const overdue = kmLeft <= 0;
       await open({
         vehicleId: v.id,
         type: overdue ? "MAINTENANCE_OVERDUE" : "MAINTENANCE_DUE",
-        dedupeKey: `maint${overdue ? "over" : "due"}:${v.id}:${row.nextOdometer}`,
-        data: { kmLeft, nextKm: row.nextOdometer, currentKm: v.currentKm },
+        dedupeKey: `maint${overdue ? "over" : "due"}:${v.id}:${nextKm}`,
+        data: { kmLeft, nextKm, currentKm: v.currentKm },
         occurredAt: now,
       });
     }
