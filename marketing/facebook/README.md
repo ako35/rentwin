@@ -1057,7 +1057,7 @@ Sahibi çekim yapılmayacağını, videoların hazır görüntülerden üretilme
 - Başkalarının Instagram/TikTok videoları, sahibinden yazılı izin alınmadan kullanılmaz.
 - İndirilecek her dosyanın adı, adresi ve boyutu indirmeden önce sahibine gösterilir. Dosyalar `C:\temp\rentwin-cekimler\<tarih>-pexels\` klasörüne konur (git'e girmez).
 - **İlk video:** "Gösterge ışıkları: hangisinde durmalısın?" (Pexels 35585186, 35585184, 35585177; dikey 1080×1920).
-- **Planlandı (30 Aralık):** sahibi video ve açıklamayı onayladı. `reels/reel-gosterge-isiklari.json` → 19,9 sn, telifsiz müzik. Facebook + Instagram Business Suite'te, YouTube Shorts (youtube.com/shorts/e-YWPuVXO_A) Studio'da **Cmt 2 Ocak 2027 19:30**. Yan tarayıcının dosya yükleme aracı bu oturumda onay isteyemediği için dosyayı sahibi "Video ekle" / "Dosya seç" ile kendisi seçti; açıklama, tarih ve saati Claude girdi.
+- **Planlandı (30 Aralık):** sahibi video ve açıklamayı onayladı. `reels/reel-gosterge-isiklari.json` → 19,9 sn, telifsiz müzik. Facebook + Instagram Business Suite'te, YouTube Shorts (youtube.com/shorts/e-YWPuVXO_A) Studio'da **Cmt 2 Ocak 2027 19:30**. Yan tarayıcının dosya yükleme aracı bu oturumda onay isteyemediği için dosyayı sahibi "Video ekle" / "Dosya seç" ile kendisi seçti; açıklama, tarih ve saati Claude girdi. **İptal edildi (31 Aralık):** aynı video 8 Ocak 19:30'da da planlı olduğu için sahibi 2 Ocak'takini kaldırttı; Facebook ve Instagram kaydı taslaklarda, YouTube kaydı gizli. Yeniden planlama; geçerli olan 8 Ocak (YT 7ED6zyb04P0).
 
 ## İkinci telefon numarası (14 Aralık 2026)
 
