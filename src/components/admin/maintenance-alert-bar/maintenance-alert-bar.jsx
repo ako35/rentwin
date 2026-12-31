@@ -312,7 +312,7 @@ const MaintenanceAlertBar = ({
           type="button"
           className={
             "maintenance-alert-bar__tab" +
-            (inspectionAppointments.length ? " maintenance-alert-bar__tab--due" : "") +
+            (inspectionAppointments.length ? " maintenance-alert-bar__tab--due maintenance-alert-bar__tab--overdue" : "") +
             (open === APPOINTMENT_KEY ? " maintenance-alert-bar__tab--active" : "")
           }
           onClick={() => setOpen(open === APPOINTMENT_KEY ? null : APPOINTMENT_KEY)}

@@ -2,6 +2,7 @@ const dayjs = require("dayjs");
 const prisma = require("../../lib/prisma");
 const asyncHandler = require("../../middleware/async-handler");
 const { getRentedVehicleIds } = require("./vehicles.shared");
+const { wallDayStart } = require("../../lib/dates");
 const { nextServiceKm } = require("../../lib/maintenance");
 const { readSettings } = require("../settings/settings.controller");
 
@@ -112,7 +113,7 @@ const getExpiryAlerts = asyncHandler(async (req, res) => {
   // Insurance/inspection/tax are fetched unfiltered (every row, not just ones
   // with a set/unpaid date) so the same query can tell "expiring soon" apart
   // from "no record was ever entered" for that vehicle.
-  const [allVehicles, insurances, inspections, taxes, maintenances] = await Promise.all([
+  const [allVehicles, insurances, inspections, taxes, maintenances, appointments] = await Promise.all([
     prisma.vehicle.findMany({
       where: vehicleWhere,
       select: {
@@ -151,6 +152,12 @@ const getExpiryAlerts = asyncHandler(async (req, res) => {
         date: true,
         nextOdometer: true,
       },
+    }),
+    // A booked muayene (not yet past) takes the car off the "Muayene" list;
+    // it is followed under "Muayene randevuları" from then on.
+    prisma.vehicleInspectionAppointment.findMany({
+      where: { vehicle: vehicleWhere, type: "Periodic", status: "SCHEDULED", appointmentAt: { gte: wallDayStart(0) } },
+      select: { vehicleId: true },
     }),
   ]);
 
@@ -223,6 +230,8 @@ const getExpiryAlerts = asyncHandler(async (req, res) => {
     }
   }
   categories.inspection.push(...missingItemsFor(new Set(inspections.map((r) => r.vehicleId)), "trackInspection"));
+  const booked = new Set(appointments.map((r) => r.vehicleId));
+  categories.inspection = categories.inspection.filter((item) => !booked.has(item.vehicleId));
 
   // Purely km-based: how far the current odometer is from the next periodic
   // service (the interval itself until the first service is recorded).
