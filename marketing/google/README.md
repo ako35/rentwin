@@ -18,7 +18,7 @@ Yönetim: business.google.com/locations → Rentwin satırında "Yayın oluştur
 
 ## Gönderiler
 
-**31 Aralık 2026 haftası dolu:** 6. gönderi sahibinin onayıyla Google'da 31 Aralık 10:00'a planlandı. Haftalık görev o gün yeni gönderi hazırlamaz; yalnızca 6. gönderinin yayınlandığını kontrol edip durumunu günceller. Sonraki yeni gönderi: 7 Ocak 2027.
+Sonraki yeni gönderi: 7 Ocak 2027 (son 4 gönderide olmayan adaylar: kurumsal/faturalı kiralama, fiyat listesi, belirli bir filo modeli).
 
 | # | Tarih | Tür | Konu | Görsel | Düğme | Durum |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Yönetim: business.google.com/locations → Rentwin satırında "Yayın oluştur
 | 3 | 13 Ara 2026 | Güncelleme | Ticari araç kiralama | `ticari-transit-cift-kabin-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /ticari-arac-kiralama | Yayında (yayın listesinde görünüyor, ret yok) |
 | 4 | 17 Ara 2026 | Güncelleme | Aylık (uzun dönem) kiralama | `uzun-donem-fiat-egea-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /uzun-donem-arac-kiralama | Yayında (24 Ara'da yayın listesinde "Yayınlanma tarihi: geçen hafta") |
 | 5 | 24 Ara 2026 | Güncelleme | Havalimanı teslimi | `havalimani-teslim-fiat-egea-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /lokasyonlar/izmir-havalimani | Yayında (25 Ara'da kredi kartı cümlesi düzeltildi) |
-| 6 | 31 Ara 2026 | Güncelleme | Depozitosuz, kredi kartsız kiralama | `depozitosuz-fiat-fiorino-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /depozitosuz-arac-kiralama | Planlandı (31 Ara 10:00; Google listesinde "31 Ara için planlandı") |
+| 6 | 31 Ara 2026 | Güncelleme | Depozitosuz, kredi kartsız kiralama | `depozitosuz-fiat-fiorino-gercek.jpg` (gerçek çekim) | Daha fazla bilgi → /depozitosuz-arac-kiralama | Yayında (31 Ara 10:00 planlı yayın çıktı; yayın listesinde ret yok) |
 
 ### 1. Tanıtım (Güncelleme) · `gorseller/01-tanitim.png`
 
