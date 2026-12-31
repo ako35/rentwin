@@ -160,7 +160,29 @@ const migratePublicFileToPrivate = async (pathname) => {
 // through a serverless function's request-body limit. Every other upload
 // feature in the app still goes through uploadImage() above; this is
 // additive, not a replacement.
+// Tiny private text objects (the activity stamp). Short timeout: a slow bucket
+// must never hold up the request that writes it.
+const putPrivateText = (pathname, text) =>
+  privateClient.send(
+    new PutObjectCommand({ Bucket: privateBucket(), Key: pathname, Body: text, ContentType: "text/plain" }),
+    { abortSignal: AbortSignal.timeout(2000) }
+  );
+
+const getPrivateText = async (pathname) => {
+  try {
+    const object = await privateClient.send(new GetObjectCommand({ Bucket: privateBucket(), Key: pathname }), {
+      abortSignal: AbortSignal.timeout(3000),
+    });
+    return await object.Body.transformToString();
+  } catch (error) {
+    if (error.name === "NoSuchKey") return "";
+    throw error;
+  }
+};
+
 module.exports = {
+  putPrivateText,
+  getPrivateText,
   uploadImage,
   deleteImage,
   uploadPrivateFile,

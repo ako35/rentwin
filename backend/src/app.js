@@ -4,6 +4,9 @@ const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
 const HttpError = require("./lib/http-error");
+const { putPrivateText, getPrivateText } = require("./lib/storage");
+const { verifyToken } = require("./lib/jwt");
+const { createActivityStamp } = require("./modules/activity-stamp/activity-stamp");
 
 const authRoutes = require("./modules/auth/auth.routes");
 const documentAiRoutes = require("./modules/document-ai/document-ai.routes");
@@ -81,6 +84,10 @@ app.use(express.json());
 // single Vercel project (api/index.js at the repo root) without route
 // collisions against SPA paths like /user or /auth/login.
 const api = express.Router();
+
+const activityStamp = createActivityStamp({ write: putPrivateText, read: getPrivateText, verify: verifyToken });
+api.use(activityStamp.mark);
+api.get("/activity-stamp", activityStamp.get);
 
 api.get("/health", (req, res) => res.json({ status: "ok" }));
 
