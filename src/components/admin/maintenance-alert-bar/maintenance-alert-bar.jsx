@@ -398,7 +398,7 @@ const MaintenanceAlertBar = ({
                 <th>{t("alertBar.col.appointmentStatus")}</th>
               </tr></thead>
               <tbody>{inspectionAppointments.map((row) => {
-                const overdue = row.status === "SCHEDULED" && moment(row.appointmentAt).isBefore(moment(), "day");
+                const overdue = row.status === "SCHEDULED" && moment.utc(row.appointmentAt).format("YYYY-MM-DD") < moment().format("YYYY-MM-DD");
                 const typeKey = row.type === "Emission" ? "emission" : "periodic";
                 const statusKey = overdue ? "overdue" : (row.status || "SCHEDULED").toLowerCase();
                 return (
@@ -409,7 +409,7 @@ const MaintenanceAlertBar = ({
                       </Link>
                     </td>
                     <td>{t(`inspectionAppointments.types.${typeKey}`)}</td>
-                    <td>{moment(row.appointmentAt).format("DD.MM.YYYY HH:mm")}</td>
+                    <td>{moment.utc(row.appointmentAt).format("DD.MM.YYYY HH:mm")}</td>
                     <td>{row.station || "—"}</td>
                     <td>{t(`inspectionAppointments.statuses.${statusKey}`)}</td>
                   </tr>

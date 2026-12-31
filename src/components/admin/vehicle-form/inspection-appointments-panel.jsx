@@ -63,7 +63,7 @@ const InspectionAppointmentsPanel = ({ vehicleId, vehicle }) => {
     if (statusFilter === "ALL") return appointments;
     if (statusFilter === "OVERDUE") {
       return appointments.filter(
-        (row) => row.status === "SCHEDULED" && moment(row.appointmentAt).isBefore(moment(), "day")
+        (row) => row.status === "SCHEDULED" && moment.utc(row.appointmentAt).format("YYYY-MM-DD") < moment().format("YYYY-MM-DD")
       );
     }
     return appointments.filter((row) => row.status === statusFilter);
@@ -79,8 +79,8 @@ const InspectionAppointmentsPanel = ({ vehicleId, vehicle }) => {
     setEditing(row);
     setForm({
       type: row.type,
-      date: moment(row.appointmentAt).format("YYYY-MM-DD"),
-      time: moment(row.appointmentAt).format("HH:mm"),
+      date: moment.utc(row.appointmentAt).format("YYYY-MM-DD"),
+      time: moment.utc(row.appointmentAt).format("HH:mm"),
       station: row.station || "",
       bookingCode: row.bookingCode || "",
       cost: row.cost ?? "",
@@ -178,7 +178,7 @@ const InspectionAppointmentsPanel = ({ vehicleId, vehicle }) => {
     tr(`types.${type === "Emission" ? "emission" : "periodic"}`);
   const statusLabel = (status) => tr(`statuses.${STATUS_KEYS[status] || "scheduled"}`);
   const isOverdue = (row) =>
-    row.status === "SCHEDULED" && moment(row.appointmentAt).isBefore(moment(), "day");
+    row.status === "SCHEDULED" && moment.utc(row.appointmentAt).format("YYYY-MM-DD") < moment().format("YYYY-MM-DD");
 
   return (
     <section className="vehicle-appointments">
@@ -232,7 +232,7 @@ const InspectionAppointmentsPanel = ({ vehicleId, vehicle }) => {
             {visibleAppointments.map((row) => (
               <tr key={row.id}>
                 <td>{typeLabel(row.type)}</td>
-                <td>{moment(row.appointmentAt).format("DD.MM.YYYY HH:mm")}</td>
+                <td>{moment.utc(row.appointmentAt).format("DD.MM.YYYY HH:mm")}</td>
                 <td>{row.station || "—"}</td>
                 <td>{row.bookingCode || "—"}</td>
                 <td>{row.cost == null ? "—" : `${Number(row.cost).toLocaleString(i18n.language)} TL`}</td>
